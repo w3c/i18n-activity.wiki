@@ -22,7 +22,7 @@ The page would look like this when displayed:
 
 >  გ. three
 
->  Check out item ბ.
+> Check out item ბ.
 
 Now suppose you load the page without CSS.  It would look like this.
 
@@ -32,7 +32,7 @@ Now suppose you load the page without CSS.  It would look like this.
 
 >  3. three
 
->  Check out item ბ.
+> Check out item ბ.
 
 It would be better if the paragraph below the text also defaulted to the same counter style as the list.
 
@@ -41,14 +41,14 @@ One way to do this (there's probably a better way) might be to add the following
 ```
 body { counter-reset: listref; }
 
-.counter::before { 
+.cref::before { 
   content: counter(listref, georgian)
   }
 ```
 
 Then write the paragraph text as
 
-```<p>Check out item <span class="counter" style="counter-reset:listref 1;"></span>.</p>```
+```<p>Check out item <span class="cref" style="counter-reset:listref 2;"></span>.</p>```
 
 In the absence of CSS, you would then see
 
@@ -58,5 +58,5 @@ In the absence of CSS, you would then see
 
 >  3. three
 
->  Check out item 2.
+> Check out item 2.
 
