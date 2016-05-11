@@ -70,5 +70,5 @@ I'm inclined to think that it would be best to put an id on the `li` element, an
 
 ```Check out item <liref ref="theIDonTheLIelement">.```
 
-where the liref element works out the counter-style in use in the list and replaces itself with the appropriate counter.
+where the liref element works out the counter-style in use in the list and replaces itself with the appropriate counter, and automatically detects if CSS is not available and computes the appropriate decimal value instead.
 
