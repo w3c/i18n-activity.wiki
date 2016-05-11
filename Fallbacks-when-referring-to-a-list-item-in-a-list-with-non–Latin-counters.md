@@ -1,4 +1,4 @@
-Assume we have some HTML code as follows:
+Assume we have some HTML code as follows. (I'm using english text, rather than Georgian, just to make the example easier to follow for those who don't speak Georgian.)
 
 ```
 <ol>
@@ -59,4 +59,16 @@ In the absence of CSS, you would then see
 >  3. three
 
 > Check out item 2.
+
+I'm not sure, however, how to handle the following:
+
+* nested counters, like "Check out item ბ.ა.გ.", ie. item 2.1.3.
+* you'd have to calculate the number in decimal when using non-decimal counting systems
+* you'd have to rejig the reference if an item was added to the earlier part of the list
+
+I'm inclined to think that it would be best to put an id on the `li` element, and refer to it using some markup such as
+
+```Check out item <liref ref="theIDonTheLIelement">.```
+
+where the liref element works out the counter-style in use in the list and replaces itself with the appropriate counter.
 
