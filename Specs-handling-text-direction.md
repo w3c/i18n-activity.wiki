@@ -110,7 +110,7 @@ Example 134
 ###Current solution
 * textDirection property indicates base direction
 * textDirection values can be rtl,ltr,auto
-
+```
 Example 2: External Web Resources
 
 {
@@ -144,3 +144,4 @@ Example 2: External Web Resources
   },
   "target": "http://example.org/photo1"
 }
+```
