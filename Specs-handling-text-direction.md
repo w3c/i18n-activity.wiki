@@ -98,3 +98,49 @@ Example 134
 }
 ```
 
+##Web Annotation
+
+###Notes
+* this is JSON
+* basic object sent as single item
+* structured objects
+* each structure has only one natural language string
+* text property allows markup
+
+###Current solution
+* textDirection property indicates base direction
+* textDirection values can be rtl,ltr,auto
+
+Example 2: External Web Resources
+
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno2",
+  "type": "Annotation",
+  "body": {
+    "id": "http://example.org/analysis1.mp3",
+    "format": "audio/mpeg",
+    "language": "fr"
+  },
+  "target": {
+    "id": "http://example.gov/patent1.pdf",
+    "format": "application/pdf",
+    "language": ["en", "ar"],
+    "textDirection": "ltr",
+    "processingLanguage": "en"
+  }
+}
+
+{
+  "@context": "http://www.w3.org/ns/anno.jsonld",
+  "id": "http://example.org/anno5",
+  "type":"Annotation",
+  "body": {
+    "type" : "TextualBody",
+    "text" : "<p>פעילות הבינאום, W3C</p>",
+    "format" : "text/html",
+    "language" : "he"
+    "direction" : "rtl"
+  },
+  "target": "http://example.org/photo1"
+}
