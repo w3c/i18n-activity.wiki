@@ -13,7 +13,7 @@
 * either a summaryMap should become several objects, or FS will need to be used
 * the name property admits no markup, so control codes need to be used - otherwise, use markup for inline changes
 
-### Current solution proposed by WG:
+### Current solution proposed by Social WG:
 for the name property (no markup allowed) add control codes at start and end of value for overall base direction and inline control codes for inline changes
 ```
 Example 133
@@ -23,9 +23,9 @@ Example 133
     "@value": "http://www.w3.org/ns/activitystreams",
     "@language": "he"
   },
-  "name": "פעילות הבינאום, W3C",
+  "name": "\u202Bפעילות הבינאום, W3C\u202C",
   "type": "Note",
-  "summary": "פעילות הבינאום, W3C"
+  "summary": "<span dir="rtl">פעילות הבינאום, W3C</span>"
 }
 ```
 
@@ -38,12 +38,12 @@ Example 134
     "@value": "http://www.w3.org/ns/activitystreams",
     "@language": "he"
   },
-  "name": "פעילות הבינאום, W3C",
+  "name": "\u202Bפעילות הבינאום, W3C\u202C",
   "type": "Note",
   "summaryMap": {
-    "en": "A simple <em>note</em>",
-    "es": "Una <em>nota</em> sencilla",
-    "he": "פעילות הבינאום, W3C"
+    "he": "<span dir="rtl">פעילות הבינאום, W3C</span>",
+    "en": "Internationalization Activity, W3C",
+    "ar": "<span dir="rtl">نشاط التدويل، W3C</span>"
   }
 }
 ```
@@ -60,4 +60,40 @@ Example 134
 * user only needs to revert to RLM/LRM only for exceptional text
 * if property value says auto, does FS analysis
 * setting a property is possibly more helpful when dealing with input from HTML forms, etc, where the direction information is carried separately from the text (dirname)
+```
+Example 133
+
+{
+  "@context": {
+    "@value": "http://www.w3.org/ns/activitystreams",
+    "@language": "he"
+  },
+  "direction": "rtl"
+  "name": "פעילות הבינאום, W3C",
+  "type": "Note",
+  "summary": "פעילות הבינאום, W3C"
+}
+```
+```
+Example 134
+
+{
+  "@context": {
+    "@value": "http://www.w3.org/ns/activitystreams",
+    "@language": "he"
+  },
+  "direction": "rtl"
+  "nameMap": {
+    "he": "פעילות הבינאום, W3C",
+    "en": "Internationalization Activity, W3C",
+    "ar": "نشاط التدويل، W3C"
+  }
+  "type": "Note",
+  "summaryMap": {
+    "he": "פעילות הבינאום, W3C",
+    "en": "Internationalization Activity, W3C",
+    "ar": "نشاط التدويل، W3C"
+  }
+}
+```
 
