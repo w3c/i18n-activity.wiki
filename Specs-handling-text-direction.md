@@ -3,12 +3,12 @@
 
 ### Notes
 * this is JSON
-* it's sent as single items
+* basic object sent as single item
 * structured objects
 * only some strings are natural language
 * includes a mechanism for localised text
 * name property has no markup
-* summary and others do support HTML markup
+* summary and content properties do support HTML markup
 * an object can contains several natural language strings, which may have different base directions
 * either a summaryMap should become several objects, or FS will need to be used
 * the name property admits no markup, so control codes need to be used - otherwise, use markup for inline changes
