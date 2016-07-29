@@ -98,6 +98,7 @@ for summary and content properties, use markup with dir attributes to establish 
 * structured objects
 * each structure has only one natural language string
 * text property allows markup
+* direction may be specified for a string body, or for a target body whose text is to be found elsewhere
 
 ###Current solution
 * textDirection property indicates base direction
