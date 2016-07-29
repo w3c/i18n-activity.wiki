@@ -58,8 +58,8 @@ Example 134
 ### Alternative suggestions
 * specify that the default is LTR
 * use one property per object to establish the base direction for RTL text
-* user only needs to revert to RLM/LRM only for exceptional text
-* if property value says auto, does FS analysis
+* user only needs to revert to control codes/markup for exceptional text
+* if property value says auto, does FS analysis, which may reduce the need for user intervention even further
 * setting a property is possibly more helpful when dealing with input from HTML forms, etc, where the direction information is carried separately from the text (dirname)
 ```
 Example 133
