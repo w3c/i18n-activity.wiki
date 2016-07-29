@@ -107,7 +107,7 @@ for summary and content properties, use markup with dir attributes to establish 
   "type": "Note",
   "summaryMap": {
     "he": "פעילות הבינאום, W3C",
-    "en": "&#x200E;'<span dir="rtl">نشاط التدويل, W3C</span>' is how you say 'i18n Activity, W3C' in Arabic.",
+    "en": "&lrm;'<span dir="rtl">نشاط التدويل, W3C</span>' is how you say 'i18n Activity, W3C' in Arabic.",
     "es": "Actividad de internationalización, W3C",
     "ar": "نشاط التدويل، W3C"
   }
