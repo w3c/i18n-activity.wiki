@@ -16,8 +16,6 @@
 ### Current solution proposed by Social WG:
 for the name property (no markup allowed) add control codes at start and end of value for overall base direction and inline control codes for inline changes
 ```
-Example 133
-
 {
   "@context": {
     "@value": "http://www.w3.org/ns/activitystreams",
@@ -31,8 +29,6 @@ Example 133
 
 for summary and content properties, use markup with dir attributes to establish overall base direction and inline changes
 ```
-Example 134
-
 {
   "@context": {
     "@value": "http://www.w3.org/ns/activitystreams",
@@ -62,8 +58,6 @@ Example 134
 * if property value says auto, does FS analysis, which may reduce the need for user intervention even further
 * setting a property is possibly more helpful when dealing with input from HTML forms, etc, where the direction information is carried separately from the text (dirname)
 ```
-Example 133
-
 {
   "@context": {
     "@value": "http://www.w3.org/ns/activitystreams",
@@ -76,8 +70,6 @@ Example 133
 }
 ```
 ```
-Example 134
-
 {
   "@context": {
     "@value": "http://www.w3.org/ns/activitystreams",
@@ -111,8 +103,6 @@ Example 134
 * textDirection property indicates base direction
 * textDirection values can be rtl,ltr,auto
 ```
-Example 2: External Web Resources
-
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno2",
@@ -130,7 +120,8 @@ Example 2: External Web Resources
     "processingLanguage": "en"
   }
 }
-
+```
+```
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno5",
