@@ -49,7 +49,7 @@ Example 134
 ```
 
 ### Problems
-* can't expect users to add control characters or markup for default direction for every natural language string
+* can't expect Arabic/Hebrew/Divehi/Urdu/Persian/etc users to add control characters or markup for default direction for every natural language string
 * if name has multiple lines, or summary/content have multiple paragraphs, each line/paragraph needs to be annotated with directional information
 * users are expected to use different approaches for notes vs summary/content, which is confusing  (and must be correctly done, eg. no control codes before `<p>`, no control codes inside inline markup, etc.)
 * all the usual problems with control codes (eg. difficult to use, may not be available on keyboard, even harder to edit, etc.)
