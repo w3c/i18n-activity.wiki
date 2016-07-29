@@ -1,33 +1,8 @@
 ## Activity Streams
 
-```
-Example 133
 
-{
-  "@context": "http://www.w3.org/ns/activitystreams",
-  "name": "פעילות הבינאום, W3C",
-  "type": "Note",
-  "summary": "A simple <em>note</em>"
-}
-```
-
-```
-Example 134
-
-{
-  "@context": "http://www.w3.org/ns/activitystreams",
-  "name": "A simple note",
-  "type": "Note",
-  "summaryMap": {
-    "en": "A simple <em>note</em>",
-    "es": "Una <em>nota</em> sencilla",
-    "zh-Hans": "一段<em>简单的</em>笔记"
-  }
-}
-```
-
-Notes:
-* this is JSON-LD
+### Notes
+* this is JSON
 * it's sent as single items
 * structured objects
 * only some strings are natural language
@@ -39,30 +14,50 @@ Notes:
 * the name property admits no markup, so control codes need to be used - otherwise, use markup for inline changes
 
 ### Current solution proposed by WG:
-for the name property (no markup allowed) add control codes at start and end of value
+for the name property (no markup allowed) add control codes at start and end of value for overall base direction and inline control codes for inline changes
 ```
 Example 133
 
 {
-  "@context": "http://www.w3.org/ns/activitystreams",
-  "name": "A simple note",
+  "@context": {
+    "@value": "http://www.w3.org/ns/activitystreams",
+    "@language": "he"
+  },
+  "name": "פעילות הבינאום, W3C",
   "type": "Note",
-  "summary": "A simple <em>note</em>"
+  "summary": "פעילות הבינאום, W3C"
 }
 ```
 
-for other properties with natural language values, use markup with dir attributes
+for summary and content properties, use markup with dir attributes to establish overall base direction and inline changes
 ```
 Example 134
 
 {
-  "@context": "http://www.w3.org/ns/activitystreams",
-  "name": "A simple note",
+  "@context": {
+    "@value": "http://www.w3.org/ns/activitystreams",
+    "@language": "he"
+  },
+  "name": "פעילות הבינאום, W3C",
   "type": "Note",
   "summaryMap": {
     "en": "A simple <em>note</em>",
     "es": "Una <em>nota</em> sencilla",
-    "zh-Hans": "一段<em>简单的</em>笔记"
+    "he": "פעילות הבינאום, W3C"
   }
 }
 ```
+
+### Problems
+* can't expect users to add control characters or markup for default direction for every natural language string
+* users are expected to use different approaches for notes vs summary/content, which is confusing
+* all the usual problems with control codes (eg. difficult to use, may not be available on keyboard, even harder to edit, etc.)
+
+
+### Alternative suggestions
+* specify that the default is LTR
+* use one property per object to establish the base direction for RTL text
+* user only needs to revert to RLM/LRM only for exceptional text
+* if property value says auto, does FS analysis
+* setting a property is possibly more helpful when dealing with input from HTML forms, etc, where the direction information is carried separately from the text (dirname)
+
