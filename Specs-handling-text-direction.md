@@ -128,25 +128,6 @@ for summary and content properties, use markup with dir attributes to establish 
 ```
 {
   "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "http://example.org/anno2",
-  "type": "Annotation",
-  "body": {
-    "id": "http://example.org/analysis1.mp3",
-    "format": "audio/mpeg",
-    "language": "fr"
-  },
-  "target": {
-    "id": "http://example.gov/patent1.pdf",
-    "format": "application/pdf",
-    "language": ["en", "ar"],
-    "textDirection": "ltr",
-    "processingLanguage": "en"
-  }
-}
-```
-```
-{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
   "id": "http://example.org/anno5",
   "type":"Annotation",
   "body": {
