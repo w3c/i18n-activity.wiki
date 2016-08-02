@@ -3,15 +3,14 @@
 
 ### Notes
 * this is JSON
-* basic object sent as single item
-* structured objects
+* it's essentially an object sent with metadata, rather than a list of items
+* structured objects, but some contain multiple strings
 * only some strings are natural language
 * includes a mechanism for localised text
 * name property has no markup
 * summary and content properties do support HTML markup
-* an object can contains several natural language strings, which may have different base directions
-* either a summaryMap should become several objects, or FS will need to be used
-* the name property admits no markup, so control codes need to be used - otherwise, use markup for inline changes
+* *Map equivalents used for localised strings
+* an object can contain several natural language strings, which may have different base directions
 
 ### Current solution proposed by Social WG:
 for the name property (no markup allowed) add control codes at start and end of value for overall base direction and inline control codes for inline changes
