@@ -9,6 +9,7 @@
 * summary and content properties do support HTML markup
 * includes a mechanism for localised text, *Map equivalents used for localised strings
 * an object can contain several natural language strings, which may have different base directions
+* a significant number of natural language strings are expected to be created by users typing text
 
 ### Current solution proposed by Social WG:
 for the name property (no markup allowed) add control codes at start and end of value for overall base direction and inline control codes for inline changes
