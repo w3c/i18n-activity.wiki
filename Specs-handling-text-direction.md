@@ -99,16 +99,16 @@ for summary and content properties, use markup with dir attributes to establish 
   "direction": "auto"
   "nameMap": {
     "he": "פעילות הבינאום, W3C",
-    "en": "\u200E'\u2067نشاط التدويل, W3C\u2069' is how you say 'i18n Activity, W3C' in Arabic.",
-    "es": "Actividad de internationalización, W3C",
     "ar": "نشاط التدويل، W3C"
+    "es": "Actividad de internationalización, W3C",
+    "en": "\u200E'\u2067نشاط التدويل, W3C\u2069' is how you say 'i18n Activity, W3C' in Arabic.",
   }
   "type": "Note",
   "summaryMap": {
     "he": "פעילות הבינאום, W3C",
-    "en": "&lrm;'<span dir="rtl">نشاط التدويل, W3C</span>' is how you say 'i18n Activity, W3C' in Arabic.",
-    "es": "Actividad de internationalización, W3C",
     "ar": "نشاط التدويل، W3C"
+    "es": "Actividad de internationalización, W3C",
+    "en": "&lrm;'<span dir="rtl">نشاط التدويل, W3C</span>' is how you say 'i18n Activity, W3C' in Arabic.",
   }
 }
 ```
