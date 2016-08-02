@@ -121,6 +121,28 @@ This is a simple case of the need for embedding, so that the exclamation mark ap
 The Twitter result is extremely bad, since the overall base direction was assumed for some reason to be RTL.  Very odd.
 
 
+##test 6
+
+###Text used:
+
+כתובת 01:02:aa:4a:bb:06
+
+###Should look like:
+
+ ![](https://www.w3.org/International/articles/inline-bidi-markup/index-data/mac-correct.png)
+
+###Result:
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/t006.png)
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f006.png)
+
+###Comments:
+This is a dangerous problem. The MAC address is unreadable. Caused because of a lack of isolation of the MAC address from the Hebrew.
+
+Note also, however, that the lack of an overall base direction is causing different displays in Twitter and Facebook.
 
 
 
