@@ -3,6 +3,30 @@ This page checks how well Facebook and Twitter manage with various bidi scenario
 I pasted the text into my own accounts and show the results as pictures. I have still to check whether the results would differ if certain parameters were changed in my browser or settings.
 
 
+##test 0
+
+###Text used:
+
+'نشاط التدويل، W3C' is how you say 'i18n Activity, W3C' in Arabic
+
+###Should look like:
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/c000.png)
+
+###Result:
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/t000.png)
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f000.png)
+
+###Comments:
+Twitter applies an overall LTR base direction, but cannot embed the RTL phrase as needed (as to be expected).
+
+Facebook assumes that the overall direction is RTL because of the first strong character, and the result is badly ordered directional runs.
+
+
 ##test 1
 
 ###Text used:
