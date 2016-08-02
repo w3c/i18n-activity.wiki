@@ -51,6 +51,9 @@ for summary and content properties, use markup with dir attributes to establish 
 
 
 ### Alternative suggestions
+
+**These suggestions are not proposals or recommendations, and they have not been discussed in the wider i18n WG, they are simply ideas to stimulate discussion, to see if we can find a way to meet the essential  requirements of enabling necessary rendering of right-to-left scripts.**
+
 * specify that the default is LTR
 * use one property per object to establish the base direction for RTL text
 * user only needs to revert to control codes/markup for exceptional text
