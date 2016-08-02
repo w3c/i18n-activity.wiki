@@ -3,13 +3,11 @@
 
 ### Notes
 * this is JSON
-* it's essentially an object sent with metadata, rather than a list of items
-* structured objects, but some contain multiple strings
-* only some strings are natural language
-* includes a mechanism for localised text
+* it essentially handles a message sent with metadata, rather than a list of items
+* structured objects, but some leaf objects contain multiple natural language strings
 * name property has no markup
 * summary and content properties do support HTML markup
-* *Map equivalents used for localised strings
+* includes a mechanism for localised text, *Map equivalents used for localised strings
 * an object can contain several natural language strings, which may have different base directions
 
 ### Current solution proposed by Social WG:
