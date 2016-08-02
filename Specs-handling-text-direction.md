@@ -93,13 +93,15 @@ for summary and content properties, use markup with dir attributes to establish 
     }
   }
 ```
+
+The following assumes that first strong heuristics are used to determine overall base direction (equivalent to direction: auto).
+
 ```
 {
   "@context": {
     "@value": "http://www.w3.org/ns/activitystreams",
     "@language": "he"
   },
-  "direction": "auto",
   "nameMap": {
     "he": "פעילות הבינאום, W3C",
     "ar": "نشاط التدويل، W3C"
