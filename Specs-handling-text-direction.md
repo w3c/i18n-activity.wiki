@@ -62,7 +62,7 @@ for summary and content properties, use markup with dir attributes to establish 
     "@value": "http://www.w3.org/ns/activitystreams",
     "@language": "he"
   },
-  "direction": "rtl"
+  "direction": "rtl",
   "name": "פעילות הבינאום, W3C",
   "type": "Note",
   "summary": "פעילות הבינאום, W3C"
@@ -74,7 +74,7 @@ for summary and content properties, use markup with dir attributes to establish 
     "@value": "http://www.w3.org/ns/activitystreams",
     "@language": "he"
     },
-  "direction": "rtl"
+  "direction": "rtl",
   "nameMap": {
     "he": "פעילות הבינאום, W3C",
     "ar": "نشاط التدويل، W3C"
@@ -96,7 +96,7 @@ for summary and content properties, use markup with dir attributes to establish 
     "@value": "http://www.w3.org/ns/activitystreams",
     "@language": "he"
   },
-  "direction": "auto"
+  "direction": "auto",
   "nameMap": {
     "he": "פעילות הבינאום, W3C",
     "ar": "نشاط التدويل، W3C"
