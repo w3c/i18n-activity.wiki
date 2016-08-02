@@ -1,9 +1,15 @@
 This page checks how well Facebook and Twitter manage with various bidi scenarios using plain text.
 
-I pasted the text into my own accounts and show the results as pictures. I have still to check whether the results would differ if certain parameters were changed in my browser or settings.
+I pasted the text into my own accounts and show the results as pictures. I have still to check whether the results would differ if certain parameters were changed in my browser or settings, although there seems to already be evidence of issues with the setup i have.
+
+Note that simple paragraphs consisting only of RTL characters should work fine.  Paragraphs that start with an appropriate first strong character and have an embedded phrase in the opposite direction should also work fine as long as there are no punctuation marks or numbers involved.
+
+Many of the tests fail inevitably because inline controls are needed to establish embeddings or isolation.
+
+There are some tests, however, that fail because the overall paragraph direction is misunderstood, due to the first character not being of the appropriate strong directional type. The paragraph direction needs to be overridden for these examples.
 
 
-##test 0
+##test: LTR phrase starting with embedded RTL phrase
 
 ###Text used:
 
@@ -27,7 +33,34 @@ Twitter applies an overall LTR base direction, but cannot embed the RTL phrase a
 Facebook assumes that the overall direction is RTL because of the first strong character, and the result is badly ordered directional runs.
 
 
-##test 1
+
+
+##test: RTL phrase starting with embedded LTR phrase
+
+###Text used:
+
+HTML היא שפת סימון.
+
+###Should look like:
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/c007.png)
+
+###Result:
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/t007.png)
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f007.png)
+
+###Comments:
+Twitter gets this right, which seems to indicate that they are not using a simple first-strong algorithm.
+
+Facebook falls into the expected trap of assuming that the overall base direction is LTR because of the first strong directional character being LTR. This produces a confusing failure in ordering.
+
+
+
+##test: double-embedded changes in direction
 
 ###Text used:
 
@@ -49,7 +82,7 @@ The title is "مدخل إلى C++" in Arabic.
 This is to be expected. There are two inline changes of base direction here that can't be autodetected. Users would need to add control characters to get the right result.
 
 
-##test 2
+##test: RTL text followed by a number that is part of the LTR text
 
 ###Text used:
 
@@ -71,7 +104,7 @@ We find the phrase 'פעילות הבינאום' 5 times on the page.
 The 5 needs to be isolated from the Hebrew text to appear in the right place. The quotes will then follow.
 
 
-##test 3
+##test: sequential opposite-direction phrases
 
 ###Text used:
 
@@ -94,7 +127,7 @@ The first two arabic words need to be isolated from each other to appear in the 
 
 
 
-##test 4
+##test: more number issues
 
 ###Text used:
 
@@ -121,7 +154,7 @@ The number needs to be isolated from the preceding text. But there's an addition
 
 
 
-##test 5
+##test: placement of punctuation for embedded opposite direction text
 
 ###Text used:
 
@@ -145,7 +178,7 @@ This is a simple case of the need for embedding, so that the exclamation mark ap
 The Twitter result is extremely bad, since the overall base direction was assumed for some reason to be RTL.  Very odd.
 
 
-##test 6
+##test: RTL text followed by a MAC address
 
 ###Text used:
 
