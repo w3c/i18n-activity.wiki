@@ -73,22 +73,22 @@ for summary and content properties, use markup with dir attributes to establish 
   "@context": {
     "@value": "http://www.w3.org/ns/activitystreams",
     "@language": "he"
-  },
+    },
   "direction": "rtl"
   "nameMap": {
     "he": "פעילות הבינאום, W3C",
-    "en": "\u2066'\u2067نشاط التدويل, W3C\u2069' is how you say 'i18n Activity, W3C' in Arabic.\u2069",
-    "es": "Actividad de internationalización, W3C",
     "ar": "نشاط التدويل، W3C"
-  }
+    "es": "\u2066Actividad de internationalización, W3C\u2069",
+    "en": "\u2066'\u2067نشاط التدويل, W3C\u2069' is how you say 'i18n Activity, W3C' in Arabic.\u2069",
+    }
   "type": "Note",
   "summaryMap": {
     "he": "פעילות הבינאום, W3C",
-    "en": "<span dir="ltr">'<span dir="rtl">نشاط التدويل, W3C</span>' is how you say 'i18n Activity, W3C' in Arabic.</span>",
-    "es": "Actividad de internationalización, W3C",
     "ar": "نشاط التدويل، W3C"
+    "es": "<span dir="ltr">Actividad de internationalización, W3C<span dir="ltr">",
+    "en": "<span dir="ltr">'<span dir="rtl">نشاط التدويل, W3C</span>' is how you say 'i18n Activity, W3C' in Arabic.</span>",
+    }
   }
-}
 ```
 ```
 {
