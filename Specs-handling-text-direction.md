@@ -47,6 +47,7 @@ for summary and content properties, use markup with dir attributes to establish 
 * if name has multiple lines, or summary/content have multiple paragraphs, each line/paragraph needs to be annotated with directional information
 * users are expected to use different approaches for notes vs summary/content, which is confusing  (and must be correctly done, eg. no control codes before `<p>`, no control codes inside inline markup, etc.)
 * all the usual problems with control codes (eg. difficult to use, may not be available on keyboard, even harder to edit, etc.)
+* if direction information has been established by a user manually setting the direction of a form field, or by direction of form field being inherited from higher in page, this information should be automatically captured and applied to the strings, rather than requiring information to be added to each string by the user
 
 
 ### Alternative suggestions
