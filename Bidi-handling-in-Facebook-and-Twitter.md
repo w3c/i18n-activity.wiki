@@ -66,7 +66,41 @@ The names of these states in Arabic are مصر, البحرين and الكويت 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f003.png)
 
 ###Comments:
-The 5 needs to be isolated from the Hebrew text to appear in the right place. The quotes will then follow.
+The first two arabic words need to be isolated from each other to appear in the right order. The comma will also follow.
+
+
+
+##test 4
+
+###Text used:
+
+Aroma - 3 reviews
+
+פיצה סגלה - 5 reviews
+
+פיצה סגלה Roma - 3 reviews
+
+###Should look like:
+
+ ![](https://www.w3.org/International/articles/inline-bidi-markup/index-data/restaurant-right.png)
+
+###Result:
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/t004.png)
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f004.png)
+
+###Comments:
+The number needs to be isolated from the preceding text. But there's an additional issue in that the overall directionality is no longer recognised as LTR.
+
+
+
+
+
+
+
 
 
 
