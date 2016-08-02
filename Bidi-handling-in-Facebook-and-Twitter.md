@@ -97,6 +97,29 @@ The number needs to be isolated from the preceding text. But there's an addition
 
 
 
+##test 5
+
+###Text used:
+
+The title is مفتاح معايير الويب! in Arabic.
+
+###Should look like:
+
+ ![](https://www.w3.org/International/articles/inline-bidi-markup/index-data/exclamation-right.gif)
+
+###Result:
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/t005.png)
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f005.png)
+
+###Comments:
+This is a simple case of the need for embedding, so that the exclamation mark appears in the right location.  
+
+The Twitter result is extremely bad, since the overall base direction was assumed for some reason to be RTL.  Very odd.
+
 
 
 
