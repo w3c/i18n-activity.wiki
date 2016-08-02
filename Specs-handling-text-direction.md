@@ -5,7 +5,7 @@
 * this is JSON
 * it essentially handles a message sent with metadata, rather than a list of items
 * structured objects, but some leaf objects contain multiple natural language strings
-* name property has no markup
+* name property has no markup; not clear whether it can have multiple paragraphs (ie. lines)
 * summary and content properties do support HTML markup
 * includes a mechanism for localised text, *Map equivalents used for localised strings
 * an object can contain several natural language strings, which may have different base directions
