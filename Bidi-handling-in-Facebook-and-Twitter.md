@@ -140,7 +140,7 @@ The Twitter result is extremely bad, since the overall base direction was assume
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f006.png)
 
 ###Comments:
-This is a dangerous problem. The MAC address is unreadable. Caused because of a lack of isolation of the MAC address from the Hebrew.
+This is a dangerous problem. The MAC address is not noticeably incorrect in Facebook. Caused because of a lack of isolation of the MAC address from the Hebrew.
 
 Note also, however, that the lack of an overall base direction is causing different displays in Twitter and Facebook.
 
