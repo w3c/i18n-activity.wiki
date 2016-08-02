@@ -47,6 +47,32 @@ We find the phrase 'פעילות הבינאום' 5 times on the page.
 The 5 needs to be isolated from the Hebrew text to appear in the right place. The quotes will then follow.
 
 
+##test 3
+
+###Text used:
+
+The names of these states in Arabic are مصر, البحرين and الكويت respectively.
+
+###Should look like:
+
+ ![](https://www.w3.org/International/articles/inline-bidi-markup/index-data/comma-right.gif)
+
+###Result:
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/t003.png)
+
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f003.png)
+
+###Comments:
+The 5 needs to be isolated from the Hebrew text to appear in the right place. The quotes will then follow.
+
+
+
+
+
+
 
 
 
