@@ -217,7 +217,7 @@ The number needs to be isolated from the preceding text. But there's an addition
 
 
 
-##test: placement of punctuation for embedded opposite direction text
+##Test, inline: placement of punctuation for embedded opposite direction text
 
 ###Text used:
 
@@ -235,10 +235,25 @@ The title is مفتاح معايير الويب! in Arabic.
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f005.png)
 
+
+###Text with control codes
+The title is ‫مفتاح معايير الويب!‬ in Arabic.
+
+The title is ⁧مفتاح معايير الويب!⁩ in Arabic.
+
+With LRM works in Facebook but DOES NOT WORK in Twitter.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc005.png)
+
+With RLI..PDI works in both on Firefox but fails on Chrome.
+
+
 ###Comments:
 This is a simple case of the need for embedding, so that the exclamation mark appears in the right location.  
 
-The Twitter result is extremely bad, since the overall base direction was assumed for some reason to be RTL.  Very odd.
+The first string with controls surrounds the Arabic phrase with RLE..PDF, the second with RLI..PDI.
+
+The Twitter result for RLE..PDF is extremely strange, since the overall base direction was assumed for some reason to be RTL.  Very odd.
 
 
 ##test: RTL text followed by a MAC address
