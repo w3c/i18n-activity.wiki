@@ -133,11 +133,11 @@ We find the phrase 'פעילות הבינאום' ‎5 times on the page.
 
 With LRM works in Facebook but DOES NOT WORK in Twitter.
 
- ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/fc002.png)
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc002.png)
 
 With RLI..PDI works in both on Firefox but fails on Chrome.
 
- ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/fc002a.png)
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc002a.png)
 
 
 
