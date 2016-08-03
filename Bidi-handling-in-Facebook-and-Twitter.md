@@ -245,7 +245,9 @@ With LRM works in Facebook but DOES NOT WORK in Twitter.
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc005.png)
 
-With RLI..PDI works in both on Firefox but fails on Chrome.
+With RLI..PDI works in Facebook on Firefox, but not Twitter (stray period), but both fail on Chrome.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc005a.png)
 
 
 ###Comments:
