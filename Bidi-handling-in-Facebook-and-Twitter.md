@@ -131,6 +131,8 @@ We find the phrase 'פעילות הבינאום' 5 times on the page.
 ###Text with control codes
 We find the phrase 'פעילות הבינאום' ‎5 times on the page.
 
+We find the phrase '⁧פעילות הבינאום⁩' 5 times on the page.
+
 With LRM works in Facebook but DOES NOT WORK in Twitter.
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc002.png)
@@ -144,10 +146,12 @@ With RLI..PDI works in both on Firefox but fails on Chrome.
 ###Comments:
 The 5 needs to be isolated from the Hebrew text to appear in the right place. The quotes will then follow.
 
-Control code used was LRM just before the 5.
+In first string, control code used was LRM just before the 5.
+
+In second, the Hebrew text was surrounded by RLI..PDI. (RLE..PDF is not useful here.)
 
 
-##test: sequential opposite-direction phrases
+##Test, inline: sequential opposite-direction phrases
 
 ###Text used:
 
@@ -165,8 +169,24 @@ The names of these states in Arabic are مصر, البحرين and الكويت 
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f003.png)
 
+
+###Text with control codes
+The names of these states in Arabic are مصر‎, البحرين and الكويت respectively.
+
+The names of these states in Arabic are ⁧مصر⁩, ⁧البحرين⁩ and ⁧الكويت⁩ respectively.
+
+With LRM works in Facebook but DOES NOT WORK in Twitter.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc003.png)
+
+With RLI..PDI works in both on Firefox but fails on Chrome.
+
+
 ###Comments:
 The first two arabic words need to be isolated from each other to appear in the right order. The comma will also follow.
+
+The first text with controls puts LRM just after the first Arabic word.  The second wraps each Arabic word in RLI..PDI (RLE..PDF is not effective here).
+
 
 
 
