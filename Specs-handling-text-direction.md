@@ -137,7 +137,7 @@ The following assumes that first strong heuristics are used to determine overall
   "type":"Annotation",
   "body": {
     "type" : "TextualBody",
-    "text" : "<p>פעילות הבינאום, W3C</p>",
+    "text" : "<p>פעילות הבינאום, W3C</p><p>HTML היא שפת סימון.</p>",
     "format" : "text/html",
     "language" : "he"
     "direction" : "rtl"
