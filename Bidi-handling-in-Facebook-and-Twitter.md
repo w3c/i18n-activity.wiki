@@ -13,7 +13,7 @@ I tried a sample of the tests using Unicode control characters in appropriate pl
 Of course, a major issue with using Unicode control characters is that many keyboards don't support them.
 
 
-##test: LTR phrase starting with embedded RTL phrase
+##Test, paragraph direction: LTR phrase starting with embedded RTL phrase
 
 ###Text used:
 
@@ -32,17 +32,16 @@ Of course, a major issue with using Unicode control characters is that many keyb
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f000.png)
 
 
-##Text with control codes
-We find the phrase 'פעילות הבינאום' ‎5 times on the page.
+###Text with control codes
+‎'نشاط التدويل، W3C' is how you say 'i18n Activity, W3C' in Arabic
 
 Works in both Facebook and Twitter.
 
 
 ###Comments:
-Without control codes, Twitter applies an overall LTR base direction, but cannot embed the RTL phrase as needed (as to be expected).
+Without control codes, Twitter applies an overall LTR base direction, but cannot embed the RTL phrase as needed (as to be expected). Facebook assumes that the overall direction is RTL because of the first strong character, and the result is badly ordered directional runs.
 
-Facebook assumes that the overall direction is RTL because of the first strong character, and the result is badly ordered directional runs.
-
+Control code added was LRM at very start of text.
 
 
 ##test: RTL phrase starting with embedded LTR phrase
