@@ -258,7 +258,7 @@ The first string with controls surrounds the Arabic phrase with RLE..PDF, the se
 The Twitter result for RLE..PDF is extremely strange, since the overall base direction was assumed for some reason to be RTL.  Very odd.
 
 
-##test: RTL text followed by a MAC address
+##Test, inline: RTL text followed by a MAC address
 
 ###Text used:
 
@@ -276,20 +276,23 @@ The Twitter result for RLE..PDF is extremely strange, since the overall base dir
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f006.png)
 
+
+###Text with control codes
+
+כתובת ‎01:02:aa:4a:bb:06
+
+כתובת ⁦01:02:aa:4a:bb:06⁩
+
+With LRM works in Facebook but DOES NOT WORK in Twitter.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc006.png)
+
+With RLI..PDI works in Facebook on Firefox, but not Twitter, but both fail on Chrome.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc006a.png)
+
+
 ###Comments:
-This is a dangerous problem. The MAC address is not noticeably incorrect in Facebook. Caused because of a lack of isolation of the MAC address from the Hebrew.
+This is a dangerous problem. The MAC address is not always noticeably incorrect. Caused because of a lack of isolation of the MAC address from the Hebrew. Note also, however, that the lack of an overall base direction is causing different displays in Twitter and Facebook.
 
-Note also, however, that the lack of an overall base direction is causing different displays in Twitter and Facebook.
-
-
-
-
-
-
-
-
-
-
-
-
-
+The first string with controls uses LRM immediately before the MAC address.  The second surrounds the MAC address with RLI..PDI (RLE..PDF is not effective for this problem).
