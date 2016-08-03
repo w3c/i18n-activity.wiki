@@ -44,7 +44,7 @@ Without control codes, Twitter applies an overall LTR base direction, but cannot
 Control code added was LRM at very start of text.
 
 
-##test: RTL phrase starting with embedded LTR phrase
+##Test, paragraph level: RTL phrase starting with embedded LTR phrase
 
 ###Text used:
 
@@ -62,14 +62,20 @@ HTML היא שפת סימון.
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f007.png)
 
+
+###Text with control codes
+‏HTML היא שפת סימון.
+
+Works in both Facebook and Twitter.
+
+
 ###Comments:
-Twitter gets this right, which seems to indicate that they are not using a simple first-strong algorithm.
+Twitter gets this right without control codes, which seems to indicate that they are not using a simple first-strong algorithm. Facebook falls into the expected trap of assuming that the overall base direction is LTR because of the first strong directional character being LTR. This produces a confusing failure in ordering.
 
-Facebook falls into the expected trap of assuming that the overall base direction is LTR because of the first strong directional character being LTR. This produces a confusing failure in ordering.
+Control code added was RLM at very start of text.
 
 
-
-##test: double-embedded changes in direction
+##Test, inline: double-embedded changes in direction
 
 ###Text used:
 
@@ -86,6 +92,18 @@ The title is "مدخل إلى C++" in Arabic.
 
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f001.png)
+
+###Text with control codes
+The title is "‫مدخل إلى ‪C++‬‬" in Arabic.
+
+The title is "⁧مدخل إلى ⁦C++⁩⁩" in Arabic.
+
+With RLE/LRE works in Facebook but DOESN'T WORK in Twitter.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/tc001.png)
+
+With RLI/LIR works in both in Firefox, but doesn't work with either in Chrome.
+
 
 ###Comments:
 This is to be expected. There are two inline changes of base direction here that can't be autodetected. Users would need to add control characters to get the right result.
