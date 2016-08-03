@@ -1,12 +1,16 @@
 This page checks how well Facebook and Twitter manage with various bidi scenarios using plain text.
 
-I pasted the text into my own accounts and show the results as pictures. I have still to check whether the results would differ if certain parameters were changed in my browser or settings, although there seems to already be evidence of issues with the setup i have.
+I pasted the text into my own accounts and show the results as pictures. I don't think i would have got different results if i had a different platform (certainly changing the language preference for the browser didn't seem to make any difference), but if anyone knows differently, please let me know.
 
 Note that simple paragraphs consisting only of RTL characters should work fine.  Paragraphs that start with an appropriate first strong character and have an embedded phrase in the opposite direction should also work fine as long as there are no punctuation marks or numbers involved.
 
+The first couple of tests fail because the overall paragraph direction is misunderstood, due to the first character not being of the appropriate strong directional type. The paragraph direction needs to be overridden for these examples.
+
 Many of the tests fail inevitably because inline controls are needed to establish embeddings or isolation.
 
-There are some tests, however, that fail because the overall paragraph direction is misunderstood, due to the first character not being of the appropriate strong directional type. The paragraph direction needs to be overridden for these examples.
+I tried a sample of the tests using Unicode control characters in appropriate places, and they seemed to mostly, but not always, resolve the problem.
+
+Of course, a major issue with using Unicode control characters is that many keyboards don't support them.
 
 
 ##test: LTR phrase starting with embedded RTL phrase
