@@ -106,10 +106,10 @@ With RLI/LIR works in both in Firefox, but doesn't work with either in Chrome.
 
 
 ###Comments:
-This is to be expected. There are two inline changes of base direction here that can't be autodetected. Users would need to add control characters to get the right result.
+There are two inline changes of base direction here that can't be autodetected. Users would need to add nesting control characters around the whole title (RTL) and around C++ (LTR) to get the right result.
 
 
-##test: RTL text followed by a number that is part of the LTR text
+##Test: RTL text followed by a number that is part of the LTR text
 
 ###Text used:
 
@@ -131,7 +131,14 @@ We find the phrase 'פעילות הבינאום' 5 times on the page.
 ###Text with control codes
 We find the phrase 'פעילות הבינאום' ‎5 times on the page.
 
-Works in Facebook but DOES NOT WORK in Twitter.
+With LRM works in Facebook but DOES NOT WORK in Twitter.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/fc002.png)
+
+With RLI..PDI works in both on Firefox but fails on Chrome.
+
+ ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/fc002a.png)
+
 
 
 ###Comments:
