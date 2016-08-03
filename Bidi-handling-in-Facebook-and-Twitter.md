@@ -8,7 +8,7 @@ The first couple of tests fail because the overall paragraph direction is misund
 
 Many of the tests fail inevitably because inline controls are needed to establish embeddings or isolation.
 
-I tried a sample of the tests using Unicode control characters in appropriate places, and they seemed to mostly, but not always, resolve the problem.
+I tried a sample of the tests using Unicode control characters in appropriate places, and they seemed to resolve the problem.
 
 Of course, a major issue with using Unicode control characters is that many keyboards don't support them.
 
