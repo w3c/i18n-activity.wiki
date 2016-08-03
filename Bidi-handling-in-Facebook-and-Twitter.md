@@ -114,7 +114,7 @@ We find the phrase 'פעילות הבינאום' 5 times on the page.
 ###Text with control codes
 We find the phrase 'פעילות הבינאום' ‎5 times on the page.
 
-Works in both Facebook and Twitter.
+Works in Facebook but DOES NOT WORK in Twitter.
 
 
 ###Comments:
