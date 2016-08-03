@@ -31,11 +31,17 @@ Of course, a major issue with using Unicode control characters is that many keyb
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f000.png)
 
+
+##Text with control codes
+We find the phrase 'פעילות הבינאום' ‎5 times on the page.
+
+Works in both Facebook and Twitter.
+
+
 ###Comments:
-Twitter applies an overall LTR base direction, but cannot embed the RTL phrase as needed (as to be expected).
+Without control codes, Twitter applies an overall LTR base direction, but cannot embed the RTL phrase as needed (as to be expected).
 
 Facebook assumes that the overall direction is RTL because of the first strong character, and the result is badly ordered directional runs.
-
 
 
 
@@ -104,8 +110,17 @@ We find the phrase 'פעילות הבינאום' 5 times on the page.
 
  ![](https://www.w3.org/International/tests/bidi-plaintext-social-media/f002.png)
 
+
+###Text with control codes
+We find the phrase 'פעילות הבינאום' ‎5 times on the page.
+
+Works in both Facebook and Twitter.
+
+
 ###Comments:
 The 5 needs to be isolated from the Hebrew text to appear in the right place. The quotes will then follow.
+
+Control code used was LRM just before the 5.
 
 
 ##test: sequential opposite-direction phrases
