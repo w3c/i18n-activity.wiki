@@ -1,4 +1,4 @@
-1. [https://github.com/w3c/alreq](https://github.com/w3c/alreq) open/close notified to public-i18n-arabic
+1. [https://github.com/w3c/alreq](https://github.com/w3c/alreq) (_open/close notified to public-i18n-arabic_)
 1. * [https://github.com/w3c/bp-i18n-specdev](https://github.com/w3c/bp-i18n-specdev)
 1. * [https://github.com/w3c/charmod-norm](https://github.com/w3c/charmod-norm)
 1. * [https://github.com/w3c/clreq](https://github.com/w3c/clreq)
