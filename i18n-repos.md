@@ -15,9 +15,9 @@ The repo link is followed by the mailing list which is notified of changes. Noti
 1. https://github.com/w3c/jlreq    _.... TBD_
 1. https://github.com/w3c/klreq    _.... public-i18n-cjk_
 1. https://github.com/w3c/ltli    _.... www-international_
-1. * [https://github.com/w3c/mlreq](https://github.com/w3c/mlreq)
-1. * [https://github.com/w3c/predefined-counter-styles](https://github.com/w3c/predefined-counter-styles)
-1. * [https://github.com/w3c/string-search](https://github.com/w3c/string-search)
-1. * [https://github.com/w3c/tlreq](https://github.com/w3c/tlreq)
-1. * [https://github.com/w3c/typography](https://github.com/w3c/typography)
-1. * [https://github.com/w3c/unicode-xml](https://github.com/w3c/unicode-xml)
+1. https://github.com/w3c/mlreq
+1. https://github.com/w3c/predefined-counter-styles    _.... www-international_
+1. https://github.com/w3c/string-search    _.... www-international_
+1. https://github.com/w3c/tlreq    _.... TBD_
+1. https://github.com/w3c/typography    _.... www-international_
+1. https://github.com/w3c/unicode-xml    _.... www-international_
