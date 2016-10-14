@@ -1,6 +1,8 @@
-1. [https://github.com/w3c/alreq](https://github.com/w3c/alreq)    _--> public-i18n-arabic_
-1. * [https://github.com/w3c/bp-i18n-specdev](https://github.com/w3c/bp-i18n-specdev)
-1. * [https://github.com/w3c/charmod-norm](https://github.com/w3c/charmod-norm)
+The repo link is followed by an indication of which mailing list is notified of changes. Notifications are only of opening and closing of issues unless an asterisk is used.
+
+1. [https://github.com/w3c/alreq](https://github.com/w3c/alreq)    _.... public-i18n-arabic_
+1. <https://github.com/w3c/bp-i18n-specdev>    _.... www-international_
+1. <https://github.com/w3c/charmod-norm    _.... www-international_
 1. * [https://github.com/w3c/clreq](https://github.com/w3c/clreq)
 1. * [https://github.com/w3c/elreq](https://github.com/w3c/elreq)
 1. * [https://github.com/w3c/i18n-activity](https://github.com/w3c/i18n-activity)
