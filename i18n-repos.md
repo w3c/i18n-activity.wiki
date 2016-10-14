@@ -3,7 +3,7 @@ The repo link is followed by the mailing list which is notified of changes. Noti
 1. https://github.com/w3c/alreq    _.... public-i18n-arabic_
 1. https://github.com/w3c/bp-i18n-specdev    _.... www-international_
 1. https://github.com/w3c/charmod-norm    _.... www-international_
-1. https://github.com/w3c/clreq    _.... none*_
+1. https://github.com/w3c/clreq    _.... TBD_
 1. https://github.com/w3c/elreq    _.... public-i18n-ethiopic_
 1. https://github.com/w3c/i18n-activity    _.... public-i18n-core_
 1. https://github.com/w3c/i18n-checker    _.... www-international_
