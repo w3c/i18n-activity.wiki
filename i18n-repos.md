@@ -2,7 +2,7 @@
 * [https://github.com/w3c/bp-i18n-specdev](https://github.com/w3c/bp-i18n-specdev)
 * [https://github.com/w3c/charmod-norm](https://github.com/w3c/charmod-norm)
 * [https://github.com/w3c/clreq](https://github.com/w3c/clreq)
-* [https://github.com/w3c/clreq](https://github.com/w3c/clreq)
+* [https://github.com/w3c/elreq](https://github.com/w3c/elreq)
 * [https://github.com/w3c/i18n-activity](https://github.com/w3c/i18n-activity)
 * [https://github.com/w3c/i18n-checker](https://github.com/w3c/i18n-checker)
 * [https://github.com/w3c/i18n-discuss](https://github.com/w3c/i18n-discuss)
