@@ -51,6 +51,8 @@ Every file should contain the following, worded as concisely as possible (withou
 
 All test files should test a single, specific thing. If you want to test multiple aspects of an issue, create multiple test files.
 
+Generally, tests should display only the "Test passes if..." sentence and the test data itself. Occasionally, some additional controls may be added. Other information describing the test, how it works, or so on, should be included in comments inside the source, rather than appearing to the viewer.  This makes it easier for a person scoring the tests to do so quickly, seeing only essential information. (In the i18n test framework, the assertion and the title are displayed alongside the actual test file.)
+
 Let's look at these in a little more detail.
 
 #### The title
