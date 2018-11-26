@@ -2,11 +2,11 @@ The Internationalization Working Group has created a large number of tests, acce
 
 ## Creating tests for the i18n test suite
 
-Basically, the test format we use conforms to that of the [WPT documentation](https://web-platform-tests.org/). However, there are some differences between our approach to test development and that of WPT, because our audience is different.  Here we provide some essential guidelines for i18n tests.
+Basically, the test format we use conforms to that of the [WPT documentation](https://web-platform-tests.org/), and you should be familiar with those guidelines. You should also look at existing tests in the test suite to get some ideas about how to create similar tests. There are also some differences between our approach to test development and that of WPT, because our audience is different.  Here we provide some essential guidelines for i18n tests.
 
 ### Test outline
 
-Here is an example test file:
+Here is an example of a typical, short test file:
 
 ```
 <!DOCTYPE html>
@@ -35,4 +35,54 @@ font-size: 8em;
 </body>
 </html>
 ```
+
+## Basics
+Every file should have `lang="en"` in the HTML tag (unless it is testing language), and should have `<meta charset="utf-8"/> (unless testing character encodings).
+
+No line in the file should end with superfluous white space.  If you are testing spaces at the end of a line, use &#0020; to represent the space. (This rule exists because WPT tests require it.)
+
+Every file should contain the following, worded as concisely as possible (without being obscure!):
+- a title element
+- a `meta name="assert"` element
+- a `link rel="help"` element
+- a `link rel="author"` element
+- a `div` at the start of the body that gives instructions on how to tell if the test passes/fails
+- the test itself
+
+All test files should test a single, specific thing. If you want to test multiple aspects of an issue, create multiple test files.
+
+Let's look at these in a little more detail.
+
+### The title
+The title element is used in the test suite to help people spot a particular test at a glance. Ideally, every title should be unique to its test, and give an idea of what the test is about and how it differs from others. Conventionally, i18n tests use all lowercase.
+
+### The assertion
+**You must always include an assertion.** The assertion tells you what the test sets out to check, and is one of the most important parts of the test. Without an assertion, reviewers and people looking at the results page cannot be sure what the test is about.
+
+Writing an assertion is also good for you as a test writer, because it ensures that you have a clear idea what specifically you are setting out to test, and helps you ensure that you are testing a single thing. The assertion should also be as concise as possible.
+
+If this is an exploratary test, rather than one that tests a specific part of a specification, you should start the assertion with "[exploratory] ". Be sure to spell it correctly, as the test framework looks for this.
+
+### Help metadata
+Use the `href` attribute to point to the section in the spec that describes the feature you are testing. This is picked up by the test framework.
+
+If this is an exploratary test (so there is no actual spec test), try to point to a section that describes something similar.
+
+### Author metadata
+This is useful if we need to change the test later, since it allows us to notify or consult the original author, where needed.
+
+If you modify a test, you should add another such `meta` element.
+
+### The style section
+When testing CSS features, it's usually helpful to add the relevant declarations at the start of the `style` element, and indicate which style declarations are not actually relevant to the test itself (see the example above).
+
+### The instructions
+When a test is displayed, people will want to know whether it passes or fails. It is essential that you indicate, as concisely as possible, what conditions indicate a pass.
+
+The instructions will be displayed at the top of the page, and should always start with "Test passes if ...".
+
+If you want to add further details, or provide controls for the use of the person looking at the test, include these in a separate div immediately below.
+
+### The test
+The markup for a test is typically included in a `div` with an id and class called `test`.
 
