@@ -156,21 +156,21 @@ This is an example of a test that writes the text of the test over the reference
 	}
 .test, .ref { font-size: 200%; line-height: 2.5em; font-family: 'Gentium Plus', 'Noto Serif', 'Noto Sans', webfont, sans-serif; }
 .test span, .ref span { margin-right: 0; white-space: nowrap; }
-.ref span { color: red; }  .ref { z-index: -100; }
+_.ref span { color: red; }  .ref { z-index: -100; }_
 span { display: inline-block; min-width: 2em; }
-.ref, .test { position:absolute; top:0; }
+_.ref, .test { position:absolute; top:0; }_
 /* the CSS above is not part of the test */
 
 .test { text-transform: capitalize; }
 </style>
 </head>
 <body>
-<p class="instructions">Test passes if there is no red.</p>
+<p class="instructions">Test passes _if there is no red_.</p>
 
-<div style="position:relative">
+_<div style="position:relative">_
 <div class="test" lang="nl">ijsland</div>
 <div class="ref">IJsland</div>
-</div>
+_</div>_
 </body>
 </html>
 ```
