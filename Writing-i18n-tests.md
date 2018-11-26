@@ -136,7 +136,7 @@ In some cases, it is useful to change the font used in the test, especially for 
 ```
 
 #### Overlaying test and reference text
-This is an example of a test that writes the text of the test over the reference text. The latter is coloured red, so that any differences show through.  Particularly where there are several things to check (such as in text transform tests), this makes it much easier for people to see the differences, however, as noted above, these tests will need to be changed before porting to the WPT repository.
+This is an example of a test that writes the text of the test over the reference text (relevant lines are marked with an initial *). The latter is coloured red, so that any differences show through.  Particularly where there are several things to check (such as in text transform tests), this makes it much easier for people to see the differences, however, as noted above, these tests will need to be changed before porting to the WPT repository.
 ```
 <!DOCTYPE html>
 <html  lang="en" >
@@ -156,9 +156,9 @@ This is an example of a test that writes the text of the test over the reference
 	}
 .test, .ref { font-size: 200%; line-height: 2.5em; font-family: 'Gentium Plus', 'Noto Serif', 'Noto Sans', webfont, sans-serif; }
 .test span, .ref span { margin-right: 0; white-space: nowrap; }
-_.ref span { color: red; }  .ref { z-index: -100; }_
 span { display: inline-block; min-width: 2em; }
-_.ref, .test { position:absolute; top:0; }_
+*.ref span { color: red; }  .ref { z-index: -100; }
+*.ref, .test { position:absolute; top:0; }
 /* the CSS above is not part of the test */
 
 .test { text-transform: capitalize; }
@@ -167,10 +167,10 @@ _.ref, .test { position:absolute; top:0; }_
 <body>
 <p class="instructions">Test passes _if there is no red_.</p>
 
-_<div style="position:relative">_
+*<div style="position:relative">
 <div class="test" lang="nl">ijsland</div>
 <div class="ref">IJsland</div>
-_</div>_
+*</div>
 </body>
 </html>
 ```
