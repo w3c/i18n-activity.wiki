@@ -96,3 +96,39 @@ The tests we develop for i18n are different from WPT because they are used educa
 4. We prefer overlaying tests and references, where feasible, because it makes it easier for humans to grok the differences.  This doesn't work as well for WPT variants of the test, since there tends to be some subpixel leaking of colour, so we need to change those tests before porting them to WPT. Hopefully, it's just a question of taking out the CSS that does the overlay.
 5. We need to be able to group and arrange test results in a way that ‘tells a story’ or illustrates how a feature works.
 6. We are less interested in nightly results than in results for production versions of browsers – the latter are the main focus for content authors. If we do record results for nightlies, we also record them for the latest released version of a browser.
+
+
+## Optional extras
+This section provides some bits of code that may be useful.
+
+#### Referencing fonts
+Some special fonts are available for tests, including monospaced fonts. If you need to use them, check with the W3C staff.
+
+It is often useful to use a webfont, either to avoid spatial variation across devices, or sometimes just to ensure that the person running a test can see all the characters. We typically use webfonts derived from Google's Noto fonts.  Here is an example of some code you would put at the start of your `style` element for that:
+```
+@font-face {
+font-family: 'webfont';
+src: url('../../../fonts/noto/NotoSerifDevanagari-regular.woff2') format('woff');
+font-weight: normal;
+font-style: normal;
+}
+.test, .ref { font-family: webfont, serif; ... }
+```
+
+#### Allowing the user to change the font
+In some cases, it is useful to change the font used in the test, especially for exploratory tests. Here is some code you can use for that.
+```
+<div class="control">Change the font: 
+<select onchange="document.getElementById('test').style.fontFamily = this.value; return false;">
+<option value="0">Select...</option>
+<option value="Al Bayan">Al Bayan</option>
+<option value="Baghdad">Baghdad</option>
+<option value="Decotype Naskh">Decotype Naskh</option>
+<option value="Geeza Pro">Geeza Pro</option>
+<option value="KufiStandardGK">KufiStandardGK</option>
+<option value="Nadeem">Nadeem</option>
+<option value="Damascus">Damascus</option>
+...
+</select>
+ </div>
+```
