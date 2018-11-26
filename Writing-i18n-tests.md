@@ -120,6 +120,10 @@ font-style: normal;
 #### Allowing the user to change the font
 In some cases, it is useful to change the font used in the test, especially for exploratory tests. Here is some code you can use for that.
 ```
+<p>Change the font to <input id="fontFamily" type="text" onChange="setFont(this.value)"/></p>
+```
+If you think it's useful to provide a list of fonts, you could use the following code:
+```
 <div class="control">Change the font: 
 <select onchange="document.getElementById('test').style.fontFamily = this.value; return false;">
 <option value="0">Select...</option>
@@ -133,6 +137,12 @@ In some cases, it is useful to change the font used in the test, especially for 
 ...
 </select>
  </div>
+```
+
+#### Changing the font size
+To allow the person viewing the test to increase/decrease the font size, you could use the following code. Note that you should only do this where there is some need (typically in exploratory tests only).
+```
+<p>Set font size&nbsp;<input id="fontSize" min="10" max="120" step="1" value="36" oninput="document.getElementById('sizeOfFont').textContent = this.value; tests = document.querySelectorAll('.test'); for (let i=0;i<tests.length;i++) { tests[i].style.fontSize = this.value+'px';}" style="width:40%; margin-left: 5%;" type="range"/> <span id="sizeOfFont" style="font-size:80%;">36</span>px</p>
 ```
 
 #### Overlaying test and reference text
@@ -174,3 +184,12 @@ span { display: inline-block; min-width: 2em; }
 </body>
 </html>
 ```
+
+#### Changing the width of the test bounding box
+In some cases (eg. when exploring line breaking behaviour) it can be useful to allow the person reading the page to expand or shrink the width of the box containing the test data.  Here is some code you could use for that.
+```
+<div id="advice"> Use the slider to adjust the width of the box.<br/>
+<input id="fontSizeSlider" min="10" max="90" step=".25" value="90" oninput="document.getElementById('sizeIndicator').textContent = Math.floor(window.innerWidth/100*this.value); tests = document.querySelectorAll('.test'); for (let i=0;i<tests.length;i++) { tests[i].style.width = this.value+'%';}" style="width:80%; margin-left: 5%;" type="range"> <span id="sizeIndicator" style="font-size:80%;">90</span>px</div>
+<script>document.getElementById('sizeIndicator').textContent = Math.floor(window.innerWidth/100*90)</script>
+```
+That code will allow the user to simultaneously alter the width of all divs with the class name `test`.
