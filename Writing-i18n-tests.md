@@ -39,7 +39,7 @@ font-size: 8em;
 #### Basics
 Every file should have `lang="en"` in the HTML tag (unless it is testing language), and should have `<meta charset="utf-8"/>` (unless testing character encodings).
 
-No line in the file should end with superfluous white space.  If you are testing spaces at the end of a line, use &#0020; to represent the space. (This rule exists because WPT tests require it.)
+No line in the file should end with superfluous white space.  If you are testing spaces at the end of a line, use `&#0020;` to represent the space. (This rule exists because WPT tests require it.)
 
 Every file should contain the following, worded as concisely as possible (without being obscure!):
 - a title element
