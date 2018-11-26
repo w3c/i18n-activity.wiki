@@ -195,7 +195,7 @@ In some cases (eg. when exploring line breaking behaviour) it can be useful to a
 That code will allow the user to simultaneously alter the width of all divs with the class name `test`.
 
 ## Adding the tests to the i18n test suite
-This is done by the W3C staff person.  They will bundle up your tests, or add them to other bundles, then generate links between the tests and a results page.
+This is done by the W3C staff person.  They will bundle up your tests, or add them to other bundles, add them to the test framework, and create a results page.
 
 ## Providing test results
 Anyone can submit results for a test, or set of tests.  Follow [the online instructions](https://w3c.github.io/i18n-tests/howto) while looking at a test, and then send the results to the W3C staff person.
