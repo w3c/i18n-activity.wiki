@@ -61,14 +61,14 @@ In the i18n test results pages, if you include a colon in the title, only the te
 #### The assertion
 **You must always include an assertion.** The assertion tells you what the test sets out to check, and is one of the most important parts of the test. Without an assertion, reviewers and people looking at the results page cannot be sure what the test is about.
 
-Writing an assertion is also good for you as a test writer, because it ensures that you have a clear idea what specifically you are setting out to test, and helps you ensure that you are testing a single thing. The assertion should also be as concise as possible.
+Writing an assertion is also good for you as a test writer, because it ensures that you have a clear idea what specifically you are setting out to test, and helps you ensure that you are testing a single thing. The assertion should be as concise as possible.
 
 If this is an exploratory test, rather than one that tests a specific part of a specification, you should start the assertion with "[exploratory] ". Be sure to spell it correctly, as the test framework looks for this.
 
 #### Help metadata
 Use the `href` attribute to point to the section in the spec that describes the feature you are testing. This is picked up by the test framework.
 
-If this is an exploratory test (so there is no actual spec test), try to point to a section of a spec that describes something similar.
+If this is an exploratory test (so there is no actual spec text), try to point to a section of a spec that describes something similar.
 
 #### Author metadata
 This is useful if we need to change the test later, since it allows us to notify or consult the original author, where needed.
