@@ -88,9 +88,9 @@ When testing CSS features, it's usually helpful to add the relevant declarations
 #### The instructions
 When a test is displayed, people will want to know whether it passes or fails. It is essential that you indicate, as concisely as possible, what conditions indicate a pass.
 
-The instructions will be displayed at the top of the page, and should always start with "Test passes if ...".
+The instructions will be displayed at the top of the page, and should always contain "Test passes if ...". You may precede or follow that with brief instructions, such as "Double-click on the middle word."
 
-If you want to add further details, or provide controls for the use of the person looking at the test, include these in a separate div immediately below.
+If you want to add further details, or provide controls for the use of the person looking at the test, include these in a separate div immediately below. Further details may be statements such as "Skip this test is vertical text is not supported."
 
 #### The test
 The markup for a test is typically included in a `div` with an id and class called `test`.
