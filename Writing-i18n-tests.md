@@ -86,3 +86,13 @@ If you want to add further details, or provide controls for the use of the perso
 #### The test
 The markup for a test is typically included in a `div` with an id and class called `test`.
 
+## Differences between i18n and WPT tests
+
+The tests we develop for i18n are different from WPT because they are used educationally and target authors, they are not just for machine testing. This creates differences such as the following:
+
+1. We are most interested in tests that show whether the basic functionality works, and less interested in edge-cases.
+2. We prefer tests that allow you to see the feature in action, especially if it involves writing systems, rather than just producing a green box via a script. Therefore many of our tests use actual text in a given writing system, and we sometimes create the same test using a variety of writing systems for the text.
+3. Many of the tests we run cannot be automated.
+4. We prefer overlaying tests and references, where feasible, because it makes it easier for humans to grok the differences.  This doesn't work as well for WPT variants of the test, since there tends to be some subpixel leaking of colour, so we need to change those tests before porting them to WPT. Hopefully, it's just a question of taking out the CSS that does the overlay.
+5. We need to be able to group and arrange test results in a way that ‘tells a story’ or illustrates how a feature works.
+6. We are less interested in nightly results than in results for production versions of browsers – the latter are the main focus for content authors. If we do record results for nightlies, we also record them for the latest released version of a browser.
