@@ -56,6 +56,8 @@ Let's look at these in a little more detail.
 #### The title
 The title element is used in the test suite to help people spot a particular test at a glance. Ideally, every title should be unique to its test, and give an idea of what the test is about and how it differs from others. Conventionally, i18n tests use all lowercase.
 
+In the i18n test results pages, if you include a colon in the title, only the text following the colon is displayed. For example, `<title>CSS3 Text, text transform: capitalize, Dutch IJ</title>` will be displayed as `capitalize, Dutch IJ` in the left column of a results table.
+
 #### The assertion
 **You must always include an assertion.** The assertion tells you what the test sets out to check, and is one of the most important parts of the test. Without an assertion, reviewers and people looking at the results page cannot be sure what the test is about.
 
@@ -131,4 +133,44 @@ In some cases, it is useful to change the font used in the test, especially for 
 ...
 </select>
  </div>
+```
+
+#### Overlaying test and reference text
+This is an example of a test that writes the text of the test over the reference text. The latter is coloured red, so that any differences show through.  Particularly where there are several things to check (such as in text transform tests), this makes it much easier for people to see the differences, however, as noted above, these tests will need to be changed before porting to the WPT repository.
+```
+<!DOCTYPE html>
+<html  lang="en" >
+<head>
+<meta charset="utf-8"/>
+<title>text transform capitalize, Dutch IJ</title>
+<meta name="assert" content="[exploratory] The brower tailors text-transform: capitalize to put both I and J in titlecase at the start of a word when the language is Dutch.">
+<link rel='author' title='r12a' href='mailto:ishida@w3.org'>
+<link rel='help' href='http://dev.w3.org/csswg/css-text-3/#text-transform'>
+<link rel="match" href="reference/text-transform-tailoring-001-ref.html">
+<style type='text/css'>
+@font-face {
+	font-family: 'webfont';
+	src: url('../../fonts/sil/GentiumPlus-regular.woff2') format('woff');
+	font-weight: normal;
+	font-style: normal;
+	}
+.test, .ref { font-size: 200%; line-height: 2.5em; font-family: 'Gentium Plus', 'Noto Serif', 'Noto Sans', webfont, sans-serif; }
+.test span, .ref span { margin-right: 0; white-space: nowrap; }
+.ref span { color: red; }  .ref { z-index: -100; }
+span { display: inline-block; min-width: 2em; }
+.ref, .test { position:absolute; top:0; }
+/* the CSS above is not part of the test */
+
+.test { text-transform: capitalize; }
+</style>
+</head>
+<body>
+<p class="instructions">Test passes if there is no red.</p>
+
+<div style="position:relative">
+<div class="test" lang="nl">ijsland</div>
+<div class="ref">IJsland</div>
+</div>
+</body>
+</html>
 ```
