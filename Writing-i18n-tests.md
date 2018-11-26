@@ -51,9 +51,14 @@ Every file should contain the following, worded as concisely as possible (withou
 
 All test files should test a single, specific thing. If you want to test multiple aspects of an issue, create multiple test files.
 
-Generally, tests should display only the "Test passes if..." sentence and the test data itself. Occasionally, some additional controls may be added. Other information describing the test, how it works, or so on, should be included in comments inside the source (and then only where useful), rather than appearing to the viewer.  This makes it easier for a person scoring the tests to do so quickly, seeing only essential information. (In the i18n test framework, the assertion and the title are displayed alongside the actual test file, so there is no need to repeat them on the surface of the test file itself.)
-
 Let's look at these in a little more detail.
+
+#### What information should be displayed by a test file
+Generally, tests should display only the "Test passes if..." sentence and the test data itself. Occasionally, some additional controls may be added. 
+
+Other information describing the test, how it works, or so on, should be included in comments inside the source (and then only where useful), rather than appearing to the viewer.  This makes it easier for a person scoring the tests to do so quickly, seeing only essential information. 
+
+In the i18n test framework, the assertion and the title are displayed alongside the actual test file, so there is no need to repeat them on the surface of the test file itself.
 
 #### The title
 The title element is used in the test suite to help people spot a particular test at a glance. Ideally, every title should be unique to its test, and give an idea of what the test is about and how it differs from others. Conventionally, i18n tests use all lowercase.
