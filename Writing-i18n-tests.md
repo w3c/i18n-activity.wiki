@@ -1,5 +1,8 @@
 The Internationalization Working Group has created a large number of tests, accessed via a test framework, and provides results for those tests. To find tests and results, see the [test index page](https://www.w3.org/International/tests/). We port tests to the Web Platform Tests repository, but some of our tests are exploratory or test features not described in W3C specifications.
 
+Tests are particularly useful for the gap-analysis work we are doing in layout requirements groups. This page is intended to help people in those groups write tests that can be used for those documents.
+
+
 ## Creating tests for the i18n test suite
 
 Basically, the test format we use conforms to that of the [WPT documentation](https://web-platform-tests.org/), and you should be familiar with those guidelines. You should also look at existing tests in the test suite to get some ideas about how to create similar tests. There are also some differences between our approach to test development and that of WPT, because our audience is different.  Here we provide some essential guidelines for i18n tests.
