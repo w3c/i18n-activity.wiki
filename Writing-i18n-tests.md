@@ -66,11 +66,14 @@ All test files should test a single, specific thing. If you want to test multipl
 Let's look at these in a little more detail.
 
 #### What information should be displayed by a test file
-Generally, tests should display only the "Test passes if..." sentence and the test data itself. Occasionally, some additional controls may be added. 
+Although WPT tests are expected to be minimal in terms of displayed information, tests in the i18n test suite are designed to be informative, so that they can be readily understood when linked to from educational resources or gap-analysis documents, etc. (When a test is ported to the WPT repository, the superfluous information is removed, so it is good to keep that information on separate lines, to make it easy for the person converting the test.)
 
-Other information describing the test, how it works, or so on, should be included in comments inside the source (and then only where useful), rather than appearing to the viewer.  This makes it easier for a person scoring the tests to do so quickly, seeing only essential information. 
+The example test above shows a 'skip directive'. These are control tests.  In the example above, it's important to establish whether text-shadow works at all, before looking at its effect on cursive scripts.  If it doesn't work, the test result is invalid. There may be more than one skip directive. (While porting to WPT format, these control tests may be converted to associated ref tests.)
 
-In the i18n test framework, the assertion and the title are displayed alongside the actual test file, so there is no need to repeat them on the surface of the test file itself.
+At the bottom of the test above is an info div. The first paragraph captures the assertion and displays it. There should be no need to change that paragraph.
+
+After the paragraph is a list.  The first item in the list should briefly describe how the test works.  If there is a skip directive, there should be a list item describing its relevance.  Other list items may be needed to indicate other relevant information. 
+
 
 #### The title
 The title element is used in the test suite to help people spot a particular test at a glance. Ideally, every title should be unique to its test, and give an idea of what the test is about and how it differs from others. Conventionally, i18n tests use all lowercase.
