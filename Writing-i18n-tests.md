@@ -70,7 +70,7 @@ Although WPT tests are expected to be minimal in terms of displayed information,
 
 The example test above shows a 'skip directive'. These are control tests.  In the example above, it's important to establish whether text-shadow works at all, before looking at its effect on cursive scripts.  If it doesn't work, the test result is invalid. There may be more than one skip directive. (While porting to WPT format, these control tests may be converted to associated ref tests.)
 
-At the bottom of the test above is an info div. The first paragraph captures the assertion and displays it. There should be no need to change that paragraph.
+At the bottom of the test is an info div. The first paragraph captures the assertion and displays it. There should be no need to change that paragraph.
 
 After the paragraph is a list.  The first item in the list should briefly describe how the test works.  If there is a skip directive, there should be a list item describing its relevance.  Other list items may be needed to indicate other relevant information. 
 
@@ -120,6 +120,7 @@ The tests we develop for i18n are different from WPT because they are used educa
 4. We prefer overlaying tests and references, where feasible, because it makes it easier for humans to grok the differences.  This doesn't work as well for WPT variants of the test, since there tends to be some subpixel leaking of colour, so we need to change those tests before porting them to WPT. Hopefully, it's just a question of taking out the CSS that does the overlay.
 5. We need to be able to group and arrange test results in a way that ‘tells a story’ or illustrates how a feature works.
 6. We are less interested in nightly results than in results for production versions of browsers – the latter are the main focus for content authors. If we do record results for nightlies, we also record them for the latest released version of a browser.
+7. As previously described, WPT tests are minimal in terms of displayed information, whereas i18n test suite tests provide explanations about how the tests work for the reader.
 
 
 ## Optional extras
