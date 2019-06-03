@@ -54,11 +54,12 @@ No line in the file should end with superfluous white space.  If you are testing
 
 Every file should contain the following, worded as concisely as possible (without being obscure!):
 - a title element
-- a `meta name="assert"` element
+- a `meta name="assert" id="assert"` element
 - a `link rel="help"` element
 - a `link rel="author"` element
 - a `div` at the start of the body that gives instructions on how to tell if the test passes/fails
 - the test itself
+- an `info` section that grabs the assertion and describes how the test works
 
 All test files should test a single, specific thing. If you want to test multiple aspects of an issue, create multiple test files.
 
