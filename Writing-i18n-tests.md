@@ -17,9 +17,10 @@ Here is an example of a typical, short test file:
 <head>
 <meta charset="utf-8">
 <title>arabic text-shadow</title>
-<meta name="assert" content="[exploratory] text-shadow on cursive Arabic text doesn't break the joins">
+<meta name="assert" id="assert" content="[exploratory] text-shadow on cursive Arabic text doesn't break the joins">
 <link rel="help" href="https://drafts.csswg.org/css-text-decor-3/#text-shadow-property">
-<link rel="author" title="r12a" href="mailto:ishida@w3.org">
+<link rel="author" title="r12a" href="mailto:r12a@w3.org">
+<link rel="stylesheet" href="../../fonts/metadata_styles.css"/>
 <style>
 #test { text-shadow: -6px 4px 2px pink; }
 
@@ -31,10 +32,20 @@ font-size: 8em;
 </style>
 </head>
 <body>
-<div>Test passes if there are no pink lines between joined characters.</div>
+<div>
+<em>Skip if the word to the right has no shading: <span style="text-shadow: -6px 4px 2px pink;" id="control">linebreak</span></em><br>
+Test passes if there are no pink lines between joined characters.
+</div>
 
 <div class="test" id="test" lang="ar">نشاط التدويل</div>
 
+<div id="info">
+<p id="assertion"></p><script>document.getElementById('assertion').textContent='Assertion: '+document.getElementById('assert').content</script>
+<ul class="notes">
+<li><code>text-shadow</code> is set to <code>-6px 4px 2px pink</code>.</li>
+<li>The 'skip' directive checks that <code>text-shadow</code> is supported. If it is not supported, the test is invalid.</li>
+</ul>
+</div>
 </body>
 </html>
 ```
