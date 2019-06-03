@@ -25,10 +25,7 @@ Here is an example of a typical, short test file:
 #test { text-shadow: -6px 4px 2px pink; }
 
 /* the CSS below is not part of the test */
-.test {
-margin: .5em 5%;
-font-size: 8em;
-}
+.test { margin: .5em 5%; font-size: 8em; }
 </style>
 </head>
 <body>
