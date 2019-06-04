@@ -9,7 +9,7 @@ Basically, the test format we use conforms to that of the [WPT documentation](ht
 
 #### Test outline
 
-Here is an example of a typical, short test file:
+Here is an example of a typical, short test file. [See the live test in the test harness.](http://w3c.github.io/i18n-tests/run?base=.&batch=cursive&test=css-text-decor/text-shadow-property/cursive-text-shadow-001.html)
 
 ```
 <!DOCTYPE html>
