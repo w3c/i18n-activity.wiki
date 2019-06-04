@@ -54,7 +54,7 @@ No line in the file should end with superfluous white space.  If you are testing
 
 Every file should contain the following, worded as concisely as possible (without being obscure!):
 - a title element
-- a `meta name="assert" id="assert"` element
+- a `meta name="assert" id="assert"` element. If this is an exploratory test (ie. not testing a documented spec feature) the assertion should begin with `[exploratory]`.
 - a `link rel="help"` element
 - a `link rel="author"` element
 - `<link rel="stylesheet" href="../../fonts/metadata_styles.css"/>`, to set styles for incidental information (removed during port to WPT repo)
