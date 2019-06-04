@@ -36,7 +36,7 @@ font-style: normal;
 </head>
 <body>
 <div>
-<em>Skip if the word to the right has no shading: <span style="text-shadow: -6px 4px 2px pink;" id="control">linebreak</span></em><br>
+<em>Skip if <span style="text-shadow: 2px 2px 2px grey;" id="control">this text</span> has no shadow.</em><br>
 Test passes if there are no pink lines between joined characters.
 </div>
 
