@@ -22,10 +22,16 @@ Here is an example of a typical, short test file:
 <link rel="author" title="r12a" href="mailto:r12a@w3.org">
 <link rel="stylesheet" href="../../fonts/metadata_styles.css"/>
 <style>
-#test { text-shadow: -6px 4px 2px pink; }
+@font-face {
+font-family: 'webfont';
+src: url('../../fonts/noto/NotoNaskhArabic-regular.woff2') format('woff2');
+font-weight: normal;
+font-style: normal;
+}
+.test { font-family: webfont; margin: .5em 5%; font-size: 8em; }
+/* the CSS above is not part of the test */
 
-/* the CSS below is not part of the test */
-.test { margin: .5em 5%; font-size: 8em; }
+#test { text-shadow: -6px 4px 2px pink; }
 </style>
 </head>
 <body>
