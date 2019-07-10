@@ -1,0 +1,52 @@
+This page summarises various roles people can adopt within a group that aims to assess language support for a region or writing system.  These groups are task forces under the W3C Internationalization Interest Group.
+
+## (Co-)Chair
+
+The co-chair drives the work of the group forward. It is common to have multiple co-chairs. They:
+- schedule and lead regular teleconferences/meetings for the group.
+- may or may not contribute content to the group's deliverables.
+- actively follow and contribute to GitHub issues and group discussions
+- is listed in the group membership database
+
+## Principal Editor
+
+Each document the group is producing should have assigned a principal editor, whose role is to ensure the completion of the document by adding content to it, and managing the contributions of others.  There may be more than one such editor per document, and they may not be the principal editor for all the group's documents.
+
+The group's documents are likely to include, foremost, the gap-analysis document, and the requirements document.  However, there may be others.
+
+The principal editor:
+- participates in regular teleconferences/meetings
+- contributes content to the group's document deliverables
+- actively follows and contributes to GitHub issues and group discussions.
+- is listed in the group membership database
+
+## Co-editor
+
+A co-editor works on the group's document deliverables under the supervision of the principal editor. They contribute text, fix bugs, and assist in managing the structure of the document. They are recognised in the credits at the top of the document.
+
+The co-editor:
+- participates in regular teleconferences/meetings
+- contributes content to the group's document deliverables
+- actively follows and contributes to GitHub issues and group discussions.
+- is listed in the group membership database
+
+## Contributor
+
+Contributors provide content for the group's documents, either via pull requests or other means. They also attend teleconferences, and provide regular feedback on the work of the group over a sustained period. They may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency.
+
+Contributors:
+- participate in regular teleconferences/meetings, where possible
+- may contribute content to the group's document deliverables
+- actively follow and contribute to GitHub issues and group discussions.
+- is listed in the group membership database
+
+
+## Participant
+
+Participants follow the developments of the group via the GitHub issues and notifications system, and provide occasional comments related to issues or document review.  They do not usually attend teleconferences.
+
+Participants:
+- follow and may contribute to GitHub issues and group discussions
+- may occasionally propose content to the group's document deliverables, but usually will just provide suggestions and participate in discussions
+- do not participate in teleconferences/meetings
+- are not listed in the group membership database
