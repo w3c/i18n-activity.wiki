@@ -40,7 +40,7 @@ A participant:
 
 ## Co-editor
 
-A co-editor works on the group's document deliverables, assisting the principal editor. They contribute text, fix bugs, and assist in managing the structure of the document. There may be a number of co-editors.
+A co-editor works on the group's document deliverables, assisting the principal editor. They contribute text, fix bugs, and assist in managing the structure of the document. There may be a number of co-editors per document.
 
 The co-editor:
 - participates in regular teleconferences/meetings
