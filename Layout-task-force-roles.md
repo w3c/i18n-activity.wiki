@@ -2,11 +2,13 @@ This page summarises various roles people can adopt within a group that aims to 
 
 ## (Co-)Chair
 
-The co-chair drives the work of the group forward. It is common to have multiple co-chairs. They:
-- schedule and lead regular teleconferences/meetings for the group.
-- may or may not contribute content to the group's deliverables.
+The (co-)chair drives the work of the group forward. It is common to have multiple co-chairs. 
+
+A (co-)chair:
+- schedules and leads regular teleconferences/meetings for the group
 - actively follow and contribute to GitHub issues and group discussions
-- is listed in the group membership database
+- may or may not contribute content to the group's deliverables
+- is listed as a member of the group in the W3C database
 
 ## Principal Editor
 
@@ -18,35 +20,38 @@ The principal editor:
 - participates in regular teleconferences/meetings
 - contributes content to the group's document deliverables
 - actively follows and contributes to GitHub issues and group discussions.
-- is listed in the group membership database
+- is listed as a member of the group in the W3C database
 
 ## Co-editor
 
-A co-editor works on the group's document deliverables under the supervision of the principal editor. They contribute text, fix bugs, and assist in managing the structure of the document. They are recognised in the credits at the top of the document.
+A co-editor works on the group's document deliverables to assist the principal editor. They contribute text, fix bugs, and assist in managing the structure of the document. There may be a number of co-editors.
 
 The co-editor:
 - participates in regular teleconferences/meetings
 - contributes content to the group's document deliverables
-- actively follows and contributes to GitHub issues and group discussions.
-- is listed in the group membership database
+- actively follows and contributes to GitHub issues and group discussions
+- is recognised in the credits at the top of the document
+- is listed as a member of the group in the W3C database
 
 ## Contributor
 
-Contributors provide content for the group's documents, either via pull requests or other means. They also attend teleconferences, and provide regular feedback on the work of the group over a sustained period. They may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency.
+Contributors provide content for the group's documents, either via pull requests or other means. They also attend teleconferences, and provide regular feedback on the work of the group over a sustained period.
 
-Contributors:
-- participate in regular teleconferences/meetings, where possible
+A contributor:
+- participates in regular teleconferences/meetings, where possible
+- actively follows and contributes to GitHub issues and group discussions.
 - may contribute content to the group's document deliverables
-- actively follow and contribute to GitHub issues and group discussions.
-- is listed in the group membership database
+- may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency
+- is listed as a member of the group in the W3C database
 
 
 ## Participant
 
-Participants follow the developments of the group via the GitHub issues and notifications system, and provide occasional comments related to issues or document review.  They do not usually attend teleconferences.
+Participants follow the developments of the group via the GitHub issues and notifications system, and provide occasional comments related to issues or document review.
 
 Participants:
 - follow and may contribute to GitHub issues and group discussions
 - may occasionally propose content to the group's document deliverables, but usually will just provide suggestions and participate in discussions
 - do not participate in teleconferences/meetings
+- are not listed in the credits at the top of the document, but may be included in the acknowledgment section
 - are not listed in the group membership database
