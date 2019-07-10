@@ -1,4 +1,4 @@
-The W3C Internationalization Interest Group contains a number of task forces dedicated to assessing and documenting language support for a given set of languages. This page summarises various roles people can adopt within such a group.
+The W3C Internationalization Interest Group contains a number of task forces dedicated to assessing and documenting language support for a given set of languages. This page summarises various roles people can adopt within such a group. One person may play more than one role.
 
 ## (Co-)Chair
 
@@ -41,8 +41,8 @@ Contributors provide content for the group's documents, either via pull requests
 
 A contributor:
 - participates in regular teleconferences/meetings, where possible
-- actively follows and contributes to GitHub issues and group discussions.
-- may contribute content to the group's document deliverables
+- actively follows and contributes to GitHub issues and group discussions
+- may contribute content to the group's document deliverables, or help develop tests and analyse results
 - may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency. Otherwise, they are recognised in the acknowledgments section.
 - is listed as a member of the group in the W3C database
 
