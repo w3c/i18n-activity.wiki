@@ -6,13 +6,14 @@ The (co-)chair drives the work of the group forward. It is common to have multip
 
 A (co-)chair:
 - schedules and leads regular teleconferences/meetings for the group
-- actively follow and contribute to GitHub issues and group discussions
+- actively follows and contributes to GitHub issues and group discussions
 - may or may not contribute content to the group's deliverables
+- is recognised in the credits at the top of the document if they also have the role of editor
 - is listed as a member of the group in the W3C database
 
 ## Principal Editor
 
-Each document the group is producing should have assigned a principal editor, whose role is to ensure the completion of the document by adding content to it, and managing the contributions of others.  There may be more than one such editor per document, and they may not be the principal editor for all the group's documents.
+Each document the group is producing should have a principal editor assigned, whose role is to ensure the completion of the document by adding content to it, and managing the contributions of others.  There may be more than one such editor per document, and they may not be the principal editor for all the group's documents.
 
 The group's documents are likely to include, foremost, the gap-analysis document, and the requirements document.  However, there may be others.
 
@@ -20,6 +21,7 @@ The principal editor:
 - participates in regular teleconferences/meetings
 - contributes content to the group's document deliverables
 - actively follows and contributes to GitHub issues and group discussions.
+- is recognised in the credits at the top of the document
 - is listed as a member of the group in the W3C database
 
 ## Co-editor
@@ -41,7 +43,7 @@ A contributor:
 - participates in regular teleconferences/meetings, where possible
 - actively follows and contributes to GitHub issues and group discussions.
 - may contribute content to the group's document deliverables
-- may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency
+- may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency. Otherwise, they are recognised in the acknowledgments section.
 - is listed as a member of the group in the W3C database
 
 
