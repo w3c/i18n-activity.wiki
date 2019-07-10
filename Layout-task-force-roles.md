@@ -1,4 +1,4 @@
-This page summarises various roles people can adopt within a group that aims to assess language support for a region or writing system.  These groups are task forces under the W3C Internationalization Interest Group.
+The W3C Internationalization Interest Group contains a number of task forces dedicated to assessing and documenting language support for a given set of languages. This page summarises various roles people can adopt within such a group.
 
 ## (Co-)Chair
 
