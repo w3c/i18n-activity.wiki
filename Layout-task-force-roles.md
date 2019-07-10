@@ -17,7 +17,7 @@ A follower:
 Contributors provide content for the group's documents, either via pull requests or other means.
 
 A contributor:
-- contributes content to the group's document deliverables, or helps develop tests and analyse results
+- contributes content to the group's document deliverables that is accepted by the group, or helps develop tests
 - actively follows and contributes to GitHub issues and group discussions relevant to their contributions
 - is recognised in the acknowledgments section of any relevant documents
 - doesn't participate in regular teleconferences/meetings
@@ -25,6 +25,8 @@ A contributor:
 
 
 ## Participant
+
+Participants support the work of the group in a regular fashion by attending teleconferences, participating in discussions, and providing regular feedback on the work of the group over a sustained period.  They may also assist in developing content, and developing tests and analysing results.
 
 Participants provide content for the group's documents, either via pull requests or other means. They also attend teleconferences, and provide regular feedback on the work of the group over a sustained period.  They may assist in development of tests and analysis of results.
 
