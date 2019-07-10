@@ -47,13 +47,13 @@ A contributor:
 - is listed as a member of the group in the W3C database
 
 
-## Participant
+## Follower
 
-Participants follow the developments of the group via the GitHub issues and notifications system, and provide occasional comments related to issues or document review.
+Followers are simply subscribers to the mailing list that receives notifications from the GitHub repository.  They may provide occasional comments related to issues or document review.
 
-Participants:
-- follow and may contribute to GitHub issues and group discussions
-- may occasionally propose content to the group's document deliverables, but usually will just provide suggestions and participate in discussions
-- do not participate in teleconferences/meetings
-- are not listed in the credits at the top of the document, but may be included in the acknowledgment section
-- are not listed in the group membership database
+A participant:
+- follows and may comment on GitHub issues, and may review documents
+- may occasionally propose content to the group's document deliverables, but if that content is accepted or is provided via a pull request, will be asked to agree to the contributor guidelines
+- does not participate in teleconferences/meetings
+- is not listed in the credits at the top of the document, but may be included in the acknowledgment section
+- is not listed in the group membership database
