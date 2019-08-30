@@ -12,3 +12,7 @@ In an ideal world, i18n folks would be assigned to work on each WG throughout th
 _* If a WG is unable to predict the point which is 3 months before the transition to CR, they will need to engage with the HG for a major review at some point which they judge effective (based on the state of the spec), and then ask for attention at various points on the remainder of the journey towards CR, but should try to do so in a way that doesn't overburden the HG. It seems to us that for most WGs this doesn't apply, since they have end dates in mind, be it to meet charter end dates, to transition before the summer vacation, or for other reasons._
 > 
 _Note, btw, that the 3 month window is beneficial for focusing the schedule and minds of the **HR group** also – if a WG doesn't have a target date in mind, there is a likelihood that in a busy period groups with a target date will receive priority._
+
+---
+
+If a WG sets a date in the future for CR, tooling could help in the following way. If the date is less than 3 months away, the tool should advise the WG to send a request for HG review straight away.  If the date is more than 3 months away, the tool should remind the WG to request a detailed review of the HGs, if they haven't already done so, once they hit the 3-months-to-go date. 
