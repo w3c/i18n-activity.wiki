@@ -7,4 +7,6 @@ In an ideal world, i18n folks would be assigned to work on each WG throughout th
 - [ ] WGs can also ask advice of HR group at any time if they know there are likely to be HR implications to aspects of their spec.
 - [ ] Before proceeding to CR, WGs must indicate resolutions to HR issues raised and whether the HR group is satisfied, and the Director checks those issues.
 
+If a WG is unable to predict the point which is 3 months before the transition to CR, they will need to engage with the HR group for a major review at some point which they judge effective (based on the state of the spec), and then ask for attention at various points on the remainder of the journey towards CR in a way that doesn't overburden the HR group. It seems to us that for most WGs this doesn't apply, since they have end dates in mind, be it to meet charter end dates, to transition before the summer vacation, or for other reasons.
 
+Note, btw, that the 3 month window is beneficial for focusing the schedule and minds of the _HR group_ also – if a WG doesn't have a target date in mind, there is a likelihood that in a busy period groups with a target date will receive priority. 
