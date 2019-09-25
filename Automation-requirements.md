@@ -16,6 +16,8 @@ These requirements are described in terms of the i18n WG’s needs, but it’s l
 
 Any new W3C repo should automatically have i18n-tracking and i18n-comment labels (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracking label straight away.
 
+While setting this up for new repos, we should ensure that all exist repos in use also have those labels.
+
 I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
 
 
