@@ -30,7 +30,7 @@ I18n also uses some i18n-*lreq labels, but it will probably be better not to aut
 
 This is relevant for WG issues to which the i18n-tracker label is applied.  It isn’t relevant for WG issues to which an i18n-comment label is applied, since those are generally created manually by the i18n WG from an exisiting tracker issue.
 
-The current manual process for this can be found at https://www.w3.org/Team/wiki/I18n/Review_procedures.
+The current manual process for this can be found at https://www.w3.org/International/wiki/Review_procedures.
 
 - [ ] When either an i18n-tracking label is added to a WG issue, in any WG repo, a tracker issue should be created in the i18n-activity repo’s issue list.
 - [ ] The tracker issue should have the same format as, for example, https://github.com/w3c/i18n-activity/issues/754
