@@ -44,7 +44,7 @@ The current manual process for this can be found at https://www.w3.org/Internati
 - [ ] Any time i18n-*lreq labels are added to or removed from the WG-issue this should be reflected in the i18n tracker issue.
 
 
-## 4. Automatic notification of closure of WG-issues
+## 4. Automatic tracking of closure of WG-issues
 
 - [ ] If a WG-issue is closed, the label “close?” should be added to the tracker issue.
 - [ ] If the WG-issue is reopened, the “close?” label should probably not change.
