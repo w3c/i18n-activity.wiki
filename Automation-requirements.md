@@ -2,7 +2,7 @@ Requirements for automation of the tool chain used for notification and tracking
 
 These requirements are described in terms of the i18n WG’s needs, but it’s likely that they are relevant to other horizontal groups.
 
-## Notification of changes to WG issues we are tracking
+## 1. Notification of changes to WG issues we are tracking
 
 - [ ] It should not be necessary to manually set up notifications by editing the page at https://github.com/w3c/github-notify-ml-config/blob/master/mls.json  for repos in the W3C domain. All repos should be able to notify the i18n group as soon as someone adds a first i18n-specific label.
 - [ ] The current setup sets the topic to “Review comments”, which is good to keep.
@@ -17,7 +17,7 @@ Here is the meaning of the two labels:
 
 - [ ] **i18n-comment**: The i18n WG has raised, or is following this issue, and expects it to be resolved to their satisfaction before a transition. This label is added/applied only by the i18n WG. It may replace an i18n-tracking label.
 
-## Automatic assignment of i18n labels to new (and old) repos
+## 2. Automatic assignment of i18n labels to new (and old) repos
 
 Any new W3C repo should automatically have i18n-tracking and i18n-comment labels (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracking label straight away.
 
@@ -26,7 +26,7 @@ While setting this up for new repos, we should ensure that all exist repos in us
 I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
 
 
-## Automatic creation of tracker issues for WG issues being tracked
+## 3. Automatic creation of tracker issues for WG issues being tracked
 
 This is relevant for WG issues to which the i18n-tracker label is applied.  It isn’t relevant for WG issues to which an i18n-comment label is applied, since those are generally created manually by the i18n WG from an exisiting tracker issue.
 
@@ -43,7 +43,7 @@ The current manual process for this can be found at https://www.w3.org/Team/wiki
 - [ ] Any time i18n-*lreq labels are added to or removed from the WG-issue this should be reflected in the i18n tracker issue.
 
 
-## Automatic notification of closure of WG-issues
+## 4. Automatic notification of closure of WG-issues
 
 - [ ] If a WG-issue is closed, the label “close?” should be added to the tracker issue.
 - [ ] If the WG-issue is reopened, the “close?” label should probably not change.
@@ -52,7 +52,7 @@ To make this kind of thing easier (and comparison of lreq labels), it probably m
 
 
 
-## Automatic creation of tracker issues for lreq issues with the Question label
+## 5. Automatic creation of tracker issues for lreq issues with the Question label
 
 This is similar to the requirements above for WG-issues, but the trigger comes from a specific (but editable) set of repositories and is only applied when an issue in one of those repositories has the label Question applied. Examples of the tracker issues for this type of item can be seen at https://github.com/w3c/i18n-activity/labels/type-info-request.
 
@@ -64,7 +64,7 @@ This is similar to the requirements above for WG-issues, but the trigger comes f
 - [ ] Add a “pending” label to indicate that this is new and the typographic label needs to be added.
 
 
-## Automatically add tracker issue for review requests
+## 6. Automatically add tracker issue for review requests
 
 This is likely to take additional thought and longer to implement.
 
