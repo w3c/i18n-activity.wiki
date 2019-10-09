@@ -11,6 +11,11 @@ These requirements are described in terms of the i18n WG’s needs, but it’s l
 - [ ] The same notifications are also sent weekly to public-i18n-core on a Wednesday (the day before the telecon).
 - [ ] We’d want to be able to adjust notification topics and dates, if we wanted to.
 
+Here is the meaning of the two labels:
+
+- [ ] **i18n-tracking**: The i18n WG is following this issue. Add it to any i18n related issue to automatically alert the i18n WG. The i18n WG may also add this label.  Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
+
+- [ ] **i18n-comment**: The i18n WG has raised, or is following this issue, and expects it to be resolved to their satisfaction before a transition. This label is added/applied only by the i18n WG. It may replace an i18n-tracking label.
 
 ## Automatic assignment of i18n labels to new (and old) repos
 
