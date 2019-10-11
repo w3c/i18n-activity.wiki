@@ -11,20 +11,35 @@ While setting this up for new repos, we should ensure that all exist repos in us
 I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
 
 
+_**Current status:** i18n-comment and i18n-tracking labels have been added to all WG & IG repos under the W3C organisation. See https://www.w3.org/2019/10/i18n-labels.html?gtype=working_. Other variants (such as HR:i18n-comment) have been converted to the standard i18n-comment or i18n-tracking names.
+
+_We have not done the same for CGs. We may do this in the future (at least for the i18n-tracking label), depending on how things develop. We also excluded all i18n repos._
+
+_We standardised on the colour #F9C9FF for the background of labels._
+
+_New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically run the tool linked to above to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them._
+
+
 ## 2. Notification of changes to WG issues we are tracking
 
-- [ ] It should not be necessary to manually set up notifications by editing the page at https://github.com/w3c/github-notify-ml-config/blob/master/mls.json  for repos in the W3C domain. All repos should be able to notify the i18n group as soon as someone adds a first i18n-specific label.
-- [ ] The current setup sets the topic to “Review comments”, which is good to keep.
+It should not be necessary to manually set up notifications by editing the page at https://github.com/w3c/github-notify-ml-config/blob/master/mls.json  for repos in the W3C domain. All repos should notify the i18n group of progress on any issue as soon as someone adds a i18n-specific label to the issue.
+
+- [ ] Currently, the subject line of notification emails contains “Review comments:”, which is good to keep.
 - [ ] The current evenFilter is set as follows: "eventFilter": { "label": ["i18n","i18n-comment","i18n-tracking","HR:i18n-comment","HR:i18n-tracking","i18n-review”].  The event filter looks for a variety of labels, due to WGs adding their own in the past.  We would like to standardise on the i18n-tracking and i18n-comment labels.
 - [ ] These  notifications are sent daily to www-international.
 - [ ] The same notifications are also sent weekly to public-i18n-core on a Wednesday (the day before the telecon).
 - [ ] We’d want to be able to adjust notification topics and dates, if we wanted to.
+- [ ] We probably don't want the list of repos searched to appear at the bottom of the notification email, since this would be very long and not much use.
+- [ ] The whatwg/html and whatwg/encoding repos (and potentially more) should also send notifications.
 
 Here is the meaning of the two labels:
 
 - [ ] **i18n-comment**: The i18n WG has raised, or is following this issue, and expects it to be resolved to their satisfaction before a transition. This label is added/applied only by the i18n WG, and should only be removed by them. It may replace an i18n-tracking label.
 
 - [ ] **i18n-tracking**: The i18n WG is following this issue. Add it to any i18n related issue to automatically alert the i18n WG. The i18n WG may also add this label.  Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
+
+_**Current status:** Under discussion._
+
 
 
 ## 3. Automatic creation of tracker issues for WG issues being tracked
@@ -43,6 +58,8 @@ The current manual process for this can be found at https://www.w3.org/Internati
 - [ ] If the WG-issue has any labels of the pattern i18n-*lreq, the corresponding labels should be assigned to the tracker issue.  The corresponding issues are currently the same, but without the ‘i18n-‘ prefix.  Also, a spec-type-issue should be added to the tracker issue.
 - [ ] Any time i18n-*lreq labels are added to or removed from the WG-issue this should be reflected in the i18n tracker issue.
 
+_**Current status:** Under discussion._
+
 
 ## 4. Automatic tracking of closure of WG-issues
 
@@ -50,6 +67,8 @@ The current manual process for this can be found at https://www.w3.org/Internati
 - [ ] If the WG-issue is reopened, the “close?” label should probably not change.
 
 To make this kind of thing easier (and comparison of lreq labels), it probably makes sense to store a list of tracker arrays and their corresponding WG-issues somewhere on the server, with information about  lreq labels and open/close status, so that comparisons can be made quickly.
+
+_**Current status:** Under discussion._
 
 
 
