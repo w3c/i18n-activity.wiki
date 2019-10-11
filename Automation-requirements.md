@@ -48,15 +48,19 @@ This is relevant for WG issues to which the i18n-tracker label is applied.  It i
 
 The current manual process for this can be found at https://www.w3.org/International/wiki/Review_procedures.
 
-- [ ] When either an i18n-tracking label is added to a WG issue, in any WG repo, a tracker issue should be created in the i18n-activity repo’s issue list.
+- [ ] When an i18n-tracking label is added to a WG issue for the first time, in any WG repo, a tracker issue should be created in the i18n-activity repo’s issue list.
 - [ ] The tracker issue should have the same format as, for example, https://github.com/w3c/i18n-activity/issues/754
     - [ ] the title should be the same as that of the WG issue
     - [ ] The first comment should start with the paragraph: “This is a tracker issue. Only discuss …”
-    - [ ] There should be a link back to the WG issue in a separate paragraph, of which the first character must be §.  Eg. “§ w3c/csswg-drafts#4171”
+    - [ ] There should be a link back to the WG issue in a separate paragraph, of which the first character must be §.  Eg. “§ w3c/csswg-drafts#4171” (This line is used by other applications.)
     - [ ] Add the ‘track’ label.
     - [ ] Add a ‘pending’ label: This will signal to the i18n group that they need to do a couple of manual things: (a) add a document/spec label, (b) add an advice-requested label if that is the case, (c) add a yellow label for typographic feature, if appropriate
 - [ ] If the WG-issue has any labels of the pattern i18n-*lreq, the corresponding labels should be assigned to the tracker issue.  The corresponding issues are currently the same, but without the ‘i18n-‘ prefix.  Also, a spec-type-issue should be added to the tracker issue.
 - [ ] Any time i18n-*lreq labels are added to or removed from the WG-issue this should be reflected in the i18n tracker issue.
+
+For WG issues that are created after i18n reviews by the i18n WG, in which case we normally attach an i18n-comment label, this wouldn't create a tracker issue automatically.  This is by design. Such issues usually start in the i18n tracker repo, and after review an issue is raised manually in the WG's repository. The tracker issue persists after this.
+
+In the rare case where an exisiting WG issue is found to be important enough to get an i18n-comment label straight away, the tracker issue creation wouldn't be triggered. For those cases, it is expected that we would apply both i18n-comment and i18n-tracking labels together (and then probably remove the latter at a later date).
 
 _**Current status:** Under discussion._
 
