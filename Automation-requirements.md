@@ -2,7 +2,16 @@ Requirements for automation of the tool chain used for notification and tracking
 
 These requirements are described in terms of the i18n WG’s needs, but it’s likely that they are relevant to other horizontal groups.
 
-## 1. Notification of changes to WG issues we are tracking
+## 1. Automatic assignment of i18n labels to new (and old) repos
+
+Any new W3C repo should automatically have i18n-tracking and i18n-comment labels (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracking label straight away.
+
+While setting this up for new repos, we should ensure that all exist repos in use also have those labels.
+
+I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
+
+
+## 2. Notification of changes to WG issues we are tracking
 
 - [ ] It should not be necessary to manually set up notifications by editing the page at https://github.com/w3c/github-notify-ml-config/blob/master/mls.json  for repos in the W3C domain. All repos should be able to notify the i18n group as soon as someone adds a first i18n-specific label.
 - [ ] The current setup sets the topic to “Review comments”, which is good to keep.
@@ -16,15 +25,6 @@ Here is the meaning of the two labels:
 - [ ] **i18n-comment**: The i18n WG has raised, or is following this issue, and expects it to be resolved to their satisfaction before a transition. This label is added/applied only by the i18n WG, and should only be removed by them. It may replace an i18n-tracking label.
 
 - [ ] **i18n-tracking**: The i18n WG is following this issue. Add it to any i18n related issue to automatically alert the i18n WG. The i18n WG may also add this label.  Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
-
-
-## 2. Automatic assignment of i18n labels to new (and old) repos
-
-Any new W3C repo should automatically have i18n-tracking and i18n-comment labels (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracking label straight away.
-
-While setting this up for new repos, we should ensure that all exist repos in use also have those labels.
-
-I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
 
 
 ## 3. Automatic creation of tracker issues for WG issues being tracked
