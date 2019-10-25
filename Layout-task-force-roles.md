@@ -2,7 +2,7 @@ The W3C Internationalization Interest Group contains a number of task forces ded
 
 This page summarises various roles people can adopt within such a group. One person may play more than one role, play different roles per document, or switch between roles over time. Involvement becomes greater as you read down the page.
 
-All participants receive a single digest email (no more than one a day) whenever there is movement on issues related to the script/languages of interest to the task force in which they participate. The issues may originate in the task force itself, or may be raised by other W3C Working Groups.
+All participants receive a single digest email (no more than one a day) whenever there is movement on GitHub issues related to the script/languages of interest to the task force in which they participate. The issues may originate in the task force itself, or may be raised by other W3C Working Groups.
 
 ## Follower
 
