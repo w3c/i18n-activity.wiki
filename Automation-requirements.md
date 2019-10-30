@@ -36,7 +36,7 @@ Here is the meaning of the two labels:
 
 - [ ] **i18n-comment**: The i18n WG has raised, or is following this issue, and expects it to be resolved to their satisfaction before a transition. This label is added/applied only by the i18n WG, and should only be removed by them. It may replace an i18n-tracking label.
 
-- [ ] **i18n-tracking**: The i18n WG is following this issue. Add it to any i18n related issue to automatically alert the i18n WG. The i18n WG may also add this label.  Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
+- [ ] **i18n-tracking**: The i18n WG may add this label to indicate that they are following a discussion. Other WGs can also add the label to any issue to automatically bring the discussion to the attention of the i18n WG. Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
 
 _**Current status:** Under discussion._
 
