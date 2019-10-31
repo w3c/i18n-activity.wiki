@@ -1,4 +1,4 @@
-The W3C Internationalization Interest Group contains a number of task forces dedicated to assessing and documenting language support for a given set of languages. See the [list of task forces](https://www.w3.org/International/groups/).
+The W3C Internationalization Interest Group contains a number of task forces dedicated to assessing and documenting language support for a given set of languages. See the [list of task forces](https://www.w3.org/International/groups/). See an [overview](https://github.com/w3c/i18n-discuss/wiki/Analysing-support-for-text-layout-on-the-Web) of how task forces work.
 
 This page summarises various roles people can adopt within such a group. One person may play more than one role, play different roles per document, or switch between roles over time. Involvement becomes greater as you read down the page.
 
