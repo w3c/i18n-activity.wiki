@@ -28,6 +28,8 @@ A contributor:
 - doesn't participate in regular teleconferences/meetings
 - is not listed as a member of the group in the W3C database, but must agree to the contributing guidelines
 
+Contributors should already be subscribed to the group's mailing list. To make a contribution, read the CONTRIBUTING.md page and, if you agree with it, send in your contributions either via a GitHub issue or a pull request.
+
 
 ## Participant
 
