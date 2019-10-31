@@ -15,10 +15,11 @@ A follower:
 - is not listed in the credits at the top of the document, but may be included in the acknowledgment section
 - is not listed in the group membership database
 
+To follow the work, simply subscribe to the task force's mailing list.
 
 ## Contributor
 
-Contributors provide content for the group's documents, either via pull requests or other means.
+Contributors are followers who provide content for the group's documents, either via pull requests or other means. All contributors must read and agree with the CONTRIBUTING.md file for the task force.
 
 A contributor:
 - contributes content to the group's document deliverables that is accepted by the group, or helps develop tests
@@ -41,6 +42,8 @@ A participant:
 - may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency. Otherwise, they are recognised in the acknowledgments section.
 - is listed as a member of the group in the W3C database
 
+To join the group as a participant, contact the chair or staff contact.
+
 
 ## Editor
 
@@ -55,6 +58,8 @@ The editor:
 - is recognised in the credits at the top of the document
 - is listed as a member of the group in the W3C database
 
+To participate in the group as an editor, contact the chair or staff contact.
+
 
 ## (Co-)Chair
 
@@ -66,4 +71,6 @@ A (co-)chair:
 - may or may not contribute content to the group's deliverables
 - is recognised in the credits at the top of the document if they also have the role of editor
 - is listed as a member of the group in the W3C database
+
+To participate in the group as a chair, contact the chair or staff contact.
 
