@@ -48,7 +48,7 @@ Each document the group is producing should have an editor assigned, whose role 
 
 The group's documents are likely to include, foremost, the gap-analysis document, and the requirements document.  However, there may be others.
 
-The principal editor:
+The editor:
 - participates in regular teleconferences/meetings
 - contributes content to the group's document deliverables
 - actively follows and contributes to GitHub issues and group discussions.
