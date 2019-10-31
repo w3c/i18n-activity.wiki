@@ -33,7 +33,7 @@ Contributors should already be subscribed to the group's mailing list. To make a
 
 ## Participant
 
-Participants support the work of the group in a regular fashion by attending teleconferences, participating in discussions, and providing regular feedback on the work of the group over a sustained period.  They may also assist in developing content, and developing tests and analysing results.
+Participants are expert contributors who support the work of the group in a regular fashion by attending teleconferences, participating in discussions, and providing regular feedback on the work of the group over a sustained period.  They may also assist in developing content, and developing tests and analysing results.
 
 Participants provide content for the group's documents, either via pull requests or other means. They also attend teleconferences, and provide regular feedback on the work of the group over a sustained period.  They may assist in development of tests and analysis of results.
 
