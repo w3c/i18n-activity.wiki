@@ -42,21 +42,9 @@ A participant:
 - is listed as a member of the group in the W3C database
 
 
-## Co-editor
+## Editor
 
-A co-editor works on the group's document deliverables, assisting the principal editor. They contribute text, fix bugs, and assist in managing the structure of the document. There may be a number of co-editors per document.
-
-The co-editor:
-- participates in regular teleconferences/meetings
-- contributes content to the group's document deliverables
-- actively follows and contributes to GitHub issues and group discussions
-- is recognised in the credits at the top of the document
-- is listed as a member of the group in the W3C database
-
-
-## Principal Editor
-
-Each document the group is producing should have a principal editor assigned, whose role is to ensure the completion of the document by adding content to it, and managing the contributions of others.  There may be more than one such editor per document, and they may not be the principal editor for all the group's documents.
+Each document the group is producing should have an editor assigned, whose role is to ensure the completion of the document by adding content to it, fixing bugs, and managing the contributions of others. There may also be one or more co-editors per document. Different documents may have different editors.
 
 The group's documents are likely to include, foremost, the gap-analysis document, and the requirements document.  However, there may be others.
 
