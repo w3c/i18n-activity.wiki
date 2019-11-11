@@ -4,31 +4,33 @@ This page summarises various roles people can adopt within such a group. One per
 
 All participants receive a single digest email (no more than one a day) whenever there is movement on GitHub issues related to the script/languages of interest to the task force in which they participate. The issues may originate in the task force itself, or may be raised by other W3C Working Groups in the course of their work.
 
-## Follower
 
-Followers are simply subscribers to the mailing list that receives notifications from the GitHub repository.  They may provide occasional comments related to issues or document review. If a follower makes contributions to the group's documents, they become a Contributor.
+## How to get involved.
 
-A follower:
+If you want a low level of commitment, get involved as a [Follower/contributor](https://github.com/w3c/i18n-activity/wiki/Layout-task-force-roles/#followercontributor). 
+
+If you have the time and inclination to get involved on a more regular basis, consider joining the group as a [Participant](https://github.com/w3c/i18n-activity/wiki/Layout-task-force-roles/#participant).  Participants follow the GitHub activity closely, look for opportunities to provide feedback and suggestions, and attend teleconferences/meetings where possible.
+
+We are always looking for people to take a more active role in the group by taking on responsibility for producing work as an [Editor](https://github.com/w3c/i18n-activity/wiki/Layout-task-force-roles/#editor) and/or [(Co-)chair](https://github.com/w3c/i18n-activity/wiki/Layout-task-force-roles/#co-chair).
+
+See the role descriptions below. Group-specific links to the CONTRIBUTING.md file, meeting info, chair/staff contact email, etc. can be found in the lower part of the group's GitHub home page.
+
+
+## Follower/contributor
+
+Followers are simply subscribers to the mailing list which receives notifications from the GitHub repository.  They are encouraged to provide occasional comments related to issues or document review. 
+
+A follower/contributor:
 - follows and may comment on GitHub issues, and may review documents
-- may occasionally propose content to the group's document deliverables, but if that content is accepted or is provided via a pull request, will be asked to agree to the contributor guidelines
+- may occasionally propose content for the group's document deliverables, but if that content is accepted or is provided via a pull request, will be asked to agree to the contributor guidelines, if they haven’t already done so
 - does not participate in teleconferences/meetings
 - is not listed in the credits at the top of the document, but may be included in the acknowledgment section
 - is not listed in the group membership database
 
-To follow the work, simply subscribe to the task force's mailing list.
+To follow the work, simply subscribe to the task force's mailing list.  
 
-## Contributor
+It is often easiest to agree to the contributing rules at the same time as subscribing to the group, since it only needs to be done once, and then you are covered. To do so, send a brief email to the staff contact for the group saying that you have read and agree to the content of the CONTRIBUTING.md file for that group.
 
-Contributors are followers who provide content for the group's documents, either via pull requests or other means. All contributors must read and agree with the CONTRIBUTING.md file for the task force.
-
-A contributor:
-- contributes content to the group's document deliverables that is accepted by the group, or helps develop tests
-- actively follows and contributes to GitHub issues and group discussions relevant to their contributions
-- is recognised in the acknowledgments section of any relevant documents
-- doesn't participate in regular teleconferences/meetings
-- is not listed as a member of the group in the W3C database, but must agree to the contributing guidelines
-
-Contributors should already be subscribed to the group's mailing list. To make a contribution, read the CONTRIBUTING.md page and, if you agree with it, send in your contributions either via a GitHub issue or a pull request.
 
 
 ## Participant
@@ -39,12 +41,13 @@ Participants provide content for the group's documents, either via pull requests
 
 A participant:
 - participates in regular teleconferences/meetings, where possible
+- agrees to abide by the CONTRIBUTING.md text
 - actively follows and contributes to GitHub issues and group discussions
 - may contribute content to the group's document deliverables, or help develop tests and analyse results
 - may be recognised in the credits at the top of the document if they have made substantial contributions to the development of that document, in terms of quantity, importance, or frequency. Otherwise, they are recognised in the acknowledgments section.
 - is listed as a member of the group in the W3C database
 
-To join the group as a participant, contact the chair or staff contact.
+To join the group as a participant, contact the chair or staff contact. They will help you join the group and send you a welcome message with useful information. 
 
 
 ## Editor
