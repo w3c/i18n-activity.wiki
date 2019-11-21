@@ -4,20 +4,20 @@ These requirements are described in terms of the i18n WG’s needs, but it’s l
 
 ## 1. Automatic assignment of i18n labels to new (and old) repos
 
-Any new W3C repo should automatically have i18n-tracking and i18n-comment labels (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracking label straight away.
+Any new W3C repo should automatically have i18n-tracker and i18n-needs-resolution labels (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracker label straight away.
 
 While setting this up for new repos, we should ensure that all exist repos in use also have those labels.
 
 I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
 
 
-_**Current status:** i18n-comment and i18n-tracking labels have been added to all WG & IG repos under the W3C organisation. See https://www.w3.org/2019/10/i18n-labels.html?gtype=working_. Other variants (such as HR:i18n-comment) have been converted to the standard i18n-comment or i18n-tracking names.
+_**Current status:** i18n-needs-resolution and i18n-tracker labels have been added to all WG & IG repos under the W3C organisation. See https://www.w3.org/2019/10/i18n-labels.html?gtype=working _. Other variants (such as HR:i18n-comment) have been converted to the standard i18n-needs-resolution or i18n-tracker names.
 
-_We have not done the same for CGs. We may do this in the future (at least for the i18n-tracking label), depending on how things develop. We also excluded all i18n repos._
+_We have not done the same for CGs. We may do this in the future (at least for the i18n-tracker label), depending on how things develop. We also excluded all i18n repos._
 
 _We standardised on the colour #F9C9FF for the background of labels._
 
-_New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically run the tool linked to above to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them._
+_New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically run the tool linked to above to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them. _
 
 
 ## 2. Notification of changes to WG issues we are tracking
@@ -25,7 +25,7 @@ _New repositories only have the labels set up automatically if the person sets u
 It should not be necessary to manually set up notifications by editing the page at https://github.com/w3c/github-notify-ml-config/blob/master/mls.json  for repos in the W3C domain. All repos should notify the i18n group of progress on any issue as soon as someone adds a i18n-specific label to the issue.
 
 - [ ] Currently, the subject line of notification emails contains “Review comments:”, which is good to keep.
-- [ ] The current evenFilter is set as follows: "eventFilter": { "label": ["i18n","i18n-comment","i18n-tracking","HR:i18n-comment","HR:i18n-tracking","i18n-review”].  The event filter looks for a variety of labels, due to WGs adding their own in the past.  We would like to standardise on the i18n-tracking and i18n-comment labels.
+- [ ] The current evenFilter is set as follows: "eventFilter": { "label": ["i18n","i18n-comment","i18n-tracking","HR:i18n-comment","HR:i18n-tracking","i18n-review", "i18n-needs-resolution", "i18n-tracker"].  The event filter looks for a variety of labels, due to WGs adding their own in the past.  We would like to standardise on the i18n-tracker and i18n-needs-resolution labels.
 - [ ] These  notifications are sent daily to www-international.
 - [ ] The same notifications are also sent weekly to public-i18n-core on a Wednesday (the day before the telecon).
 - [ ] We’d want to be able to adjust notification topics and dates, if we wanted to.
@@ -34,9 +34,9 @@ It should not be necessary to manually set up notifications by editing the page 
 
 Here is the meaning of the two labels:
 
-- [ ] **i18n-comment**: The i18n WG has raised, or is following this issue, and expects it to be resolved to their satisfaction before a transition. This label is added/applied only by the i18n WG, and should only be removed by them. It may replace an i18n-tracking label.
+- [ ] **i18n-needs-resolution**: The i18n WG has raised, or is following this issue, and expects it to be resolved to their satisfaction before a transition. This label is added/applied only by the i18n WG, and should only be removed by them. It may replace an i18n-tracker label.
 
-- [ ] **i18n-tracking**: The i18n WG may add this label to indicate that they are following a discussion. Other WGs can also add the label to any issue to automatically bring the discussion to the attention of the i18n WG. Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
+- [ ] **i18n-tracker**: The i18n WG may add this label to indicate that they are following a discussion. Other WGs can also add the label to any issue to automatically bring the discussion to the attention of the i18n WG. Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
 
 _**Current status:** Under discussion._
 
@@ -44,33 +44,33 @@ _**Current status:** Under discussion._
 
 ## 3. Automatic creation of tracker issues for WG issues being tracked
 
-This is relevant for WG issues to which the i18n-tracker label is applied.  It isn’t relevant for WG issues to which an i18n-comment label is applied, since those are generally created manually by the i18n WG from an exisiting tracker issue.
+This is relevant for WG issues to which the i18n-tracker label is applied.  It isn’t relevant for WG issues to which an i18n-needs-resolution label is applied, since those are generally created manually by the i18n WG from an exisiting tracker issue.
 
-The current manual process for this can be found at https://www.w3.org/International/wiki/Review_procedures.
+The current manual process for this can be found at https://www.w3.org/International/wiki/Keeping_tracker_issues_up_to_date.
 
 - [ ] When an i18n-tracking label is added to a WG issue for the first time, in any WG repo, a tracker issue should be created in the i18n-activity repo’s issue list.
 - [ ] The tracker issue should have the same format as, for example, https://github.com/w3c/i18n-activity/issues/754
     - [ ] the title should be the same as that of the WG issue
     - [ ] The first comment should start with the paragraph: “This is a tracker issue. Only discuss …”
     - [ ] There should be a link back to the WG issue in a separate paragraph, of which the first character must be §.  Eg. “§ w3c/csswg-drafts#4171” (This line is used by other applications.)
-    - [ ] Add the ‘track’ label.
+    - [ ] Add the ‘tracker’ label.
     - [ ] Add a ‘pending’ label: This will signal to the i18n group that they need to do a couple of manual things: (a) add a document/spec label, (b) add an advice-requested label if that is the case, (c) add a yellow label for typographic feature, if appropriate
 - [ ] If the WG-issue has any labels of the pattern i18n-*lreq, the corresponding labels should be assigned to the tracker issue.  The corresponding issues are currently the same, but without the ‘i18n-‘ prefix.  Also, a spec-type-issue should be added to the tracker issue.
 - [ ] Any time i18n-*lreq labels are added to or removed from the WG-issue this should be reflected in the i18n tracker issue.
 
-For WG issues that are created after i18n reviews by the i18n WG, in which case we normally attach an i18n-comment label, this wouldn't create a tracker issue automatically.  This is by design. Such issues usually start in the i18n tracker repo, and after review an issue is raised manually in the WG's repository. The tracker issue persists after this.
+For WG issues that are created after i18n reviews by the i18n WG, in which case we normally attach an i18n-needs-resolution label, this wouldn't create a tracker issue automatically.  This is by design. Such issues usually start in the i18n tracker repo, and after review an issue is raised manually in the WG's repository. The tracker issue persists after this.
 
-In the rare case where an exisiting WG issue is found to be important enough to get an i18n-comment label straight away, the tracker issue creation wouldn't be triggered. For those cases, it is expected that we would apply both i18n-comment and i18n-tracking labels together (and then probably remove the latter at a later date).
+In the rare case where an exisiting WG issue is found to be important enough to get an i18n-needs-resolution label straight away, the tracker issue creation wouldn't be triggered. For those cases, it is expected that we would apply both i18n-needs-resolution and i18n-tracker labels together (and then probably remove the latter at a later date).
 
 _**Current status:** Under discussion._
 
 
 ## 4. Automatic tracking of closure of WG-issues
 
-- [ ] If a WG-issue is closed, the label “close?” should be added to the tracker issue.
+- [ ] If a WG-issue being tracked is closed, the label “close?” should be added to the tracker issue.
 - [ ] If the WG-issue is reopened, the “close?” label should probably not change.
 
-To make this kind of thing easier (and comparison of lreq labels), it probably makes sense to store a list of tracker arrays and their corresponding WG-issues somewhere on the server, with information about  lreq labels and open/close status, so that comparisons can be made quickly.
+To make this kind of thing easier (and comparison of lreq labels), it probably makes sense to store a list of tracker issues and their corresponding WG-issues somewhere on the server, with information about lreq labels and open/close status, so that comparisons can be made quickly.
 
 _**Current status:** Under discussion._
 
