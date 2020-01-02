@@ -11,13 +11,13 @@ While setting this up for new repos, we should ensure that all exist repos in us
 I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
 
 
-_**Current status:** i18n-needs-resolution and i18n-tracker labels have been added to all WG & IG repos under the W3C organisation. See https://www.w3.org/2019/10/i18n-labels.html?gtype=working _. Other variants (such as HR:i18n-comment) have been converted to the standard i18n-needs-resolution or i18n-tracker names.
+_**Current status:** i18n-needs-resolution and i18n-tracker labels have been [added to all WG & IG repos](https://www.w3.org/2019/10/gh-labels.html?search=i18n) under the W3C organisation. Other variants (such as HR:i18n-comment) have been converted to the standard i18n-needs-resolution or i18n-tracker names.
 
 _We have not done the same for CGs. We may do this in the future (at least for the i18n-tracker label), depending on how things develop. We also excluded all i18n repos._
 
 _We standardised on the colour #F9C9FF for the background of labels._
 
-_New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically run the tool linked to above to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them. _
+_New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically [run the tool](https://www.w3.org/2019/10/gh-labels.html?search=i18n) to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them. _
 
 
 ## 2. Notification of changes to WG issues we are tracking
