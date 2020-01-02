@@ -4,7 +4,7 @@ These requirements are described in terms of the i18n WG’s needs, but it’s l
 
 ## 1. Automatic assignment of i18n labels to new (and old) repos
 
-Any new W3C repo should automatically have i18n-tracker and i18n-needs-resolution labels (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracker label straight away.
+Any new W3C repo should automatically have [i18n-tracker and i18n-needs-resolution labels](https://w3c.github.io/issue-metadata.html) (preferably using our preferred mauve background).  This will standardise usage and allow WGs to use the i18n-tracker label straight away.
 
 While setting this up for new repos, we should ensure that all exist repos in use also have those labels.
 
@@ -15,7 +15,7 @@ _**Current status:** i18n-needs-resolution and i18n-tracker labels have been [ad
 
 _We have not done the same for CGs. We may do this in the future (at least for the i18n-tracker label), depending on how things develop. We also excluded all i18n repos._
 
-_We standardised on the colour #F9C9FF for the background of labels._
+_We standardised on the [colour #F9C9FF](https://w3c.github.io/issue-metadata.html) for the background of labels._
 
 _New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically [run the tool](https://www.w3.org/2019/10/gh-labels.html?search=i18n) to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them. _
 
