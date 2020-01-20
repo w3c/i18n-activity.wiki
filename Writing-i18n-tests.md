@@ -2,6 +2,24 @@ The Internationalization Working Group has created a large number of tests, acce
 
 Tests are particularly useful for the gap-analysis work we are doing in layout requirements groups. This page is intended to help people in those groups write tests that can be used for those documents.
 
+Often, a set of interactive test files will provide the flexibility and ease of use that is needed for experimental gap-analysis testing. 
+
+
+
+## Using the interactive exploratory tests
+
+The aim of these tests is to allow you to experiment and quickly create, document and record results for tests. These tests are suited to particular types of testing. They are particularly useful for tests which are likely to result in slightly different results across a number of languages, or for testing features that involve many permutations in the input data. They are also useful for simply exploring what might happen in certain situations.
+
+These tests are often, but not always built around CSS properties, and allow you to set various property values on a string you provide so that you can test the result. See an [example of such a test](https://w3c.github.io/i18n-tests/exploratory/vertical_text/int-vertical-text.html).
+
+To go with these tests there are sets of test scripts. A test script is usually aligned with the categories in the Language Enablement Index, and groups tests by language.  The test scripts are in wiki pages, to alow for quick and easy updates. See an [example of a test script page](https://github.com/w3c/i18n-tests/wiki/Test-script-for-Line-breaking).
+
+A list of all the test scripts, and from them to all the interactive tests, can be found in the right margin of each wiki page.  The scripts are also linked to from the [Language Enablement Index](https://w3c.github.io/typography/).
+
+The format for describing a particular test in a script is very simple. It involves (a) an assertion of what is expected to happen, (b) a link to the relevant test, (c) instructions for how to set up the test and what to look for, (d) some sample text to use for the test, and (e) a brief description of the results for major browsers.
+
+
+
 
 ## Creating tests for the i18n test suite
 
