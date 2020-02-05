@@ -1,12 +1,10 @@
-The Internationalization Working Group has created a large number of tests, accessed via a test framework, and provides results for those tests. To find tests and results, see the [test index page](https://www.w3.org/International/tests/). We port tests to the Web Platform Tests repository, but some of our tests are exploratory or test features not described in W3C specifications.
-
 Tests are particularly useful for the gap-analysis work we are doing in layout requirements groups. This page is intended to help people in those groups write tests that can be used for those documents.
-
-Often, a set of interactive test files will provide the flexibility and ease of use that is needed for experimental gap-analysis testing. 
 
 
 
 ## Using the interactive exploratory tests
+
+Often, a set of interactive test files will provide the flexibility and ease of use that is needed for experimental gap-analysis testing. 
 
 The aim of these tests is to allow you to experiment and quickly create, document and record results for tests. These tests are suited to particular types of testing. They are particularly useful for tests which are likely to result in slightly different results across a number of languages, or for testing features that involve many permutations in the input data. They are also useful for simply exploring what might happen in certain situations.
 
@@ -28,6 +26,8 @@ You can either add to the test script page yourself, if you have access rights, 
 
 
 ## Creating more formal tests for the i18n test suite
+
+The Internationalization Working Group has created a large number of tests, accessed via a test framework, and provides results for those tests. To find tests and results, see the [test index page](https://www.w3.org/International/tests/). We port tests to the Web Platform Tests repository, but some of our tests are exploratory or test features not described in W3C specifications.
 
 Basically, the test format we use conforms to that of the WPT documentation, and you should be familiar with [those guidelines](https://web-platform-tests.org/). You should also look at existing tests in the test suite to get some ideas about how to create similar tests. There are also some differences between our approach to test development and that of WPT, because our audience is different.  Here we provide some essential guidelines for i18n tests.
 
