@@ -20,7 +20,7 @@ A list of all the test scripts, and from them to all the interactive tests, can 
 
 The format for describing a particular test in a script is very simple. It involves (a) an assertion of what is expected to happen, (b) a link to the relevant test, (c) instructions for how conduct the test and what to look for, and (d) a brief description of the results for major browsers.
 
-You can either add to the test script page yourself, if you have access rights, or ask someone else to do so by sending them the relevant text and URL.
+You can either add to the test script page yourself, if you have access rights, or ask someone else to do so by sending them the relevant text and URL. Staff and task force volunteers will also continue to develop the test pages themselves. If you need a particular test page to be set up, you could ask the W3C staff.
 
 
 
