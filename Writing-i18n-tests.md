@@ -27,7 +27,7 @@ You can either add to the test script page yourself, if you have access rights, 
 
 
 
-## Creating tests for the i18n test suite
+## Creating more formal tests for the i18n test suite
 
 Basically, the test format we use conforms to that of the WPT documentation, and you should be familiar with [those guidelines](https://web-platform-tests.org/). You should also look at existing tests in the test suite to get some ideas about how to create similar tests. There are also some differences between our approach to test development and that of WPT, because our audience is different.  Here we provide some essential guidelines for i18n tests.
 
