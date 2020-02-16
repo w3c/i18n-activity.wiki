@@ -21,7 +21,7 @@ If you have created a test and want to point people to it, or record it in a Git
 
 ## How to find existing tests
 
-Head to  the  [list of test results and tests](https://github.com/w3c/i18n-tests/wiki/List-of-interactive-tests-&-scripts) to find tests.
+Head to  the  [list of test results and tests](https://github.com/w3c/i18n-tests/wiki/List-of-interactive-tests-&-results) to find tests.
 
 You can look them up in the GitHub repositories, where you can filter and sort the tests using labels to home in on what you are interested in. There are repositories for each of the major sections in the [Language Enablement Index](https://w3c.github.io/typography/#toc).
 
