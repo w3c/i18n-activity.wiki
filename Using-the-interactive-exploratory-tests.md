@@ -2,7 +2,7 @@ Interactive test files provide flexibility and ease of use that is useful for ex
 
 These tests allow you to experiment, and quickly create tests, document them, and record results. They are particularly useful for tests which are likely to result in slightly different results across a number of languages, or for testing features that involve many permutations in the input data. They are also useful for simply exploring what might happen in certain situations.
 
-See the [list of test results pages, and test pages, and repositories](https://github.com/w3c/i18n-tests/wiki/List-of-interactive-tests-&-scripts). 
+See the [list of test results pages, and test pages, and repositories](https://github.com/w3c/i18n-tests/wiki/List-of-interactive-tests-&-results). 
 
 
 ## Using the tests
