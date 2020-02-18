@@ -55,7 +55,7 @@ The current manual process for this can be found at https://www.w3.org/Internati
     - [ ] There should be a link back to the WG issue in a separate paragraph, of which the first character must be §.  Eg. “§ w3c/csswg-drafts#4171” (This line is used by other applications.)
     - [ ] Add the ‘tracker’ label.
     - [ ] Add a ‘pending’ label: This will signal to the i18n group that they need to do a couple of manual things: (a) add a document/spec label, (b) add an advice-requested label if that is the case, (c) add a yellow label for typographic feature, if appropriate
-- [ ] If the WG-issue has any labels of the pattern i18n-*lreq, the corresponding labels should be assigned to the tracker issue.  The corresponding issues are currently the same, but without the ‘i18n-‘ prefix.  Also, a spec-type-issue should be added to the tracker issue.
+- [ ] If the WG-issue has any labels of the pattern i18n-*lreq, the corresponding labels should be assigned to the tracker issue.  The corresponding issues are currently the same, but without the ‘i18n-‘ prefix.  Also, a ‘spec-type-issue’ label should be added to the tracker issue.
 - [ ] Any time i18n-*lreq labels are added to or removed from the WG-issue this should be reflected in the i18n tracker issue.
 
 For WG issues that are created after i18n reviews by the i18n WG, in which case we normally attach an i18n-needs-resolution label, this wouldn't create a tracker issue automatically.  This is by design. Such issues usually start in the i18n tracker repo, and after review an issue is raised manually in the WG's repository. The tracker issue persists after this.
