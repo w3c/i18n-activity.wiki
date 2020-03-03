@@ -11,13 +11,13 @@ While setting this up for new repos, we should ensure that all exist repos in us
 I18n also uses some i18n-*lreq labels, but it will probably be better not to automatically add those.  They can be added as needed by i18n staff.  This is because there are a largish number of such tags, and they are typically only needed for a small number of repos.
 
 
-_**Current status:** i18n-needs-resolution and i18n-tracker labels have been [added to all WG & IG repos](https://www.w3.org/2019/10/gh-labels.html?search=i18n) under the W3C organisation. Other variants (such as HR:i18n-comment) have been converted to the standard i18n-needs-resolution or i18n-tracker names.
+_**Current status:** i18n-needs-resolution and i18n-tracker labels have been [added to all WG & IG repos](https://www.w3.org/2019/10/gh-labels.html?search=i18n) under the W3C organisation. Other variants (such as HR:i18n-comment) have been converted to the standard i18n-needs-resolution or i18n-tracker names._
 
 _We have not done the same for CGs. We may do this in the future (at least for the i18n-tracker label), depending on how things develop. We also excluded all i18n repos._
 
 _We standardised on the [colour #F9C9FF](https://w3c.github.io/issue-metadata.html) for the background of labels._
 
-_New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically [run the tool](https://www.w3.org/2019/10/gh-labels.html?search=i18n) to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them. _
+_New repositories only have the labels set up automatically if the person sets up the repo using PLH's repo template.  Otherwise, we need to periodically [run the tool](https://www.w3.org/2019/10/gh-labels.html?search=i18n) to check for repos without labels, and PLH can be asked to propogate the labels to repos that need them._
 
 
 ## 2. Notification of changes to WG issues we are tracking
@@ -25,7 +25,7 @@ _New repositories only have the labels set up automatically if the person sets u
 It should not be necessary to manually set up notifications by editing the page at https://github.com/w3c/github-notify-ml-config/blob/master/mls.json  for repos in the W3C domain. All repos should notify the i18n group of progress on any issue as soon as someone adds a i18n-specific label to the issue.
 
 - [ ] Currently, the subject line of notification emails contains “Review comments:”, which is good to keep.
-- [ ] The current evenFilter is set as follows: "eventFilter": { "label": ["i18n","i18n-comment","i18n-tracking","HR:i18n-comment","HR:i18n-tracking","i18n-review", "i18n-needs-resolution", "i18n-tracker"].  The event filter looks for a variety of labels, due to WGs adding their own in the past.  We would like to standardise on the i18n-tracker and i18n-needs-resolution labels.
+- [ ] The current evenFilter is set as follows: `"eventFilter": { "label": ["i18n","i18n-comment","i18n-tracking","HR:i18n-comment","HR:i18n-tracking","i18n-review", "i18n-needs-resolution", "i18n-tracker"]`.  The event filter looks for a variety of labels, due to WGs adding their own in the past.  We would like to standardise on the `i18n-tracker` and `i18n-needs-resolution` labels.
 - [ ] These  notifications are sent daily to www-international.
 - [ ] The same notifications are also sent weekly to public-i18n-core on a Wednesday (the day before the telecon).
 - [ ] We’d want to be able to adjust notification topics and dates, if we wanted to.
@@ -38,7 +38,11 @@ Here is the meaning of the two labels:
 
 - [ ] **i18n-tracker**: The i18n WG may add this label to indicate that they are following a discussion. Other WGs can also add the label to any issue to automatically bring the discussion to the attention of the i18n WG. Issues with this label don't need to be resolved to the satisfaction of the i18n WG before a transition.
 
-_**Current status:** Under discussion._
+_**Current status:** This is now running._
+
+_The list of repos searched has been inserted into an HTML `details` element, which means that it is only shown if the user wants to see it._
+
+_"whatwg/encoding", "whatwg/html", and "whatwg/url" repos are included in the notifications, because they were left in the rules set at_ https://github.com/w3c/github-notify-ml-config/blob/master/mls.json
 
 
 
@@ -48,7 +52,7 @@ This is relevant for WG issues to which the i18n-tracker label is applied.  It i
 
 The current manual process for this can be found at https://www.w3.org/International/wiki/Keeping_tracker_issues_up_to_date.
 
-- [ ] When an i18n-tracking label is added to a WG issue for the first time, in any WG repo, a tracker issue should be created in the i18n-activity repo’s issue list.
+- [ ] When an i18n-tracking label is added to a WG issue for the first time, in any WG repo, a tracker issue should be created in the i18n-activity repo’s issue list, if one doesn't already exist.
 - [ ] The tracker issue should have the same format as, for example, https://github.com/w3c/i18n-activity/issues/754
     - [ ] the title should be the same as that of the WG issue
     - [ ] The first comment should start with the paragraph: “This is a tracker issue. Only discuss …”
@@ -62,7 +66,11 @@ For WG issues that are created after i18n reviews by the i18n WG, in which case 
 
 In the rare case where an exisiting WG issue is found to be important enough to get an i18n-needs-resolution label straight away, the tracker issue creation wouldn't be triggered. For those cases, it is expected that we would apply both i18n-needs-resolution and i18n-tracker labels together (and then probably remove the latter at a later date).
 
-_**Current status:** Under discussion._
+_**Current status:** This is now working, but requires a daily manual intervention by PLH._
+
+_The new tracker issue has a spec name label applied to it automatically if such a label exists in the tracker repo.  There may be occasions where this label is not automatically applied, and i18n staff will need to add it._
+
+
 
 
 ## 4. Automatic tracking of closure of WG-issues
