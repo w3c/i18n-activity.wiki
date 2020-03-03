@@ -75,12 +75,14 @@ _The new tracker issue has a spec name label applied to it automatically if such
 
 ## 4. Automatic tracking of closure of WG-issues
 
-- [ ] If a WG-issue being tracked is closed, the label “close?” should be added to the tracker issue.
+- [ ] If a WG-issue being tracked is closed, the label “close?” should be automatically added to the tracker issue.
 - [ ] If the WG-issue is reopened, the “close?” label should probably not change.
 
 To make this kind of thing easier (and comparison of lreq labels), it probably makes sense to store a list of tracker issues and their corresponding WG-issues somewhere on the server, with information about lreq labels and open/close status, so that comparisons can be made quickly.
 
-_**Current status:** Under discussion._
+Note that it should be possible to detect whether an item had the Close? label attached automatically or manually by looking at who applied it. If GH tells us that PLH did it, it is likely to be automatically applied.
+
+_**Current status:** Awaiting implementation._
 
 
 
@@ -95,6 +97,10 @@ This is similar to the requirements above for WG-issues, but the trigger comes f
 - [ ] The yellow label indicated the typographic feature will need to be added manually.
 - [ ] Add a “pending” label to indicate that this is new and the typographic label needs to be added.
 
+_**Current status:** Awaiting implementation._
+
+
+
 
 ## 6. Automatically add tracker issue for review requests
 
@@ -104,4 +110,6 @@ The basic idea is that WGs could request a review using a tool that requests rel
 
 Then the software would raise an issue automatically in the i18n-activity or some other repo in sucha a way that it can automatically be added to the project page at https://github.com/w3c/i18n-activity/projects/1 or similar (the review radar).
 
+_**Current status:** Awaiting implementation._
 
+_However, we now have a series of templates in place for raising new issues in the (new) i18n-request repo, which removes much of the need for this._
