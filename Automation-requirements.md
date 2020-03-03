@@ -93,9 +93,9 @@ This is similar to the requirements above for WG-issues, but the trigger comes f
 (These issues are tracked in the layout tracker page at http://w3c.github.io/i18n-activity/textlayout/ and allow us to view what questions are currently outstanding for a variety of scripts and typographic features.)
 
 - [ ] The tracker issue should have the same format as that described above, in terms of the title and first comment.
-- [ ] The label type-info-request should be added, and an appropriate *lreq label.
+- [ ] The label `type-info-request` should be added, and an appropriate `*lreq` label.
 - [ ] The yellow label indicated the typographic feature will need to be added manually.
-- [ ] Add a “pending” label to indicate that this is new and the typographic label needs to be added.
+- [ ] Add a `pending` label to indicate that this is new and the typographic label needs to be added.
 
 _**Current status:** Awaiting implementation._
 
