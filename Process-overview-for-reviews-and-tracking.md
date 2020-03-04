@@ -100,3 +100,19 @@ The rules set includes the line `"repoList": "https://w3c.github.io/validate-rep
 There are additional entries for WhatWG repos: `"repos": ["whatwg/encoding", "whatwg/html", "whatwg/url"],`.
 
 
+**'Review comments' sent weekly to public-i18n-core@w3.org**
+
+This gathers together the notifications mentioned just above for a whole week, and is sent out late afternoon UTC on a Wednesday (to allow people to recap before the telecon on Thursday).
+
+
+**'Tracker items' sent weekly to public-i18n-core@w3.org**
+
+This reports on changes to issues in the i18n-activity repo (ie. the tracker issues) for a whole week, and is also sent out late afternoon UTC on a Wednesday (to allow people to recap before the telecon on Thursday).
+
+We may need to add to this notification a list of tracker issues that have received the `Close?` label, although it's easy enough to find those by going to the review tracker page. (Though not just the ones that were given that label over the past week.)
+
+
+
+
+
+
