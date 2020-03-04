@@ -82,6 +82,8 @@ The i18n WG tracks questions posed to ‘lreq’ groups, so that those questions
 Detailed instructions for setting up related tracker issues are found in [Keeping tracker issues up to date
 ](https://www.w3.org/International/wiki/index.php?title=Keeping_tracker_issues_up_to_date).
 
+We don't yet have a tool to automatically create tracker issues for new lreq issues that have the `question` label added to them.  That has to be done manually.
+
 
 
 ## Notifications
