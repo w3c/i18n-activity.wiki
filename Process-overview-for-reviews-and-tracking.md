@@ -123,5 +123,8 @@ We currently don't have a way of notifying the i18n-WG about issues that have be
 
 
 
+## Other related links
+
+- [Automation requirements](https://github.com/w3c/i18n-activity/wiki/Automation-requirements)
 
 
