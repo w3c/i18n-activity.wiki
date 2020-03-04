@@ -114,6 +114,13 @@ This reports on changes to issues in the i18n-activity repo (ie. the tracker iss
 We may need to add to this notification a list of tracker issues that have received the `Close?` label, although it's easy enough to find those by going to the review tracker page. (Though not just the ones that were given that label over the past week.)
 
 
+**'Lreq' tracking**
+
+The script at https://github.com/w3c/github-notify-ml-config/blob/master/mls.json contains several notification rules that alert participants in layout task forces about changes to issues in their own repository.  The `i18n-...lreq` labels applied to various spec-WG issues also cause changes to issues in those repositories to be reported to the group. For example, if a CSS issue has the `i18n-alreq` label, changes to that issue will be notified daily to the alreq group.
+
+We currently don't have a way of notifying the i18n-WG about issues that have been given a `question` label in the lreq repositories over the past week.
+
+
 
 
 
