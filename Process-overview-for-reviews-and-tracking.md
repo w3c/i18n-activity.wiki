@@ -27,9 +27,9 @@ In addition, the i18n-WG adds ‘lreq’ labels to WG-repo-issues if they feel t
 If WGs create repositories using PLH’s template tool, the `-tracker` and `-needs-resolution` labels should be automatically added to new labels.  Otherwise, it’s necessary to periodically check https://www.w3.org/2019/10/gh-labels.html?search=i18n for repos without the labels, and add the labels to those.
 
 In addition to the aforementioned labels, various other labels are used to manage the issues through the review and discussion involved in horizontal tracking of issues.  There are also labels used to automate pages such as the following:
-- Review comment tracker https://w3c.github.io/i18n-activity/reviews/
-- Language enablement issue tracker https://w3c.github.io/i18n-activity/textlayout/
--  Language enablement index https://w3c.github.io/typography/
+- [Review comment tracker](https://w3c.github.io/i18n-activity/reviews/)
+- [Language enablement issue tracker](https://w3c.github.io/i18n-activity/textlayout/)
+- [Language enablement index](https://w3c.github.io/typography/)
 
 Instructions for use of these labels are included in the pages linked to below.
 
