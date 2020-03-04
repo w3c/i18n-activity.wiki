@@ -84,3 +84,7 @@ Detailed instructions for setting up related tracker issues are found in [Keepin
 
 
 
+## Notifications
+
+The i18n-WG has several channels in place to notify people about changes in discussion threads.  I'll try to list those here.
+
