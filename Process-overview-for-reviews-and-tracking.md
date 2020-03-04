@@ -91,11 +91,12 @@ The i18n-WG has several channels in place to notify people about changes in disc
 Notifications are set up by editing https://github.com/w3c/github-notify-ml-config/blob/master/mls.json. 
 
 
-### 'Reveiw comments' sent to www-international@w3.org
+**'Review comments' sent to www-international@w3.org**
 
-The main notification channel for discussion with spec-WGs includes the line `"repoList": "https://w3c.github.io/validate-repos/hr-repos.json"`, which should pull notifications from all GitHub repos in the W3C domain where specs and documents are being produced by WGs. This tool was developed by Dominique Hazael-Massieux and PLH. 
+The main notification channel for discussion with spec-WGs, this reports movement on issues with the `i18n-needs-resolution` and `i18n-tracker` labels, thanks to the `eventfilter` setting. (A few other labels are mentioned, but they should now be obsolete.)
+
+The rules set include the line `"repoList": "https://w3c.github.io/validate-repos/hr-repos.json"`, which should pull notifications from all GitHub repos in the W3C domain where specs and documents are being produced by WGs. This tool was developed by Dominique Hazael-Massieux and PLH. 
 
 There are additional entries for WhatWG repos: `"repos": ["whatwg/encoding", "whatwg/html", "whatwg/url"],`.
 
-The `eventfilter` restricts notifications to movement on issues with the `i18n-needs-resolution` and `i18n-tracker` labels. (A few other labels are mentioned, but they should now be obsolete.)
 
