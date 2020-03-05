@@ -52,8 +52,8 @@ Detailed instructions for reviewing specs and raising issues can be found in the
 - prior to a transition, the director or stand-in will check whether there are open i18n-tracker-issues in the i18n-activity repo for the spec in question. If there are, they will try to ascertain the outstanding issue(s) with the spec. Therefore, it would make sense for the WG going to transition to check with the i18n WG whether there are outstanding issues.
 
 Labels can be attached to i18n-tracker-issues to raise their priority for discussion by the i18n-WG. These include:
-- `needs-attention`: Indicates that the i18n-WG should look more closely at an issue.
-- `advice-requested`: Indicates that the spec-WG has explicitly asked the i18n-WG to contribute to a discussion.
+- `needs-attention`: Indicates that the i18n-WG should look more urgently at an issue. After setting this label, a request should be sent out to the i18n-WG to review this issue prior to an upcoming teleconference. (Note that the telecon should be the place we decide what to do about an issue, not the place we first start reading about it.)
+- `advice-requested`: Indicates that the spec-WG has explicitly asked the i18n-WG to contribute to a discussion.  This also raises the urgency with which the i18n-WG will deal with this issue.
 
 When tracker issues are closed, they can be given a `recycle` label beforehand in cases where the issue wasn’t resolved and the intent is to resurrect them when work begins on a new version of the spec.
 
