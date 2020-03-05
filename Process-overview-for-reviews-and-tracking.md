@@ -16,7 +16,7 @@
 
 ## Labels & notifications
 
-Every WG owned repository in the W3C GitHub domain that represents a spec or document in development, and several in the WhatWG domain, have the labels `i18n-needs-resolution` and `i18n-tracker`.   
+Every WG owned repository in the [W3C](https://github.com/w3c) GitHub organization that represents a spec or document in development, and several in the [WhatWG](https://github.com/whatwg) organization, have the labels `i18n-needs-resolution` and `i18n-tracker`.   
 
 Here is how they are used:
 - **i18n-tracker**: The Internationalization (i18n) Group may add this label to indicate that they are following a discussion. Other WGs can also add the label to any issue to automatically bring the discussion to the attention of the i18n Group. Issues with this label don't need to be resolved to the satisfaction of the i18n Group before a transition.
