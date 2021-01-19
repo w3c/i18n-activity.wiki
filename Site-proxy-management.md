@@ -67,3 +67,6 @@ One possible solution to this would be to move the index.html file to a subdirec
 It may be a good rule of thumb to always avoid putting an index.html file at the top level of future repos.
 
 
+## 4 A wiki page is used for some content.
+
+Wiki pages will be converted to regular pages, wherever possible, hosted on GitHub and linked to by proxy URLs using methods described earlier.
