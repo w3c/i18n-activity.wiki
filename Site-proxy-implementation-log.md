@@ -25,4 +25,13 @@ There are other pages currently under GH/i18n-drafts that may not need to be on 
 Things to do:
 - create a /International/drafts/ proxy that redirects to w3c.github.io/i18n-drafts
 - use that proxy url for links to appropriate files
+- ensure that support files (css, js, icons, etc) are reached via relative links
+
+Some files in the getting-started folder only exist on GH, and use a different template which is not language negotiated. Other files in that directory on GH, however, are only drafts for language-negotiated pages that are published to CVS for official use.
+
+Things to do:
+- move the files using the non-language-negotiated pages to /i18n-drafts/nav/ - there is no corresponding folder of that name on CVS
+- make links to those pages point to /International/nav/
+
+
 
