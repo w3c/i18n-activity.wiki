@@ -1,0 +1,28 @@
+## Test pages
+
+Some test pages require content negotiation, and so the files need to be on CVS but not on GH.  All the other tests are at w3c.github.io/i18n-tests.  The GH tests are much more up to date than the CVS ones.
+
+The entry page for tests so far has been https://www.w3.org/International/tests/, which then points out to GH for most results pages, and CVS for the ones that do content negotiation for encoding and language.
+
+I created a new entry page at https://w3c.github.io/i18n-tests/ (with improved layout).
+
+Since there are some tests that need to be linked to with w3.org urls, it's not possible to map /International/tests to GH.
+
+Things to do:
+- create a proxy for /International/testsuite/ that points to w3c.github.io/i18n-tests.
+- change all the links in the entry page to point to the right url
+- add a link to the GH repo, and indicate that there's useful information there
+- add a redirect from /international/tests/ to the proxy url for the GH page
+- probably ought to redirect people from stale tests on w3.org in case they find their way there, but sounds like a big job
+
+
+## i18n-drafts
+
+The articles we create need to be ultimately published from CVS because they are content negotiated for language.  We currently have a system that probably works for them.  We publish drafts to GH (with banners at the top pointing to w3.org if the page is published already).  Once a draft has been reviewed and approved, we publish a copy to CVS and point to that.
+
+There are other pages currently under GH/i18n-drafts that may not need to be on CVS and may be easier to manage with PRs, etc. The GH/i18n-drafts repo corresponds to /International, but only contains a small portion of the page available at /International. We need a proxy, therefore, that doesn't redirect all /International traffic to GH, but allows us to select which folders will be redirected.
+
+Things to do:
+- create a /International/drafts/ proxy that redirects to w3c.github.io/i18n-drafts
+- use that proxy url for links to appropriate files
+
