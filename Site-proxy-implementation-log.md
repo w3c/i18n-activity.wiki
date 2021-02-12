@@ -33,5 +33,13 @@ Things to do:
 - move the files using the non-language-negotiated pages to /i18n-drafts/nav/ - there is no corresponding folder of that name on CVS
 - make links to those pages point to /International/nav/
 
-
+Other navigation-related pages are currently only served from w3.org.  It would be much nicer to be able to maintain them on GH. Apart from the usual benefits, such as PRs etc., it will be an advantage to have all pages with the same styling using the same CSS and javascript framework files, rather than having to make changes in more than one place.
+- create copies of the following files in GH at i18n-drafts/nav
+  - https://www.w3.org/International/technique-index
+  - https://www.w3.org/International/resources
+  - https://www.w3.org/International/about
+  - https://www.w3.org/International/participate
+  - https://www.w3.org/International/log/description
+- change links to these files to point to https://www.w3.org/International/i18n-drafts/nav/[filename]
+- add redirects to the old file locations
 
