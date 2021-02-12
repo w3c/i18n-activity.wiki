@@ -23,7 +23,7 @@ The articles we create need to be ultimately published from CVS because they are
 There are other pages currently under GH/i18n-drafts that may not need to be on CVS and may be easier to manage with PRs, etc. The GH/i18n-drafts repo corresponds to /International, but only contains a small portion of the page available at /International. We need a proxy, therefore, that doesn't redirect all /International traffic to GH, but allows us to select which folders will be redirected.
 
 Things to do:
-- create a /International/i18n-drafts/ proxy that redirects to w3c.github.io/i18n-drafts
+- create a /International/i18n-drafts/ proxy that redirects to w3c.github.io/i18n-drafts	✓
 - use that proxy url for links to appropriate files
 - ensure that support files (css, js, icons, etc) are reached via relative links
 
