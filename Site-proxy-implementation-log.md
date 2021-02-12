@@ -43,3 +43,15 @@ Other navigation-related pages are currently only served from w3.org.  It would 
 - change links to these files to point to https://www.w3.org/International/i18n-drafts/nav/[filename]
 - add redirects to the old file locations
 
+
+## sealreq, etc.
+Task forces like sealreq have all their files and data stored exclusively on GH.  In the case of sealreq, afrlreq, amlreq, eurlreq, and iip (ilreq), there is no index file at the top level of the repo (because each repo serves a number of languages/scripts).  None of the repo names clash with anything under /International, so it should be ok to set up a proxy /International/sealreq (etc) that points to w3c.github.io/sealreq (etc).
+
+Because of the lack of index.html at the top level, visiting https://www.org/International/sealreq/ will show the README file for the repo, which serves as the group home page.  This is good, but we'll need to add links to that page so that users can quickly move to the repo when needed.
+
+Things to do:
+- set up a proxy to make /International/sealreq/ (etc) point to w3c.github.io/sealreq/ (etc)
+- add links to the README pointing to the repo
+
+## alreq, etc.
+These are also task force repos, but they have an index.html file at the top level, which is the Requirements document.  It would be better to point users to the README file which is the group home page, but afaict this is only possible by moving the index file down a level. I don't know a way to display the README alone. This applies to the following repos: alreq, clreq, elreq, hlreq, jlreq, mlreq,tlreq.
