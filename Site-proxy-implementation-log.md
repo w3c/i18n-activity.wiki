@@ -18,16 +18,18 @@ Things to do:
 
 ## i18n-drafts
 
-The articles we create need to be ultimately published from CVS because they are content negotiated for language.  We currently have a system that probably works for them.  We publish drafts to GH (with banners at the top pointing to w3.org if the page is published already).  Once a draft has been reviewed and approved, we publish a copy to CVS and point to that.
+The **articles** we create need to be ultimately published from CVS because they are content negotiated for language.  We currently have a system that probably works for them.  We publish drafts to GH (with banners at the top pointing to w3.org if the page is published already).  Once a draft has been reviewed and approved, we publish a copy to CVS and point to that.
 
-There are other pages currently under GH/i18n-drafts that may not need to be on CVS and may be easier to manage with PRs, etc. The GH/i18n-drafts repo corresponds to /International, but only contains a small portion of the page available at /International. We need a proxy, therefore, that doesn't redirect all /International traffic to GH, but allows us to select which folders will be redirected.
+For those pages, i plan to continue to point to the published version on w3.org most of the time. If i want to point to the draft for review, i expect that it's ok to point directly to the page on GH, rather than to go via a proxy.
+
+There are **other pages** currently under GH/i18n-drafts that may not need to be on CVS and may be easier to manage with PRs, etc. The GH/i18n-drafts repo corresponds to /International, but only contains a small portion of the page available at /International. We need a proxy, therefore, that doesn't redirect all /International traffic to GH, but allows us to select which folders will be redirected.
 
 Things to do:
 - create a /International/i18n-drafts/ proxy that redirects to w3c.github.io/i18n-drafts	✓
 - use that proxy url for links to appropriate files
 - ensure that support files (css, js, icons, etc) are reached via relative links
 
-Some files in the getting-started folder only exist on GH, and use a different template which is not language negotiated. Other files in that directory on GH, however, are only drafts for language-negotiated pages that are published to CVS for official use.
+Some files in the getting-started folder only exist on GH, and use a different template which is not language negotiated, and which is used for pages just below the home page – mostly for navigation or routing. (We tend to refer to the template for those pages as 'level2' pages.) Other files in that directory on GH, however, are drafts for language-negotiated pages that are published to CVS for official use, and use the same template as the articles.   I think it would be better to separate pages that use the level2 and the article templates, so that they are not mixed in the same directory.
 
 Things to do:
 - move the files using the non-language-negotiated pages to /i18n-drafts/nav/ - there is no corresponding folder of that name on CVS
