@@ -32,7 +32,7 @@ Things to do:
 Some files in the **getting-started folder** only exist on GH, and use a different template which is not language negotiated, and which is used for pages just below the home page that mostly contain site-related information. (We tend to refer to the template for those pages as 'level2' pages.) Other files in that directory on GH, however, are drafts for language-negotiated pages that are published to CVS for official use, and use the same template as the articles.   I think it would be better to separate pages that use the level2 and the article templates, so that they are not mixed in the same directory.
 
 Things to do:
-- move the files using the non-language-negotiated pages to /i18n-drafts/nav/ - there is no corresponding folder of that name on CVS
+- move the files using the non-language-negotiated pages to /i18n-drafts/nav/ - there is no corresponding folder of that name on CVS ✓
 - make links to those pages point to /International/nav/
 
 Other navigation-related pages are currently only served from w3.org.  It would be much nicer to be able to maintain them on GH. Apart from the usual benefits, such as PRs etc., it will be an advantage to have all pages with the same styling using the same CSS and javascript framework files, rather than having to make changes in more than one place.
