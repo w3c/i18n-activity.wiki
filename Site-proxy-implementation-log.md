@@ -57,3 +57,7 @@ Things to do:
 
 ## alreq, etc.
 These are also task force repos, but they have an index.html file at the top level, which is the Requirements document.  It would be better to point users to the README file which is the group home page, but afaict this is only possible by moving the index file down a level. I don't know a way to display the README alone. This applies to the following repos: alreq, clreq, elreq, hlreq, jlreq, mlreq,tlreq.
+
+I will leave these repos as they are, and point to w3c.github.io/reponame until we can think of a better solution.
+
+For new repos, i'll try to avoid using an index.html file at the top level.
