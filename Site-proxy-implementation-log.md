@@ -55,6 +55,8 @@ Things to do:
 - set up a proxy to make /International/sealreq/ (etc) point to w3c.github.io/sealreq/ (etc)
 - add links to the README pointing to the repo
 
+_Issue:_ pointing to the README page via a w3.org link (eg. https://w3.org/International/afrlreq/) brings up the page, but not the styling, which is linked to using a URL that stars with /amlreq/assets/css/style.css... .
+
 ## alreq, etc.
 These are also task force repos, but they have an index.html file at the top level, which is the Requirements document.  It would be better to point users to the README file which is the group home page, but afaict this is only possible by moving the index file down a level. I don't know a way to display the README alone. This applies to the following repos: alreq, clreq, elreq, hlreq, jlreq, mlreq,tlreq.
 
