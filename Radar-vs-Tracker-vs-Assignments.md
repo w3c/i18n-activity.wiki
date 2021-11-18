@@ -81,8 +81,8 @@ vc-data-model
 **In column twice!**
 ```
 coga-usable
-payment-request
-intersection-observer
+payment-request [moved to completed]
+intersection-observer [moved to completed]
 ```
 
 **In column but no longer in tracker list**
