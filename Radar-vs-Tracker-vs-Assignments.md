@@ -17,7 +17,7 @@ _Italicised items_ are tracking-only (no needs-resolution).
 - personalization-semantics-content
 - vocab-dcat
 - _css-highlight-api-1_
-- input-events (addison)
+- input-events
 
 
 **Atsushi**
@@ -42,6 +42,7 @@ _Italicised items_ are tracking-only (no needs-resolution).
 - svg
 - pronunciation-gap-analysis-and-use-cases
 - css-align
+- uievents
 
 
 **Felix**
@@ -79,7 +80,6 @@ _Italicised items_ are tracking-only (no needs-resolution).
 
 
 **In column but no longer in tracker list**
-- uievents (r12a)
 - wcag21 (r12a)
 - utr53 (r12a)
 - uievents-code (r12a)
