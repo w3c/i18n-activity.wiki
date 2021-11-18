@@ -4,6 +4,7 @@ https://github.com/w3c/i18n-request/projects/1
 2. the issue tracker page filtered to show only needs-resolution issues 
 at https://w3c.github.io/i18n-activity/reviews/
 
+_Italicised items_ are tracking-only (no needs-resolution).
 
 
 **Addison**
@@ -16,6 +17,7 @@ css-cascade
 svg
 personalization-semantics-content
 vocab-dcat
+_css-highlight-api-1_
 ```
 
 **Atsushi**
@@ -55,6 +57,7 @@ coga-usable
 epub
 web-share
 intersection-observer
+_css-highlight-api-1_
 ```
 
 **In radar but unassigned**
@@ -87,7 +90,6 @@ intersection-observer [moved to completed]
 
 **In column but no longer in tracker list**
 ```
-css-highlight-api-1 (addison, fuqiao)
 miniapp-uri-scheme (felix)
 browser-payment-api (addison)
 indexedDB
