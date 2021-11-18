@@ -45,6 +45,7 @@ _Italicised items_ are tracking-only (no needs-resolution).
 
 **Felix**
 - coga-usable
+- miniapp-addressing
 
 
 **Fuqiao**
@@ -67,7 +68,6 @@ _Italicised items_ are tracking-only (no needs-resolution).
 - webauthn
 - css-ruby
 - css-content
-- miniapp-addressing
 - turingtest
 - vc-data-model
 
@@ -79,7 +79,6 @@ _Italicised items_ are tracking-only (no needs-resolution).
 
 
 **In column but no longer in tracker list**
-- miniapp-uri-scheme (felix)
 - browser-payment-api (addison)
 - indexedDB
 - input-events (addison)
