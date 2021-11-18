@@ -59,6 +59,7 @@ _Italicised items_ are tracking-only (no needs-resolution).
 - push-api
 - css-text-decor
 - css-text
+- indexedDB
 
 
 **Not in radar (and so unassigned)**
@@ -77,7 +78,6 @@ _Italicised items_ are tracking-only (no needs-resolution).
 
 
 **In column but no longer in tracker list**
-- indexedDB
 - input-events (addison)
 - uievents (r12a)
 - wcag21 (r12a)
