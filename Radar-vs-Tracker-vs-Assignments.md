@@ -74,12 +74,9 @@ _Italicised items_ are tracking-only (no needs-resolution).
 
 **In column twice!**
 - coga-usable
-- payment-request [moved to completed]
-- intersection-observer [moved to completed]
 
 
 **In column but no longer in tracker list**
-- browser-payment-api (addison)
 - indexedDB
 - input-events (addison)
 - uievents (r12a)
