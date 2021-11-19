@@ -4,6 +4,8 @@ https://github.com/w3c/i18n-request/projects/1
 2. the issue tracker page filtered to show only needs-resolution issues 
 at https://w3c.github.io/i18n-activity/reviews/
 
+3. PLH's copy of the issue tracker page (unfiltered) https://w3c.github.io/horizontal-issue-tracker/?repo=w3c/i18n-activity
+
 _Italicised items_ are tracking-only (no needs-resolution).
 
 
