@@ -80,9 +80,6 @@ _Italicised items_ are tracking-only (no needs-resolution).
 
 
 **In column but no longer in tracker list**
-- wcag21 (r12a)
-- utr53 (r12a)
-- uievents-code (r12a)
 
 
 **?? (wasn't sure about this one)**
