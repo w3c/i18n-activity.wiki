@@ -108,7 +108,7 @@ Redirect
 
 Sealreq
 - [ ] java-lreq  ED TR >> CREATE
-- [x] java-gap [ED](https://www.w3.org/sealreq/gap-analysis/java-gap) [TR](https://www.w3.org/TR/java-gap)
+- [x] java-gap [ED](https://w3c.github.io/sealreq/gap-analysis/java-gap) [TR](https://www.w3.org/TR/java-gap)
 - [ ] javanese layout [ED](https://www.w3.org/International/sealreq/javanese/) TR >> IGNORE
 - [ ] mymr-lreq ED TR >> CREATE
 - [ ] mymr-gap ED TR >> ASSIGN LABELS, CREATE
@@ -116,14 +116,14 @@ Sealreq
 - [ ] sund-lreq ED TR >> CREATE
 - [ ] sund-gap ED TR >> ASSIGN LABELS, CREATE
 - [ ] sundanese layout — —
-- [x] thai-lreq [ED](https://www.w3.org/sealreq/thai/) [TR](https://www.w3.org/TR/thai-lreq/) 
-- [x] thai-gap [ED](https://www.w3.org/sealreq/gap-analysis/thai/) [TR](https://www.w3.org/TR/thai-gap/) 
+- [x] thai-lreq [ED](https://w3c.github.io/sealreq/thai/) [TR](https://www.w3.org/TR/thai-lreq/) 
+- [x] thai-gap [ED](https://w3c.github.io/sealreq/gap-analysis/thai/) [TR](https://www.w3.org/TR/thai-gap/) 
 - [ ] thai layout — —
-- [x] laoo-lreq [ED](https://www.w3.org/sealreq/lao/) [TR](https://www.w3.org/TR/laoo-lreq/) 
-- [x] laoo-gap [ED](https://www.w3.org/sealreq/gap-analysis/lao/) [TR](https://www.w3.org/TR/laoo-gap/) 
+- [x] laoo-lreq [ED](https://w3c.github.io/sealreq/lao/) [TR](https://www.w3.org/TR/laoo-lreq/) 
+- [x] laoo-gap [ED](https://w3c.github.io/sealreq/gap-analysis/lao/) [TR](https://www.w3.org/TR/laoo-gap/) 
 - [ ] laoo layout — —
-- [x] khmr-lreq [ED](https://www.w3.org/sealreq/khmer/) [TR](https://www.w3.org/TR/khmr-lreq/) 
-- [x] khmr-gap [ED](https://www.w3.org/sealreq/gap-analysis/khmr/) [TR](https://www.w3.org/TR/khmr-gap/) 
+- [x] khmr-lreq [ED](https://w3c.github.io/sealreq/khmer/) [TR](https://www.w3.org/TR/khmr-lreq/) 
+- [x] khmr-gap [ED](https://w3c.github.io/sealreq/gap-analysis/khmr/) [TR](https://www.w3.org/TR/khmr-gap/) 
 - [ ] khmr layout — —
 
 
