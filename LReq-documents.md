@@ -128,8 +128,8 @@ Sealreq
 
 
 [Tlreq](https://www.w3.org/TR/tlreq/)
-- [x] tibt-lreq [ED](https://w3c.github.io/tibt/) [TR](https://www.w3.org/TR/tibt-lreq/) >> REMOVE LINKS
-- [x] tibt-gap [ED](https://w3c.github.io/tibt/gap-analysis/) [TR](https://www.w3.org/TR/tibt-gap/) 
+- [x] tibt-lreq [ED](https://w3c.github.io/tlreq/) [TR](https://www.w3.org/TR/tlreq/) >> REMOVE LINKS
+- [x] tibt-gap [ED](https://w3c.github.io/tlreq/gap-analysis/) [TR](https://www.w3.org/TR/tibt-gap/) 
 - [ ] tibetan layout — —
 
 
