@@ -33,39 +33,40 @@ Redirect
 - [ ] osage layout — —
 
 
-Clreq
+[Clreq](https://w3c.github.io/clreq/home)
 - [ ] hani-lreq [ED](https://w3c.github.io/clreq/resources/) TR >> UPDATE, FPWD
 - [x] hani-gap [ED](https://w3c.github.io/clreq/gap-analysis/)  [TR](https://www.w3.org/TR/clreq-gap/)
-- [ ] clreq [TR](https://www.w3.org/TR/clreq/) [ED](https://w3c.github.io/clreq/) >> REORGANISE
+- [ ] clreq [ED](https://w3c.github.io/clreq/) [TR](https://www.w3.org/TR/clreq/) >> REORGANISE
 
 
-Elreq
+[Elreq](https://w3c.github.io/elreq/home)
 - [ ] ethi-lreq ED TR >> CREATE
 - [x] ethi-gap [ED](https://w3c.github.io/elreq/gap-analysis/)  [TR](https://www.w3.org/TR/elreq-gap/)
 - [x] ethiopic layout [ED](https://w3c.github.io/elreq/)  [TR](https://www.w3.org/TR/elreq/)
 
 
-Eurlreq
+[Eurlreq](https://w3c.github.io/eurlreq/home)
 - [ ] latn-lreq [ED](https://w3c.github.io/eurlreq/latn/) TR >> FPWD THIS WEEK
 - [ ] latn-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/latn-gap) TR >> FPWD THIS WEEK
 - [x] latn layout  ED [TR](https://www.w3.org/TR/dpub-latinreq/)
 - [ ] geor-lreq ED TR >> CREATE
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
-- [ ] geor layout ED TR
-- [x] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek/) TR  >> FPWD THIS WEEK
+- [ ] geor layout — —
+- [x] grek-lreq  ED TR  >> CREATE
 - [ ] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
-- [ ] grek layout ED TR
-- [ ] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  TR >> FPWD
-- [ ] cyrl-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/cyrl-gap) TR  >> FPWD
-- [ ] cyrl layout ED TR 
+- [ ] grek layout — —
+- [ ] cyrl-lreq  ED  TR >> CREATE
+- [ ] cyrl-gap ED TR  >> CREATE
+- [ ] cyrl layout — — 
 
 Redirect
 - [ ] catalan, dutch, french, german, hungarian. REDIRECT
 
 
-Hlreq
-- [x] hebrew gap 
-- [ ] hebrew FPWD THIS WEEK
+[Hlreq](https://w3c.github.io/hlreq/home)
+- [ ] hebr-lreq ED TR  >> CREATE FROM hlreq 
+- [x] hebr-gap [ED](https://w3c.github.io/hlreq/gap-analysis/) [TR](https://www.w3.org/TR/hebr-gap/)
+- [ ] hebrew layout [ED](https://w3c.github.io/hlreq/) TR >> REMOVE LINKS
 
 
 [Ilreq](https://w3c.github.io/iip/home)
