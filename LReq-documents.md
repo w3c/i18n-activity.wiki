@@ -1,7 +1,7 @@
 [Alreq](https://w3c.github.io/alreq/home)
-- [ ] arab-lreq — [ED](https://w3c.github.io/alreq/arab/) >> FPWD
-- [ ] arab-gap — [ED](https://w3c.github.io/alreq/gap-analysis/)  >> FPWD
-- [ ] arab [TR](https://www.w3.org/TR/alreq/) [ED](https://w3c.github.io/alreq/)  >> UPDATE
+- [ ] arab-lreq  [ED](https://w3c.github.io/alreq/arab/) TR  >> FPWD
+- [ ] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  TR  >> FPWD
+- [ ] arab [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)  >> UPDATE
 
 Redirect
 - [ ] uighur gap
@@ -13,10 +13,10 @@ Redirect
 
 
 [Afrlreq](https://w3c.github.io/afrlreq/home)
-- [x] adlm-lreq [TR](https://www.w3.org/TR/adlm-lreq/) [ED](https://w3c.github.io/afrlreq/adlam/)
-- [x] nkoo-lreq [TR](https://www.w3.org/TR/nkoo-lreq/) [ED](https://w3c.github.io/afrlreq/nko/)
-- [x] adlm-gap [TR](https://www.w3.org/TR/adlm-gap/)  [ED](https://w3c.github.io/afrlreq/gap-analysis/adlm-gap)
-- [x] nko-gap [TR](https://www.w3.org/TR/nkoo-gap/)  [ED](https://w3c.github.io/afrlreq/gap-analysis/nkoo-gap)
+- [x] adlm-lreq [ED](https://w3c.github.io/afrlreq/adlam/) [TR](https://www.w3.org/TR/adlm-lreq/)
+- [x] nkoo-lreq [ED](https://w3c.github.io/afrlreq/nko/) [TR](https://www.w3.org/TR/nkoo-lreq/)
+- [x] adlm-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/adlm-gap) [TR](https://www.w3.org/TR/adlm-gap/)
+- [x] nko-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/nkoo-gap) [TR](https://www.w3.org/TR/nkoo-gap/)
 - [ ] adlam —   —
 - [ ] nko —     —
 
@@ -31,26 +31,33 @@ Redirect
 
 
 Clreq
-- [x] hani-lreq — [ED](https://w3c.github.io/clreq/resources/)
-- [x] hani-gap [TR](https://www.w3.org/TR/clreq-gap/) [ED](https://w3c.github.io/clreq/gap-analysis/)
-- [x] clreq [TR](https://www.w3.org/TR/clreq/) [ED](https://w3c.github.io/clreq/)
+- [ ] hani-lreq [ED](https://w3c.github.io/clreq/resources/) TR >> UPDATE, FPWD
+- [x] hani-gap [ED](https://w3c.github.io/clreq/gap-analysis/)  [TR](https://www.w3.org/TR/clreq-gap/)
+- [ ] clreq [TR](https://www.w3.org/TR/clreq/) [ED](https://w3c.github.io/clreq/) >> REORGANISE
 
 
 Elreq
-- [x] ethi gap
-- [ ] ethiopic CONVERT
+- [ ] ethi-lreq ED TR >> CREATE
+- [x] ethi-gap [ED](https://w3c.github.io/elreq/gap-analysis/)  [TR](https://www.w3.org/TR/elreq-gap/)
+- [x] ethiopic layout [ED](https://w3c.github.io/elreq/)  [TR](https://www.w3.org/TR/elreq/)
 
 
 Eurlreq
+- [ ] latn-lreq [ED](https://w3c.github.io/eurlreq/latn/) TR >> FPWD THIS WEEK
+- [ ] latn-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/latn-gap) TR >> FPWD THIS WEEK
+- [x] latn layout  ED [TR](https://www.w3.org/TR/dpub-latinreq/)
+- [ ] geor-lreq ED TR >> CREATE
+- [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
+- [ ] geor layout ED TR
+- [x] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek/) TR  >> FPWD THIS WEEK
+- [ ] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
+- [ ] grek layout ED TR
+- [ ] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  TR >> FPWD
+- [ ] cyrl-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/cyrl-gap) TR  >> FPWD
+- [ ] cyrl layout ED TR 
+
+Redirect
 - [ ] catalan, dutch, french, german, hungarian. REDIRECT
-- [ ] latin gap FPWD THIS WEEK
-- [ ] latin lreq FPWD THIS WEEK
-- [x] georgian gap
-- [ ] georgian MAKE
-- [x] greek gap
-- [ ] greek MAKE
-- [ ] cyrl gap FPWD
-- [ ] cyrl lreq MAKE
 
 
 Hlreq
@@ -58,17 +65,22 @@ Hlreq
 - [ ] hebrew FPWD THIS WEEK
 
 
-Ilreq
-- [x] beng gap
-- [ ] beng lreq FPWD THIS WEEK
-- [x] deva gap
-- [ ] deva lreq FPWD THIS WEEK
-- [x] gujarati gap
-- [ ] gujr lreq MAKE
-- [x] guru gap
-- [ ] guru lreq FPWD
-- [x] taml gap
-- [ ] taml lreq FPWD
+[Ilreq](https://w3c.github.io/iip/home)
+- [ ] beng-lreq [ED](https://w3c.github.io/iip/bengali/) TR  >> FPWD THIS WEEK
+- [x] beng-gap  [ED](https://w3c.github.io/iip/gap-analysis/beng-gap) [TR](https://www.w3.org/TR/beng-gap/)
+- [ ] beng layout — —
+- [ ] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) TR FPWD THIS WEEK
+- [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
+- [ ] deva layout — —
+- [ ] gujr-lreq ED TR >> MAKE
+- [x] gujr-gap [ED](https://w3c.github.io/iip/gap-analysis/gujr-gap) [TR](https://www.w3.org/TR/gujr-gap/)
+- [ ] gujr layout — —
+- [ ] guru-lreq [ED](https://w3c.github.io/iip/devanagari/) TR >> FPWD
+- [x] guru-gap [ED](https://w3c.github.io/iip/gap-analysis/guru-gap) [TR](https://www.w3.org/TR/guru-gap/)
+- [ ] guru layout — —
+- [ ] taml-lreq [ED](https://w3c.github.io/iip/tamil/) TR >> FPWD
+- [x] taml-gap [ED](https://w3c.github.io/iip/gap-analysis/taml-gap) [TR](https://www.w3.org/TR/taml-gap/)
+- [ ] taml layout — —
 
 
 
