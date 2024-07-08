@@ -22,12 +22,15 @@ Redirect
 
 
 [Amlreq](https://w3c.github.io/amlreq/)
-- [x] cherokee gap
-- [ ] cherokee lreq MAKE
-- [x] cans gap
-- [ ] cans lreq MAKE
-- [x] osge gap
-- [ ] osage lreq MAKE
+- [ ] cher-lreq ED TR  >> MAKE
+- [x] cher-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/chr-gap) [TR](https://www.w3.org/TR/cher-gap/)
+- [ ] cherokee layout — —
+- [ ] cans-lreq  ED TR  >> MAKE
+- [x] cans-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/iu-cr-gap) [TR](https://www.w3.org/TR/cans-iu-cr-gap/)
+- [ ] ucas layout — —
+- [ ] osge-lreq ED TR  >> MAKE
+- [x] osge-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/osge-osa-gap) [TR](https://www.w3.org/TR/osge-osa-gap/)
+- [ ] osage layout — —
 
 
 Clreq
