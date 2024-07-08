@@ -88,9 +88,10 @@ Redirect
 
 
 
-Jlreq
-- [x] jlreq gap
-- [ ] japanese resources. CREATE & DISCUSS
+[Jlreq]()https://w3c.github.io/jlreq/home
+- [ ] jpan-lreq ED TR >> CREATE
+- [x] jpan-gap [ED](https://w3c.github.io/jlreq/gap-analysis/) [TR](https://www.w3.org/TR/jpan-gap/)
+- [x] japanese layout [ED](https://w3c.github.io/jlreq/) [TR](https://www.w3.org/TR/jlreq/)
 
 
 Klreq
