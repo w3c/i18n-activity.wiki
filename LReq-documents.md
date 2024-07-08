@@ -1,7 +1,7 @@
-Alreq
-- [x] arab [lreq](https://www.w3.org/TR/arab-lreq/) [ED](https://w3c.github.io/alreq/arab/)
-- [x] arab [gap](https://www.w3.org/TR/arab-gap/) [ED](https://w3c.github.io/alreq/gap-analysis/)
-- [x] arab [req](https://www.w3.org/TR/alreq/) [ED](https://w3c.github.io/alreq/)
+[Alreq](https://w3c.github.io/alreq/home)
+- [ ] arab-lreq — [ED](https://w3c.github.io/alreq/arab/) >> FPWD
+- [ ] arab-gap — [ED](https://w3c.github.io/alreq/gap-analysis/)  >> FPWD
+- [ ] arab [TR](https://www.w3.org/TR/alreq/) [ED](https://w3c.github.io/alreq/)  >> UPDATE
 
 Redirect
 - [ ] uighur gap
@@ -13,12 +13,12 @@ Redirect
 
 
 [Afrlreq](https://w3c.github.io/afrlreq/home)
-- [x] adlm [lreq](https://www.w3.org/TR/adlm-lreq/)  
-- [x] nko [lreq](https://www.w3.org/TR/nkoo-lreq/)
-- [x] adlm [gap](https://www.w3.org/TR/adlm-gap/) 
-- [x] nko [gap](https://www.w3.org/TR/nkoo-gap/)
-- [x] adlam req   —
-- [x] nko req     —
+- [x] adlm-lreq [TR](https://www.w3.org/TR/adlm-lreq/) [ED](https://w3c.github.io/afrlreq/adlam/)
+- [x] nkoo-lreq [TR](https://www.w3.org/TR/nkoo-lreq/) [ED](https://w3c.github.io/afrlreq/nko/)
+- [x] adlm-gap [TR](https://www.w3.org/TR/adlm-gap/)  [ED](https://w3c.github.io/afrlreq/gap-analysis/adlm-gap)
+- [x] nko-gap [TR](https://www.w3.org/TR/nkoo-gap/)  [ED](https://w3c.github.io/afrlreq/gap-analysis/nkoo-gap)
+- [ ] adlam —   —
+- [ ] nko —     —
 
 
 [Amlreq](https://w3c.github.io/amlreq/)
@@ -31,8 +31,9 @@ Redirect
 
 
 Clreq
-- [x] clreq gap
-- [ ] clreq lreq CONVERT
+- [x] hani-lreq — [ED](https://w3c.github.io/clreq/resources/)
+- [x] hani-gap [TR](https://www.w3.org/TR/clreq-gap/) [ED](https://w3c.github.io/clreq/gap-analysis/)
+- [x] clreq [TR](https://www.w3.org/TR/clreq/) [ED](https://w3c.github.io/clreq/)
 
 
 Elreq
