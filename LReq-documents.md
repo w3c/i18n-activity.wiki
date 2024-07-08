@@ -1,7 +1,7 @@
 [Alreq](https://w3c.github.io/alreq/home)
 - [ ] arab-lreq  [ED](https://w3c.github.io/alreq/arab/) TR  >> FPWD
-- [ ] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  TR  >> FPWD
-- [ ] arab [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)  >> UPDATE
+- [ ] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  [TR](https://www.w3.org/TR/alreq-gap/)  >> FPWD
+- [ ] arabic/persian layout [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)  >> UPDATE TR
 
 Redirect
 - [ ] uighur gap
@@ -13,12 +13,12 @@ Redirect
 
 
 [Afrlreq](https://w3c.github.io/afrlreq/home)
-- [x] adlm-lreq [ED](https://w3c.github.io/afrlreq/adlam/) [TR](https://www.w3.org/TR/adlm-lreq/)
-- [x] nkoo-lreq [ED](https://w3c.github.io/afrlreq/nko/) [TR](https://www.w3.org/TR/nkoo-lreq/)
+- [x] adlm-lreq [ED](https://w3c.github.io/afrlreq/adlm/) [TR](https://www.w3.org/TR/adlm-lreq/) >> FIX CSS
 - [x] adlm-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/adlm-gap) [TR](https://www.w3.org/TR/adlm-gap/)
+- [ ] adlam layout —   —
+- [x] nkoo-lreq [ED](https://w3c.github.io/afrlreq/nko/) [TR](https://www.w3.org/TR/nkoo-lreq/) >> FIX CSS
 - [x] nko-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/nkoo-gap) [TR](https://www.w3.org/TR/nkoo-gap/)
-- [ ] adlam —   —
-- [ ] nko —     —
+- [ ] nko layout —     —
 
 
 [Amlreq](https://w3c.github.io/amlreq/)
