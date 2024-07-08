@@ -94,14 +94,16 @@ Redirect
 - [x] japanese layout [ED](https://w3c.github.io/jlreq/) [TR](https://www.w3.org/TR/jlreq/)
 
 
-Klreq
-- [x] klreq gap
-- [ ] korean resources  CREATE
+[Klreq](https://w3c.github.io/klreq/home)
+- [ ] kore-lreq ED TR >> CREATE
+- [x] kore-gap [ED](https://w3c.github.io/klreq/gap-analysis/) [TR](https://www.w3.org/TR/kore-gap/)
+- [x] korean layout [ED](https://w3c.github.io/klreq/) [TR](https://www.w3.org/TR/klreq/)
 
 
-Mlreq
-- [x] mong gap
-- [x] mong lreq
+[Mlreq](https://w3c.github.io/mlreq/home)
+- [ ] mong-lreq ED TR >> CREATE from mlreq
+- [x] mong-gap [ED](https://w3c.github.io/mlreq/gap-analysis/) [TR](https://www.w3.org/TR/mong-gap/)
+- [x] mongolian layout [ED](https://w3c.github.io/mlreq/) [TR](https://www.w3.org/TR/mlreq/) >> REMOVE LINKS
 
 
 Sealreq
