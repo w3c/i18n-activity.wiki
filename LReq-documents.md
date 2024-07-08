@@ -106,7 +106,7 @@ Redirect
 - [x] mongolian layout [ED](https://w3c.github.io/mlreq/) [TR](https://www.w3.org/TR/mlreq/) >> REMOVE LINKS
 
 
-Sealreq
+[Sealreq](https://w3c.github.io/sealreq/home)
 - [ ] java-lreq  ED TR >> CREATE
 - [x] java-gap [ED](https://w3c.github.io/sealreq/gap-analysis/java-gap) [TR](https://www.w3.org/TR/java-gap)
 - [ ] javanese layout [ED](https://www.w3.org/International/sealreq/javanese/) TR >> IGNORE
