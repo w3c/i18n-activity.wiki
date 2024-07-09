@@ -72,7 +72,7 @@ Redirect
 [Ilreq](https://w3c.github.io/iip/home)
 - [ ] beng-lreq [ED](https://w3c.github.io/iip/bengali/) TR  >> FPWD THIS WEEK
 - [x] beng-gap  [ED](https://w3c.github.io/iip/gap-analysis/beng-gap) [TR](https://www.w3.org/TR/beng-gap/)
-- [ ] beng layout — —
+- [ ] ilreq-beng [ED](https://w3c.github.io/iip/bengali/) [TR](https://www.w3.org/TR/ilreq-beng/)  >> FPWD THIS WEEK
 - [ ] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) TR >> FPWD THIS WEEK
 - [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
 - [ ] deva layout — —
