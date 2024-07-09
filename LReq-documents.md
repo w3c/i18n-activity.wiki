@@ -13,10 +13,10 @@ Redirect
 
 
 [Afrlreq](https://w3c.github.io/afrlreq/home)
-- [x] adlm-lreq [ED](https://w3c.github.io/afrlreq/adlm/) [TR](https://www.w3.org/TR/adlm-lreq/) >> FIX CSS
+- [x] adlm-lreq [ED](https://w3c.github.io/afrlreq/adlm/) [TR](https://www.w3.org/TR/adlm-lreq/)
 - [x] adlm-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/adlm-gap) [TR](https://www.w3.org/TR/adlm-gap/)
 - [ ] adlam layout —   —
-- [x] nkoo-lreq [ED](https://w3c.github.io/afrlreq/nko/) [TR](https://www.w3.org/TR/nkoo-lreq/) >> FIX CSS
+- [x] nkoo-lreq [ED](https://w3c.github.io/afrlreq/nko/) [TR](https://www.w3.org/TR/nkoo-lreq/)
 - [x] nko-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/nkoo-gap) [TR](https://www.w3.org/TR/nkoo-gap/)
 - [ ] nko layout —     —
 
