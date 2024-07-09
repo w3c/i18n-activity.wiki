@@ -42,7 +42,7 @@ Redirect
 [Elreq](https://w3c.github.io/elreq/home)
 - [ ] ethi-lreq ED TR >> CREATE
 - [x] ethi-gap [ED](https://w3c.github.io/elreq/gap-analysis/)  [TR](https://www.w3.org/TR/elreq-gap/)
-- [x] ethiopic layout [ED](https://w3c.github.io/elreq/)  [TR](https://www.w3.org/TR/elreq/)
+- [x] ethiopic layout [ED](https://w3c.github.io/elreq/)  [TR](https://www.w3.org/TR/elreq/). >> REORGANISE
 
 
 [Eurlreq](https://w3c.github.io/eurlreq/home)
