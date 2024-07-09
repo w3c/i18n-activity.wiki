@@ -101,9 +101,9 @@ Redirect
 
 
 [Mlreq](https://w3c.github.io/mlreq/home)
-- [ ] mong-lreq ED TR >> CREATE from mlreq
+- [ ] mong-lreq [ED](https://w3c.github.io/mlreq/mong/) TR >> FPWD
 - [x] mong-gap [ED](https://w3c.github.io/mlreq/gap-analysis/) [TR](https://www.w3.org/TR/mong-gap/)
-- [x] mongolian layout [ED](https://w3c.github.io/mlreq/) [TR](https://www.w3.org/TR/mlreq/) >> REMOVE LINKS
+- [x] mongolian layout [ED](https://w3c.github.io/mlreq/) [TR](https://www.w3.org/TR/mlreq/)
 
 
 [Sealreq](https://w3c.github.io/sealreq/home)
