@@ -1,7 +1,7 @@
 [Alreq](https://w3c.github.io/alreq/home)
 - [ ] arab-lreq  [ED](https://w3c.github.io/alreq/arab/) TR  >> FPWD
-- [ ] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  [TR](https://www.w3.org/TR/alreq-gap/)  >> FPWD
-- [ ] arabic/persian layout [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)  >> UPDATE TR
+- [x] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  [TR](https://www.w3.org/TR/alreq-gap/)
+- [x] arabic/persian layout [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)
 
 Redirect
 - [ ] uighur gap
