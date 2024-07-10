@@ -49,7 +49,7 @@ Redirect
 - [ ] latn-lreq [ED](https://w3c.github.io/eurlreq/latn/) TR >> FPWD THIS WEEK
 - [ ] latn-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/latn-gap) TR >> FPWD THIS WEEK
 - [x] latn layout  ED [TR](https://www.w3.org/TR/dpub-latinreq/)
-- [ ] geor-lreq ED TR >> CREATE
+- [ ] geor-lreq [ED](https://w3c.github.io/eurlreq/geor/) TR >> FPWD
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
 - [x] eurlreq-geor — —
 - [x] grek-lreq  ED TR  >> CREATE
