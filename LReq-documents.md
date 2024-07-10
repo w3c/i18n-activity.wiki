@@ -66,7 +66,7 @@ Redirect
 [Hlreq](https://w3c.github.io/hlreq/home)
 - [ ] hebr-lreq [ED](https://w3c.github.io/hlreq/hebr/) TR  >> FPWD 
 - [x] hebr-gap [ED](https://w3c.github.io/hlreq/gap-analysis/) [TR](https://www.w3.org/TR/hebr-gap/)
-- [ ] hebrew layout [ED](https://w3c.github.io/hlreq/) TR >> FPWD THIS WEEK
+- [ ] hebrew layout [ED](https://w3c.github.io/hlreq/) TR >> LEAVE AS ED STUB
 
 
 [Ilreq](https://w3c.github.io/iip/home)
