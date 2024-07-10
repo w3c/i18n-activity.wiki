@@ -1,5 +1,5 @@
 [Alreq](https://w3c.github.io/alreq/home)
-- [ ] arab-lreq  [ED](https://w3c.github.io/alreq/arab/) TR  >> FPWD
+- [ ] arab-lreq  [ED](https://w3c.github.io/alreq/arab/) TR  >> FPWD THIS WEEK
 - [x] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  [TR](https://www.w3.org/TR/alreq-gap/)
 - [x] alreq [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)
 
