@@ -15,22 +15,22 @@ Redirect
 [Afrlreq](https://w3c.github.io/afrlreq/home)
 - [x] adlm-lreq [ED](https://w3c.github.io/afrlreq/adlm/) [TR](https://www.w3.org/TR/adlm-lreq/)
 - [x] adlm-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/adlm-gap) [TR](https://www.w3.org/TR/adlm-gap/)
-- [ ] afrlreq-adlam —   —
+- [x] afrlreq-adlam —   —
 - [x] nkoo-lreq [ED](https://w3c.github.io/afrlreq/nko/) [TR](https://www.w3.org/TR/nkoo-lreq/)
 - [x] nko-gap  [ED](https://w3c.github.io/afrlreq/gap-analysis/nkoo-gap) [TR](https://www.w3.org/TR/nkoo-gap/)
-- [ ] afrlreq-nko —  —
+- [x] afrlreq-nko —  —
 
 
 [Amlreq](https://w3c.github.io/amlreq/)
 - [ ] cher-lreq ED TR  >> MAKE
 - [x] cher-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/chr-gap) [TR](https://www.w3.org/TR/cher-gap/)
-- [ ] amlreq-cher — —
+- [x] amlreq-cher — —
 - [ ] cans-lreq  ED TR  >> MAKE
 - [x] cans-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/iu-cr-gap) [TR](https://www.w3.org/TR/cans-iu-cr-gap/)
-- [ ] amlreq-ucas — —
+- [x] amlreq-ucas — —
 - [ ] osge-lreq ED TR  >> MAKE
 - [x] osge-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/osge-osa-gap) [TR](https://www.w3.org/TR/osge-osa-gap/)
-- [ ] amlreq-osge — —
+- [x] amlreq-osge — —
 
 
 [Clreq](https://w3c.github.io/clreq/home)
@@ -51,13 +51,13 @@ Redirect
 - [x] latn layout  ED [TR](https://www.w3.org/TR/dpub-latinreq/)
 - [ ] geor-lreq ED TR >> CREATE
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
-- [ ] eurlreq-geor — —
+- [x] eurlreq-geor — —
 - [x] grek-lreq  ED TR  >> CREATE
-- [ ] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
-- [ ] eurlreq-grek — —
+- [x] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
+- [x] eurlreq-grek — —
 - [ ] cyrl-lreq  ED  TR >> CREATE
 - [ ] cyrl-gap ED TR  >> CREATE
-- [ ] eurlreq-cyrl — — 
+- [x] eurlreq-cyrl — — 
 
 Redirect
 - [ ] catalan, dutch, french, german, hungarian. REDIRECT
@@ -109,22 +109,22 @@ Redirect
 [Sealreq](https://w3c.github.io/sealreq/home)
 - [ ] java-lreq  ED TR >> CREATE
 - [x] java-gap [ED](https://w3c.github.io/sealreq/gap-analysis/java-gap) [TR](https://www.w3.org/TR/java-gap)
-- [ ] sealreq-java [ED](https://www.w3.org/International/sealreq/javanese/) TR >> IGNORE
+- [x] sealreq-java [ED](https://www.w3.org/International/sealreq/javanese/) —
 - [ ] mymr-lreq ED TR >> CREATE
 - [ ] mymr-gap ED TR >> ASSIGN LABELS, CREATE
-- [ ] sealreq-mymr — —
+- [x] sealreq-mymr — —
 - [ ] sund-lreq ED TR >> CREATE
 - [ ] sund-gap ED TR >> ASSIGN LABELS, CREATE
-- [ ] sealreq-sund — —
+- [x] sealreq-sund — —
 - [x] thai-lreq [ED](https://w3c.github.io/sealreq/thai/) [TR](https://www.w3.org/TR/thai-lreq/) 
 - [x] thai-gap [ED](https://w3c.github.io/sealreq/gap-analysis/thai/) [TR](https://www.w3.org/TR/thai-gap/) 
-- [ ] sealreq-thai — —
+- [x] sealreq-thai — —
 - [x] laoo-lreq [ED](https://w3c.github.io/sealreq/lao/) [TR](https://www.w3.org/TR/laoo-lreq/) 
 - [x] laoo-gap [ED](https://w3c.github.io/sealreq/gap-analysis/lao/) [TR](https://www.w3.org/TR/laoo-gap/) 
-- [ ] sealreq-laoo — —
+- [x] sealreq-laoo — —
 - [x] khmr-lreq [ED](https://w3c.github.io/sealreq/khmer/) [TR](https://www.w3.org/TR/khmr-lreq/) 
 - [x] khmr-gap [ED](https://w3c.github.io/sealreq/gap-analysis/khmr/) [TR](https://www.w3.org/TR/khmr-gap/) 
-- [ ] sealreq-khmr — —
+- [x] sealreq-khmr — —
 
 
 [Tlreq](https://www.w3.org/TR/tlreq/)
