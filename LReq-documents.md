@@ -84,7 +84,7 @@ Redirect
 - [ ] guru layout — —
 - [ ] taml-lreq [ED](https://w3c.github.io/iip/tamil/) TR >> FPWD
 - [x] taml-gap [ED](https://w3c.github.io/iip/gap-analysis/taml-gap) [TR](https://www.w3.org/TR/taml-gap/)
-- [ ] taml layout — —
+- [ ] taml layout [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/ilreq-taml/) >> ???
 
 
 
