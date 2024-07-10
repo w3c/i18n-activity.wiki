@@ -72,16 +72,16 @@ Redirect
 [Ilreq](https://w3c.github.io/iip/home)
 - [ ] beng-lreq [ED](https://w3c.github.io/iip/bengali/) TR  >> FPWD THIS WEEK
 - [x] beng-gap  [ED](https://w3c.github.io/iip/gap-analysis/beng-gap) [TR](https://www.w3.org/TR/beng-gap/)
-- [ ] ilreq-beng [ED](https://w3c.github.io/iip/bengali/) TR  >> FPWD THIS WEEK AS ILREQ-BENG
+- [x] ilreq-beng [ED](https://w3c.github.io/iip/bengali/) —  >> FALLOW
 - [ ] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) TR >> FPWD THIS WEEK
 - [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
-- [ ] deva layout — —
+- [ ] ilreq-deva [ED](https://w3c.github.io/iip/devanagari/) —  >> FALLOW
 - [ ] gujr-lreq ED TR >> CREATE
 - [x] gujr-gap [ED](https://w3c.github.io/iip/gap-analysis/gujr-gap) [TR](https://www.w3.org/TR/gujr-gap/)
 - [ ] gujr layout — —
 - [ ] guru-lreq [ED](https://w3c.github.io/iip/gurmukhi/) TR >> FPWD
 - [x] guru-gap [ED](https://w3c.github.io/iip/gap-analysis/guru-gap) [TR](https://www.w3.org/TR/guru-gap/)
-- [ ] guru layout — —
+- [ ] ilreq-guru [ED](https://w3c.github.io/iip/gurmukhi/) —  >> FALLOW
 - [ ] taml-lreq [ED](https://w3c.github.io/iip/tamil/) TR >> FPWD
 - [x] taml-gap [ED](https://w3c.github.io/iip/gap-analysis/taml-gap) [TR](https://www.w3.org/TR/taml-gap/)
 - [ ] taml layout [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/ilreq-taml/) >> ???
