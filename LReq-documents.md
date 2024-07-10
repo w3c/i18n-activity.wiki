@@ -66,22 +66,22 @@ Redirect
 [Hlreq](https://w3c.github.io/hlreq/home)
 - [ ] hebr-lreq [ED](https://w3c.github.io/hlreq/hebr/) TR  >> FPWD 
 - [x] hebr-gap [ED](https://w3c.github.io/hlreq/gap-analysis/) [TR](https://www.w3.org/TR/hebr-gap/)
-- [ ] hebrew layout [ED](https://w3c.github.io/hlreq/) TR >> LEAVE AS ED STUB
+- [x] hebrew layout [ED](https://w3c.github.io/hlreq/) TR >> LEAVE AS ED STUB
 
 
 [Ilreq](https://w3c.github.io/iip/home)
 - [ ] beng-lreq [ED](https://w3c.github.io/iip/bengali/) TR  >> FPWD THIS WEEK
 - [x] beng-gap  [ED](https://w3c.github.io/iip/gap-analysis/beng-gap) [TR](https://www.w3.org/TR/beng-gap/)
-- [x] ilreq-beng [ED](https://w3c.github.io/iip/bengali/) —  >> FALLOW
+- [x] ilreq-beng [ED](https://w3c.github.io/iip/bengali/) —  >> LEAVE AS ED STUB
 - [ ] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) TR >> FPWD THIS WEEK
 - [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
-- [ ] ilreq-deva [ED](https://w3c.github.io/iip/devanagari/) —  >> FALLOW
+- [x] ilreq-deva [ED](https://w3c.github.io/iip/devanagari/) —  >> LEAVE AS ED STUB
 - [ ] gujr-lreq ED TR >> CREATE
 - [x] gujr-gap [ED](https://w3c.github.io/iip/gap-analysis/gujr-gap) [TR](https://www.w3.org/TR/gujr-gap/)
-- [ ] gujr layout — —
+- [x] gujr layout — —
 - [ ] guru-lreq [ED](https://w3c.github.io/iip/gurmukhi/) TR >> FPWD
 - [x] guru-gap [ED](https://w3c.github.io/iip/gap-analysis/guru-gap) [TR](https://www.w3.org/TR/guru-gap/)
-- [ ] ilreq-guru [ED](https://w3c.github.io/iip/gurmukhi/) —  >> FALLOW
+- [x] ilreq-guru [ED](https://w3c.github.io/iip/gurmukhi/) —  >> LEAVE AS ED STUB
 - [ ] taml-lreq [ED](https://w3c.github.io/iip/tamil/) TR >> FPWD
 - [x] taml-gap [ED](https://w3c.github.io/iip/gap-analysis/taml-gap) [TR](https://www.w3.org/TR/taml-gap/)
 - [ ] taml layout [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/ilreq-taml/) >> ???
