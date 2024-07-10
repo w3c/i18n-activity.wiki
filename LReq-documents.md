@@ -55,8 +55,8 @@ Redirect
 - [x] grek-lreq  ED TR  >> CREATE
 - [x] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
 - [x] eurlreq-grek — —
-- [ ] cyrl-lreq  ED  TR >> CREATE
-- [ ] cyrl-gap ED TR  >> CREATE
+- [ ] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  TR >> FPWD
+- [ ] cyrl-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/cyrl-gap) TR  >> FPWD
 - [x] eurlreq-cyrl — — 
 
 Redirect
