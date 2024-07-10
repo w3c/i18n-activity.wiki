@@ -52,7 +52,7 @@ Redirect
 - [ ] geor-lreq [ED](https://w3c.github.io/eurlreq/geor/) TR >> FPWD
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
 - [x] eurlreq-geor — —
-- [x] grek-lreq  ED TR  >> CREATE
+- [x] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek) TR  >> FPWD
 - [x] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
 - [x] eurlreq-grek — —
 - [ ] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  TR >> FPWD
