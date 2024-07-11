@@ -36,7 +36,7 @@ Redirect
 [Clreq](https://w3c.github.io/clreq/home)
 - [ ] hani-lreq [ED](https://w3c.github.io/clreq/resources/) TR >> FPWD THIS WEEK
 - [x] hani-gap [ED](https://w3c.github.io/clreq/gap-analysis/)  [TR](https://www.w3.org/TR/clreq-gap/)
-- [ ] clreq [ED](https://w3c.github.io/clreq/) [TR](https://www.w3.org/TR/clreq/) >> REORGANISE
+- [ ] clreq [ED](https://w3c.github.io/clreq/) [TR](https://www.w3.org/TR/clreq/) >> [REORGANISE](https://w3c.github.io/clreq/indexNEW)
 
 
 [Elreq](https://w3c.github.io/elreq/home)
