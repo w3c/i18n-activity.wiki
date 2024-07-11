@@ -95,7 +95,7 @@ Redirect
 
 
 [Klreq](https://w3c.github.io/klreq/home)
-- [ ] kore-lreq ED TR >> CREATE
+- [ ] kore-lreq  [ED](https://w3c.github.io/klreq/kore/) TR >> FPWD
 - [x] kore-gap [ED](https://w3c.github.io/klreq/gap-analysis/) [TR](https://www.w3.org/TR/kore-gap/)
 - [x] klreq [ED](https://w3c.github.io/klreq/) [TR](https://www.w3.org/TR/klreq/)
 
