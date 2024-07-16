@@ -1,5 +1,5 @@
 [Alreq](https://w3c.github.io/alreq/home)
-- [ ] arab-lreq  [ED](https://w3c.github.io/alreq/arab/) TR  >> FPWD THIS WEEK
+- [x] arab-lreq  [ED](https://w3c.github.io/alreq/arab/) [TR](https://www.w3.org/TR/arab-lreq/)
 - [x] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  [TR](https://www.w3.org/TR/alreq-gap/)
 - [x] alreq [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)
 
@@ -34,7 +34,7 @@ Redirect
 
 
 [Clreq](https://w3c.github.io/clreq/home)
-- [ ] hani-lreq [ED](https://w3c.github.io/clreq/resources/) TR >> FPWD THIS WEEK
+- [x] hani-lreq [ED](https://w3c.github.io/clreq/resources/) [TR](https://www.w3.org/TR/hani-lreq/)
 - [x] hani-gap [ED](https://w3c.github.io/clreq/gap-analysis/)  [TR](https://www.w3.org/TR/clreq-gap/)
 - [ ] clreq [ED](https://w3c.github.io/clreq/) [TR](https://www.w3.org/TR/clreq/) >> [REORGANISE](https://w3c.github.io/clreq/indexNEW)
 
@@ -46,8 +46,8 @@ Redirect
 
 
 [Eurlreq](https://w3c.github.io/eurlreq/home)
-- [ ] latn-lreq [ED](https://w3c.github.io/eurlreq/latn/) TR >> FPWD THIS WEEK
-- [ ] latn-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/latn-gap) TR >> FPWD THIS WEEK
+- [x] latn-lreq [ED](https://w3c.github.io/eurlreq/latn/) [TR](https://www.w3.org/TR/latn-lreq/)
+- [x] latn-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/latn-gap) [TR](https://www.w3.org/TR/latn-gap/)
 - [x] latn layout  ED [TR](https://www.w3.org/TR/dpub-latinreq/)
 - [ ] geor-lreq [ED](https://w3c.github.io/eurlreq/geor/) TR >> FPWD
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
@@ -64,7 +64,7 @@ Redirect
 
 
 [Hlreq](https://w3c.github.io/hlreq/home)
-- [ ] hebr-lreq [ED](https://w3c.github.io/hlreq/hebr/) TR  >> FPWD THIS WEEK
+- [x] hebr-lreq [ED](https://w3c.github.io/hlreq/hebr/) [TR](https://www.w3.org/TR/hebr-lreq/)
 - [x] hebr-gap [ED](https://w3c.github.io/hlreq/gap-analysis/) [TR](https://www.w3.org/TR/hebr-gap/)
 - [x] hlreq [ED](https://w3c.github.io/hlreq/) —
 
