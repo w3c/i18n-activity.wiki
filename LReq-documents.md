@@ -51,9 +51,6 @@
 - [ ] cyrl-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/cyrl-gap) TR  >> FPWD REQUESTED
 - [x] eurlreq-cyrl — — 
 
-Redirect
-- [ ] catalan, dutch, french, german, hungarian. REDIRECT
-
 
 [Hlreq](https://w3c.github.io/hlreq/home)
 - [x] hebr-lreq [ED](https://w3c.github.io/hlreq/hebr/) [TR](https://www.w3.org/TR/hebr-lreq/)
@@ -137,4 +134,10 @@ Redirect
 - [x] https://www.w3.org/TR/arab-ug-gap/
 
 
+Redirect
+- [ ] https://www.w3.org/TR/latn-ca-gap/
+- [ ] https://www.w3.org/TR/latn-nl-gap/
+- [ ] https://www.w3.org/TR/latn-fr-gap/
+- [ ] https://www.w3.org/TR/latn-de-gap/
+- [ ] https://www.w3.org/TR/latn-hu-gap/
 
