@@ -79,7 +79,7 @@ Redirect
 - [ ] gujr-lreq ED TR >> CREATE
 - [x] gujr-gap [ED](https://w3c.github.io/iip/gap-analysis/gujr-gap) [TR](https://www.w3.org/TR/gujr-gap/)
 - [x] ilreq-gujr layout — —
-- [x] guru-lreq [ED](https://w3c.github.io/iip/gurmukhi/) [TR](https://www.w3.org/TR/guru-gap/)
+- [x] guru-lreq [ED](https://w3c.github.io/iip/gurmukhi/) [TR](https://www.w3.org/TR/guru-lreq/)
 - [x] guru-gap [ED](https://w3c.github.io/iip/gap-analysis/guru-gap) [TR](https://www.w3.org/TR/guru-gap/)
 - [x] ilreq-guru [ED](https://w3c.github.io/iip/gurmukhi/) —
 - [ ] taml-lreq [ED](https://w3c.github.io/iip/tamil/) TR >> FPWD
