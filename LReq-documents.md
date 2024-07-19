@@ -3,14 +3,6 @@
 - [x] arab-gap  [ED](https://w3c.github.io/alreq/gap-analysis/)  [TR](https://www.w3.org/TR/alreq-gap/)
 - [x] alreq [ED](https://w3c.github.io/alreq/) [TR](https://www.w3.org/TR/alreq/)
 
-Redirect
-- [ ] uighur gap
-- [ ] uighur lreq
-- [ ] urdu gap
-- [ ] urdu lreq
-- [ ] kashmiri gap
-- [ ] kashmiri lreq
-
 
 [Afrlreq](https://w3c.github.io/afrlreq/home)
 - [x] adlm-lreq [ED](https://w3c.github.io/afrlreq/adlm/) [TR](https://www.w3.org/TR/adlm-lreq/)
@@ -133,6 +125,16 @@ Redirect
 - [ ] tlreq [ED](https://w3c.github.io/tlreq/) [TR](https://www.w3.org/TR/tlreq/) >> ???
 
 
+
+
+### Retired documents
+
+- [x] https://www.w3.org/TR/arab-ks-lreq/
+- [x] https://www.w3.org/TR/arab-ks-gap/
+- [x] https://www.w3.org/TR/arab-ur-lreq/
+- [x] https://www.w3.org/TR/arab-ur-gap/
+- [x] https://www.w3.org/TR/arab-ug-lreq/
+- [x] https://www.w3.org/TR/arab-ug-gap/
 
 
 
