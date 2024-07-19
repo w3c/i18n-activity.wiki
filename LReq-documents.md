@@ -96,7 +96,7 @@
 
 
 [Sealreq](https://w3c.github.io/sealreq/home)
-- [ ] java-lreq  ED TR >> CREATE
+- [ ] java-lreq  [ED](https://w3c.github.io/sealreq/java/) >> FPWD
 - [x] java-gap [ED](https://w3c.github.io/sealreq/gap-analysis/java-gap) [TR](https://www.w3.org/TR/java-gap)
 - [x] sealreq-java [ED](https://www.w3.org/International/sealreq/javanese/) —
 - [ ] mymr-lreq ED TR >> CREATE
