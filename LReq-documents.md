@@ -32,7 +32,7 @@
 
 
 [Elreq](https://w3c.github.io/elreq/home)
-- [ ] ethi-lreq [ED](https://w3c.github.io/elreq/ethi/) TR >> FPWD REQUESTED
+- [x] ethi-lreq [ED](https://w3c.github.io/elreq/ethi/) [TR](https://www.w3.org/TR/ethi-lreq/)
 - [x] ethi-gap [ED](https://w3c.github.io/elreq/gap-analysis/)  [TR](https://www.w3.org/TR/elreq-gap/)
 - [x] elreq [ED](https://w3c.github.io/elreq/)  [TR](https://www.w3.org/TR/elreq/). >> REORGANISE
 
@@ -41,14 +41,14 @@
 - [x] latn-lreq [ED](https://w3c.github.io/eurlreq/latn/) [TR](https://www.w3.org/TR/latn-lreq/)
 - [x] latn-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/latn-gap) [TR](https://www.w3.org/TR/latn-gap/)
 - [x] latn layout  ED [TR](https://www.w3.org/TR/dpub-latinreq/)
-- [ ] geor-lreq [ED](https://w3c.github.io/eurlreq/geor/) TR >> FPWD REQUESTED
+- [x] geor-lreq [ED](https://w3c.github.io/eurlreq/geor/) [TR](https://www.w3.org/TR/geor-lreq/)
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
 - [x] eurlreq-geor — —
 - [ ] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek) TR  >> FPWD REQUESTED
 - [x] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
 - [x] eurlreq-grek — —
-- [ ] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  TR >> FPWD REQUESTED
-- [ ] cyrl-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/cyrl-gap) TR  >> FPWD REQUESTED
+- [x] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  [TR](https://www.w3.org/TR/cyrl-lreq/)
+- [x] cyrl-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/cyrl-gap) [TR](https://www.w3.org/TR/cyrl-gap/)
 - [x] eurlreq-cyrl — — 
 
 
@@ -59,10 +59,10 @@
 
 
 [Ilreq](https://w3c.github.io/iip/home)
-- [ ] beng-lreq [ED](https://w3c.github.io/iip/bengali/) TR  >> FPWD REQUESTED
+- [x] beng-lreq [ED](https://w3c.github.io/iip/bengali/) [TR](https://www.w3.org/TR/beng-lreq/)
 - [x] beng-gap  [ED](https://w3c.github.io/iip/gap-analysis/beng-gap) [TR](https://www.w3.org/TR/beng-gap/)
 - [x] ilreq-beng [ED](https://w3c.github.io/iip/bengali/) —
-- [ ] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) TR >> FPWD REQUESTED
+- [x] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) [TR](https://www.w3.org/TR/deva-lreq/)
 - [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
 - [x] ilreq-deva [ED](https://w3c.github.io/iip/devanagari/) — 
 - [ ] gujr-lreq ED TR >> CREATE
@@ -84,13 +84,13 @@
 
 
 [Klreq](https://w3c.github.io/klreq/home)
-- [ ] kore-lreq  [ED](https://w3c.github.io/klreq/kore/) TR >> FPWD REQUESTED
+- [x] kore-lreq  [ED](https://w3c.github.io/klreq/kore/) [TR](https://www.w3.org/TR/kore-lreq/)
 - [x] kore-gap [ED](https://w3c.github.io/klreq/gap-analysis/) [TR](https://www.w3.org/TR/kore-gap/)
 - [x] klreq [ED](https://w3c.github.io/klreq/) [TR](https://www.w3.org/TR/klreq/)
 
 
 [Mlreq](https://w3c.github.io/mlreq/home)
-- [ ] mong-lreq [ED](https://w3c.github.io/mlreq/mong/) TR >> FPWD REQUESTED
+- [x] mong-lreq [ED](https://w3c.github.io/mlreq/mong/) [TR](https://www.w3.org/TR/mong-lreq/)
 - [x] mong-gap [ED](https://w3c.github.io/mlreq/gap-analysis/) [TR](https://www.w3.org/TR/mong-gap/)
 - [x] mlreq [ED](https://w3c.github.io/mlreq/) [TR](https://www.w3.org/TR/mlreq/)
 
