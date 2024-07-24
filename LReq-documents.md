@@ -1,6 +1,15 @@
 Next up for FPWD
 
-- 
+- grek-lreq 
+- gujr-lreq
+- taml-lreq
+- jpan-lreq approved https://www.w3.org/2024/07/18-i18n-minutes.html#t06
+- java-lreq
+- tibt-lreq approved https://www.w3.org/2024/07/18-i18n-minutes.html#t06
+
+then
+- tlreq
+
 
 
 
