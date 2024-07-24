@@ -119,7 +119,7 @@
 [Tlreq](https://www.w3.org/TR/tlreq/)
 - [x] tibt-lreq [ED](https://w3c.github.io/tibt/) TR >> FPWD
 - [x] tibt-gap [ED](https://w3c.github.io/tlreq/gap-analysis/) [TR](https://www.w3.org/TR/tibt-gap/) 
-- [ ] tlreq [ED](https://w3c.github.io/tlreq/) [TR](https://www.w3.org/TR/tlreq/) >> ???
+- [ ] tlreq [ED](https://w3c.github.io/tlreq/) [TR](https://www.w3.org/TR/tlreq/) >> ECHIDNA IT AFTER -LREQ PUB
 
 
 
