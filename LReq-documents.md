@@ -9,7 +9,12 @@ Next up for FPWD
 
 then
 - tlreq
+- retire eurlreq docs
 
+after that
+- create FPWD docs cher-lreq, cans-lreq, osge-lreq
+- restructure clreq & elreq
+- make lreq and gap docs for mymr & sund
 
 
 
