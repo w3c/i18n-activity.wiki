@@ -73,7 +73,7 @@
 - [x] ilreq-guru [ED](https://w3c.github.io/iip/gurmukhi/) —
 - [ ] taml-lreq [ED](https://w3c.github.io/iip/tamil/) TR >> FPWD
 - [x] taml-gap [ED](https://w3c.github.io/iip/gap-analysis/taml-gap) [TR](https://www.w3.org/TR/taml-gap/)
-- [ ] ilreq-taml [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/ilreq-taml/) >> ???
+- [x] ilreq-taml [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/ilreq-taml/)
 
 
 
