@@ -65,7 +65,7 @@
 - [x] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) [TR](https://www.w3.org/TR/deva-lreq/)
 - [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
 - [x] ilreq-deva [ED](https://w3c.github.io/iip/devanagari/) — 
-- [ ] gujr-lreq ED TR >> CREATE
+- [ ] gujr-lreq [ED](https://w3c.github.io/iip/gujr/) TR >> FPWD
 - [x] gujr-gap [ED](https://w3c.github.io/iip/gap-analysis/gujr-gap) [TR](https://www.w3.org/TR/gujr-gap/)
 - [x] ilreq-gujr layout — —
 - [x] guru-lreq [ED](https://w3c.github.io/iip/gurmukhi/) [TR](https://www.w3.org/TR/guru-lreq/)
