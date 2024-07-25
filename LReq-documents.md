@@ -9,7 +9,6 @@ Next up for FPWD
 
 then
 - tlreq
-- retire eurlreq docs
 
 after that
 - create FPWD docs cher-lreq, cans-lreq, osge-lreq
@@ -155,9 +154,9 @@ after that
 
 
 Redirect
-- [ ] https://www.w3.org/TR/latn-ca-gap/
-- [ ] https://www.w3.org/TR/latn-nl-gap/
-- [ ] https://www.w3.org/TR/latn-fr-gap/
-- [ ] https://www.w3.org/TR/latn-de-gap/
-- [ ] https://www.w3.org/TR/latn-hu-gap/
+- [x] https://www.w3.org/TR/latn-ca-gap/
+- [x] https://www.w3.org/TR/latn-nl-gap/
+- [x] https://www.w3.org/TR/latn-fr-gap/
+- [x] https://www.w3.org/TR/latn-de-gap/
+- [x] https://www.w3.org/TR/latn-hu-gap/
 
