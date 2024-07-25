@@ -33,13 +33,13 @@ after that
 
 
 [Amlreq](https://w3c.github.io/amlreq/)
-- [ ] cher-lreq ED TR  >> MAKE
+- [ ] cher-lreq [ED](https://w3c.github.io/amlreq/cher/) TR  >> FPWD
 - [x] cher-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/chr-gap) [TR](https://www.w3.org/TR/cher-gap/)
 - [x] amlreq-cher — —
-- [ ] cans-lreq  ED TR  >> MAKE
+- [ ] cans-lreq  [ED](https://w3c.github.io/amlreq/cans/) TR  >> FPWD
 - [x] cans-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/iu-cr-gap) [TR](https://www.w3.org/TR/cans-iu-cr-gap/)
 - [x] amlreq-ucas — —
-- [ ] osge-lreq ED TR  >> MAKE
+- [ ] osge-lreq [ED](https://w3c.github.io/amlreq/osge/) TR  >> PFWD
 - [x] osge-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/osge-osa-gap) [TR](https://www.w3.org/TR/osge-osa-gap/)
 - [x] amlreq-osge — —
 
