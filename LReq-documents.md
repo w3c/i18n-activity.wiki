@@ -1,17 +1,19 @@
 Next up for FPWD
 
-- grek-lreq 
-- gujr-lreq
-- taml-lreq
+- grek-lreq approved https://www.w3.org/2024/07/25-i18n-minutes.html#t06
+- gujr-lreq ditto
+- taml-lreq ditto
+- java-lreq ditto
+- cher-lreq ditto
+- cans-lreq ditto
+- osge-lreq ditto
 - jpan-lreq approved https://www.w3.org/2024/07/18-i18n-minutes.html#t06
-- java-lreq
-- tibt-lreq approved https://www.w3.org/2024/07/18-i18n-minutes.html#t06
+- tibt-lreq ditto
 
 then
 - tlreq
 
 after that
-- create FPWD docs cher-lreq, cans-lreq, osge-lreq
 - restructure clreq & elreq
 - make lreq and gap docs for mymr & sund
 
