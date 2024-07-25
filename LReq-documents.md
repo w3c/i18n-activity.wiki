@@ -63,7 +63,7 @@ after that
 - [x] geor-lreq [ED](https://w3c.github.io/eurlreq/geor/) [TR](https://www.w3.org/TR/geor-lreq/)
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
 - [x] eurlreq-geor — —
-- [ ] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek) TR  >> FPWD REQUESTED
+- [ ] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek) TR  >> FPWD
 - [x] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
 - [x] eurlreq-grek — —
 - [x] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  [TR](https://www.w3.org/TR/cyrl-lreq/)
