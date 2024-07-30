@@ -1,10 +1,5 @@
 Next up for FPWD
 
-
-then
-- tlreq
-
-after that
 - restructure clreq & elreq
 - make lreq and gap docs for mymr & sund
 
