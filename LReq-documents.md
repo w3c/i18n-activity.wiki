@@ -139,9 +139,6 @@ Next up for FPWD
 - [x] https://www.w3.org/TR/arab-ur-gap/
 - [x] https://www.w3.org/TR/arab-ug-lreq/
 - [x] https://www.w3.org/TR/arab-ug-gap/
-
-
-Redirect
 - [x] https://www.w3.org/TR/latn-ca-gap/
 - [x] https://www.w3.org/TR/latn-nl-gap/
 - [x] https://www.w3.org/TR/latn-fr-gap/
