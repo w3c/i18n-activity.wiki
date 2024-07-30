@@ -1,14 +1,5 @@
 Next up for FPWD
 
-- grek-lreq approved https://www.w3.org/2024/07/25-i18n-minutes.html#t06
-- gujr-lreq ditto
-- taml-lreq ditto
-- java-lreq ditto
-- cher-lreq ditto
-- cans-lreq ditto
-- osge-lreq ditto
-- jpan-lreq approved https://www.w3.org/2024/07/18-i18n-minutes.html#t06
-- tibt-lreq ditto
 
 then
 - tlreq
@@ -35,13 +26,13 @@ after that
 
 
 [Amlreq](https://w3c.github.io/amlreq/)
-- [ ] cher-lreq [ED](https://w3c.github.io/amlreq/cher/) TR  >> FPWD
+- [x] cher-lreq [ED](https://w3c.github.io/amlreq/cher/) [TR](https://www.w3.org/TR/cher-lreq/)
 - [x] cher-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/chr-gap) [TR](https://www.w3.org/TR/cher-gap/)
 - [x] amlreq-cher — —
-- [ ] cans-lreq  [ED](https://w3c.github.io/amlreq/cans/) TR  >> FPWD
+- [x] cans-lreq  [ED](https://w3c.github.io/amlreq/cans/) [TR](https://www.w3.org/TR/cans-lreq/)
 - [x] cans-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/iu-cr-gap) [TR](https://www.w3.org/TR/cans-iu-cr-gap/)
 - [x] amlreq-ucas — —
-- [ ] osge-lreq [ED](https://w3c.github.io/amlreq/osge/) TR  >> PFWD
+- [x] osge-lreq [ED](https://w3c.github.io/amlreq/osge/) [TR](https://www.w3.org/TR/osge-lreq/)
 - [x] osge-gap  [ED](https://w3c.github.io/amlreq/gap-analysis/osge-osa-gap) [TR](https://www.w3.org/TR/osge-osa-gap/)
 - [x] amlreq-osge — —
 
@@ -65,7 +56,7 @@ after that
 - [x] geor-lreq [ED](https://w3c.github.io/eurlreq/geor/) [TR](https://www.w3.org/TR/geor-lreq/)
 - [x] geor-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/geor-gap) [TR](https://www.w3.org/TR/geor-gap/)
 - [x] eurlreq-geor — —
-- [ ] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek) TR  >> FPWD
+- [x] grek-lreq  [ED](https://w3c.github.io/eurlreq/grek) [TR](https://www.w3.org/TR/grek-lreq/)
 - [x] grek-gap [ED](https://w3c.github.io/eurlreq/gap-analysis/grek-gap)  [TR](https://www.w3.org/TR/grek-gap/) 
 - [x] eurlreq-grek — —
 - [x] cyrl-lreq  [ED](https://w3c.github.io/eurlreq/cyrl/)  [TR](https://www.w3.org/TR/cyrl-lreq/)
@@ -86,20 +77,20 @@ after that
 - [x] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) [TR](https://www.w3.org/TR/deva-lreq/)
 - [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
 - [x] ilreq-deva [ED](https://w3c.github.io/iip/devanagari/) — 
-- [ ] gujr-lreq [ED](https://w3c.github.io/iip/gujr/) TR >> FPWD
+- [x] gujr-lreq [ED](https://w3c.github.io/iip/gujr/) [TR](https://www.w3.org/TR/gujr-lreq/)
 - [x] gujr-gap [ED](https://w3c.github.io/iip/gap-analysis/gujr-gap) [TR](https://www.w3.org/TR/gujr-gap/)
 - [x] ilreq-gujr layout — —
 - [x] guru-lreq [ED](https://w3c.github.io/iip/gurmukhi/) [TR](https://www.w3.org/TR/guru-lreq/)
 - [x] guru-gap [ED](https://w3c.github.io/iip/gap-analysis/guru-gap) [TR](https://www.w3.org/TR/guru-gap/)
 - [x] ilreq-guru [ED](https://w3c.github.io/iip/gurmukhi/) —
-- [ ] taml-lreq [ED](https://w3c.github.io/iip/tamil/) TR >> FPWD
+- [x] taml-lreq [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/taml-lreq/)
 - [x] taml-gap [ED](https://w3c.github.io/iip/gap-analysis/taml-gap) [TR](https://www.w3.org/TR/taml-gap/)
 - [x] ilreq-taml [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/ilreq-taml/)
 
 
 
 [Jlreq](https://w3c.github.io/jlreq/home)
-- [ ] jpan-lreq [ED](https://w3c.github.io/jlreq/jpan/) TR >> FPWD
+- [x] jpan-lreq [ED](https://w3c.github.io/jlreq/jpan/) [TR](https://www.w3.org/TR/jpan-lreq/)
 - [x] jpan-gap [ED](https://w3c.github.io/jlreq/gap-analysis/) [TR](https://www.w3.org/TR/jpan-gap/)
 - [x] jlreq [ED](https://w3c.github.io/jlreq/) [TR](https://www.w3.org/TR/jlreq/)
 
@@ -117,7 +108,7 @@ after that
 
 
 [Sealreq](https://w3c.github.io/sealreq/home)
-- [ ] java-lreq  [ED](https://w3c.github.io/sealreq/java/) >> FPWD
+- [x] java-lreq  [ED](https://w3c.github.io/sealreq/java/) [TR](https://www.w3.org/TR/java-lreq/)
 - [x] java-gap [ED](https://w3c.github.io/sealreq/gap-analysis/java-gap) [TR](https://www.w3.org/TR/java-gap)
 - [x] sealreq-java [ED](https://www.w3.org/International/sealreq/javanese/) —
 - [ ] mymr-lreq ED TR >> CREATE
@@ -138,9 +129,9 @@ after that
 
 
 [Tlreq](https://www.w3.org/TR/tlreq/)
-- [x] tibt-lreq [ED](https://w3c.github.io/tibt/) TR >> FPWD
+- [x] tibt-lreq [ED](https://w3c.github.io/tibt/) [TR](https://www.w3.org/TR/tibt-lreq/)
 - [x] tibt-gap [ED](https://w3c.github.io/tlreq/gap-analysis/) [TR](https://www.w3.org/TR/tibt-gap/) 
-- [ ] tlreq [ED](https://w3c.github.io/tlreq/) [TR](https://www.w3.org/TR/tlreq/) >> ECHIDNA IT AFTER -LREQ PUB
+- [x] tlreq [ED](https://w3c.github.io/tlreq/) [TR](https://www.w3.org/TR/tlreq/) >> ECHIDNA IT AFTER -LREQ PUB
 
 
 
