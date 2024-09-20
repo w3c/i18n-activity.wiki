@@ -70,19 +70,19 @@ Next up for FPWD
 
 
 ### Languages of India  — [Ilreq](https://w3c.github.io/iip/home)
-- [x] beng-lreq [ED](https://w3c.github.io/iip/bengali/) [TR](https://www.w3.org/TR/beng-lreq/)
+- [x] beng-lreq [ED](https://w3c.github.io/iip/beng/) [TR](https://www.w3.org/TR/beng-lreq/)
 - [x] beng-gap  [ED](https://w3c.github.io/iip/gap-analysis/beng-gap) [TR](https://www.w3.org/TR/beng-gap/)
 - [x] ilreq-beng [ED](https://w3c.github.io/iip/bengali/) —
-- [x] deva-lreq [ED](https://w3c.github.io/iip/devanagari/) [TR](https://www.w3.org/TR/deva-lreq/)
+- [x] deva-lreq [ED](https://w3c.github.io/iip/deva/) [TR](https://www.w3.org/TR/deva-lreq/)
 - [x] deva-gap [ED](https://w3c.github.io/iip/gap-analysis/deva-gap) [TR](https://www.w3.org/TR/deva-gap/)
 - [x] ilreq-deva [ED](https://w3c.github.io/iip/devanagari/) — 
 - [x] gujr-lreq [ED](https://w3c.github.io/iip/gujr/) [TR](https://www.w3.org/TR/gujr-lreq/)
 - [x] gujr-gap [ED](https://w3c.github.io/iip/gap-analysis/gujr-gap) [TR](https://www.w3.org/TR/gujr-gap/)
 - [x] ilreq-gujr layout — —
-- [x] guru-lreq [ED](https://w3c.github.io/iip/gurmukhi/) [TR](https://www.w3.org/TR/guru-lreq/)
+- [x] guru-lreq [ED](https://w3c.github.io/iip/guru/) [TR](https://www.w3.org/TR/guru-lreq/)
 - [x] guru-gap [ED](https://w3c.github.io/iip/gap-analysis/guru-gap) [TR](https://www.w3.org/TR/guru-gap/)
 - [x] ilreq-guru [ED](https://w3c.github.io/iip/gurmukhi/) —
-- [x] taml-lreq [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/taml-lreq/)
+- [x] taml-lreq [ED](https://w3c.github.io/iip/taml/) [TR](https://www.w3.org/TR/taml-lreq/)
 - [x] taml-gap [ED](https://w3c.github.io/iip/gap-analysis/taml-gap) [TR](https://www.w3.org/TR/taml-gap/)
 - [x] ilreq-taml [ED](https://w3c.github.io/iip/tamil/) [TR](https://www.w3.org/TR/ilreq-taml/)
 
